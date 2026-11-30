@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-28T07:02:41",
+  "date": "2026-11-30T05:52:43",
   "manifest": "data/excerpt_manifest.csv",
   "palettes": {
     "rock": {
-      "chords": 29,
-      "bass": 34,
+      "chords": 27,
+      "bass": 33,
       "drums": 0
     },
     "jazz": {
       "chords": 0,
       "bass": 32,
-      "drums": 32
+      "drums": 0
     }
   },
   "bass_max_avg_pitch": 50,

@@ -1,15 +1,10 @@
 """
-B0 baseline: instrument substitution (Objective 2, PI1)
+B0 baseline - instrument substitution (Objective 2, PI1)
 
 Takes each excerpt and changes only the instrument of the accompaniment tracks to the target style's palette.
 No note is touched. The melody keeps its original instrument.
 
-  Rock excerpt -> Jazz palette        Jazz excerpt -> Rock palette
-
-Run:
-  python b0_baseline.py                          # train + val excerpts (development)
-  python b0_baseline.py --cases jazz_001 rock_001
-The test split is frozen for the final run, so it is skipped unless you add --include_test.
+rock changes to jazz style and vice verce
 """
 import argparse
 import datetime
@@ -23,12 +18,12 @@ import pretty_midi
 
 # General MIDI program numbers (0-based). Edit these to change a palette.
 PALETTES = {
-    "rock": {"chords": 29,    # Overdriven Guitar
-             "bass": 34,      # Electric Bass (pick)
+    "rock": {"chords": 27,    # Electric Guitar
+             "bass": 33,      # Electric Bass (finger)
              "drums": 0},     # Standard drum kit
     "jazz": {"chords": 0,     # Acoustic Grand Piano
              "bass": 32,      # Acoustic Bass
-             "drums": 32},    # Jazz drum kit (use 0 if your SoundFont has no jazz kit)
+             "drums": 0},     # Standard drum kit
 }
 OPPOSITE = {"rock": "jazz", "jazz": "rock"}
 
@@ -64,7 +59,7 @@ def make_b0(src_path, out_path, palette, melody_idx):
         role = find_role(inst, i == melody_idx)
         roles.append(role)
         if role != "melody":
-            inst.program = palette[role]       # the only change: which instrument plays this track
+            inst.program = palette[role] # the only change: which instrument plays this track
     pm.write(str(out_path))
     return roles
 
@@ -78,7 +73,7 @@ def note_array(inst):
 def same_notes(a, b):
     x, y = note_array(a), note_array(b)
     return (x.shape == y.shape
-            and np.array_equal(x[:, :2], y[:, :2])                       # pitch and velocity identical
+            and np.array_equal(x[:, :2], y[:, :2]) # pitch and velocity identical
             and np.allclose(x[:, 2:], y[:, 2:], atol=TOLERANCE, rtol=0))  # start and end times match
 
 
