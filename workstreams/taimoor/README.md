@@ -1,5 +1,15 @@
 # Taimoor: constrained arrangement prototype
 
+## Current team integration (1 December 2026)
+
+The [current checkpoint](../../docs/taimoor_december_integration.md) connects
+Smit's actual B0 and template JSON to the shared chord mapper, uses his updated
+training annotations, and supplies a six-condition internal listening kit using
+Abdullah's current renderer. The refreshed grid passes 270/270 conditions, matched
+outputs pass 60/60 raw audits, 70/70 audio clips are validated, and 87 tests pass.
+See the [evidence and reproduction commands](../../results/taimoor_team_integration_20261201/README.md).
+The final corpus freeze and actual listener responses remain incomplete.
+
 ## Learned extension and sensitivity workflow (21 November 2026)
 
 The optional learned scorer now integrates Vinay's pinned feature extraction,

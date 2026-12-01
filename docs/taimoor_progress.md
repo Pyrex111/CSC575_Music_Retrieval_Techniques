@@ -1,6 +1,12 @@
 # Taimoor: progress evidence and remaining work
 
-Latest implementation: the [21 November advanced handoff](taimoor_advanced_handoff.md)
+Latest checkpoint: [1 December team integration](taimoor_december_integration.md)
+uses Smit's current B0/templates and updated training annotations, refreshes the
+270-condition grid and 60 matched outputs, and renders 70 development clips.
+All 87 automated tests pass. Final corrected inputs, split agreement and real
+listening responses remain outstanding; the approved objectives are unchanged.
+
+Earlier implementation: the [21 November advanced handoff](taimoor_advanced_handoff.md)
 adds a learned-scoring extension, 27-setting development sensitivity analysis,
 60 matched development comparisons, and 76 passing tests. Final data agreement,
 independent evaluation and actual listening remain pending. The November 12

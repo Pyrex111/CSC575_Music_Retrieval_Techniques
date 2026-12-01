@@ -37,6 +37,16 @@ HERE = Path(__file__).parent
 PROTOCOL = HERE / 'advanced_protocol.json'
 COMPARISON_METHODS = ('instrument_only', 'fixed', 'adaptive', 'no_continuity',
                       'learned', 'development_selected')
+CURRENT_TRAINING_REVISION = '0e58ad34f42d3ae6996bfc94ace67f53b0d5beb8'
+
+
+def validate_development_handoff(audit):
+    current_training = (audit['source_revision'] == CURRENT_TRAINING_REVISION
+                        and audit.get('development_inputs_only') is True
+                        and bool(audit['records'])
+                        and all(r['split'] == 'train' for r in audit['records']))
+    if audit['failures'] or not (audit['source_revision'] == SMIT_REVISION or current_training):
+        raise ValueError('Invalid source handoff revision or unresolved input failures')
 
 
 def code_hashes():
@@ -151,8 +161,7 @@ def fit_development(handoff, root, vinay_root):
         raise ValueError('Use a new empty advanced-study directory')
     protocol = json.loads(PROTOCOL.read_text())
     audit = json.loads((handoff/'handoff_audit.json').read_text())
-    if audit['source_revision'] != SMIT_REVISION or audit['failures']:
-        raise ValueError('Invalid source handoff revision or unresolved input failures')
+    validate_development_handoff(audit)
     fitting, checks = development_roles(audit['records'], protocol['development_checks_per_genre'], protocol['seed'])
     # No feature or model function is passed the original validation/test rows.
     verify_training_inputs(handoff, fitting+checks)

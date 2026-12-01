@@ -1,0 +1,2140 @@
+{
+  "fitting": [
+    {
+      "case_id": "rock_002",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 0,
+      "composition_id": "Layla",
+      "composition_key": "layla",
+      "source_midi": "data/rock/Layla.mid",
+      "source_git_blob": "1b9c16e753cdda9054c13864b632fe6982c43733",
+      "source_sha256": "9593ee29ef4ec3acee082b16094a637df47a768b868813e3dfa574e8d5934f44",
+      "original_excerpt_sha256": "11252fdbc4121982da75c421c509df220c88f4f264733eb076275402322ede81",
+      "original_annotation_sha256": "cc729ccb21af06e2d19642a9dfa67a489a8e2cd1a845337175bcfe65b21b6473",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 12265,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 10397,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 6,
+          "original_end_tick": 1431,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_002.json",
+      "midi": "prepared/rock_002.mid",
+      "prepared_sha256": "cf421443392c932ffa40b7aa6703558167f9446be8a39bf41f44b57a7c0d61b6",
+      "annotation_sha256": "cc729ccb21af06e2d19642a9dfa67a489a8e2cd1a845337175bcfe65b21b6473",
+      "duration_seconds": 40.420992,
+      "melody_notes": 71,
+      "melody_signature_sha256": "80d6c6d4fd12890d71908e51ca84783d3c7243588dea8b8bf0f33ea418325858",
+      "prior_pilot_matches": [],
+      "artist": "Derek and the Dominos",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Layla",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_003",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "Its_My_Life",
+      "composition_key": "itsmylife",
+      "source_midi": "data/rock/Its_My_Life.mid",
+      "source_git_blob": "8ae15d94b2e1dcd74720f5a646483708ed8d2fbf",
+      "source_sha256": "4a997d9c51aae83813844218c26cb5f0e664ff0f5bcb9266fdebfd74d8ebd804",
+      "original_excerpt_sha256": "9e6a6a701c639cdf3d2152a9ab47123c419484f4251b3b9b2aef67010f1d738d",
+      "original_annotation_sha256": "936b18e44d397ff8cf3d19468a8dccb9a286b2dd2ba24d3240aff30a20ba2579",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 2,
+          "original_end_tick": 7653,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 3,
+          "original_end_tick": 7253,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 4,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 5,
+          "original_end_tick": 7639,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 6,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 7,
+          "original_end_tick": 5275,
+          "normalized_end_tick": 7680
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_003.json",
+      "midi": "prepared/rock_003.mid",
+      "prepared_sha256": "a84455c2633eef960934dc90ce3df74fe55270cb82411f49eb1945763bd17087",
+      "annotation_sha256": "936b18e44d397ff8cf3d19468a8dccb9a286b2dd2ba24d3240aff30a20ba2579",
+      "duration_seconds": 32.005311999999996,
+      "melody_notes": 52,
+      "melody_signature_sha256": "0bcbfcf6cd02e863eedb8b2bf65a1c81519d85ea5147d2ab6371e8bb0fb0fa6e",
+      "prior_pilot_matches": [],
+      "artist": "Bon Jovi",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Its My Life",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_005",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 0,
+      "composition_id": "R.I.P._Rock_in_Peace_",
+      "composition_key": "riprockinpeace",
+      "source_midi": "data/rock/R.I.P._Rock_in_Peace_.mid",
+      "source_git_blob": "ec329d910be9b5889cd72e4af5c662917896fbf1",
+      "source_sha256": "115a54cb95f4f2f1c0e2eb6d746b538c8255d44a8748ef86280701ca2600a68d",
+      "original_excerpt_sha256": "32ee0154036ebbde38d0fe63587a74a62b7f8c29523e539be4c6c86b7b49cb2f",
+      "original_annotation_sha256": "4138cc7503e385b43e36534695ef1b39502a837863252db6bb796b1c43c021cf",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 19993,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 24189,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24541,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_005.json",
+      "midi": "prepared/rock_005.mid",
+      "prepared_sha256": "2100029be2fb358a6e78de378b401544c8751042f767a1782a09aae7dc8e088c",
+      "annotation_sha256": "4138cc7503e385b43e36534695ef1b39502a837863252db6bb796b1c43c021cf",
+      "duration_seconds": 38.4,
+      "melody_notes": 94,
+      "melody_signature_sha256": "88a9e0b9dd52652b051196fbfe3478704d115c95706add2b9339710e3c3d0386",
+      "prior_pilot_matches": [],
+      "artist": "AC/DC",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "R.I.P. Rock in Peace",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "rock_007",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 1,
+      "composition_id": "Basket_Case",
+      "composition_key": "basketcase",
+      "source_midi": "data/rock/Basket_Case.mid",
+      "source_git_blob": "ac66a7d88154550a2a43ef2f0550e46ecded92b3",
+      "source_sha256": "d6cec7736374216b2fd189373271bc0ec00e8328eb48739b5782d4ca44b96f11",
+      "original_excerpt_sha256": "2c17bee5156ba85340da807be52edbd6c05ba3e54b7a5240d3ff1ef87aad2f0f",
+      "original_annotation_sha256": "b19ffc822cd0730ea6f02a020ce9036bdb0fd450e852881609590fdb536db262",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 18429,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 2,
+          "original_end_tick": 18431,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 3,
+          "original_end_tick": 18431,
+          "normalized_end_tick": 18432
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_007.json",
+      "midi": "prepared/rock_007.mid",
+      "prepared_sha256": "659634b0f950011cd169b574b0232bfc7006a5089afc704206643b13511fbda3",
+      "annotation_sha256": "b19ffc822cd0730ea6f02a020ce9036bdb0fd450e852881609590fdb536db262",
+      "duration_seconds": 30.96768,
+      "melody_notes": 203,
+      "melody_signature_sha256": "010b82e17c0f2338d93773f4e7e378ebfc7d8cc314bd12b406a08e462534defa",
+      "prior_pilot_matches": [],
+      "artist": "Green Day",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Basket Case",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_008",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "White_Room",
+      "composition_key": "whiteroom",
+      "source_midi": "data/rock/White_Room.mid",
+      "source_git_blob": "b539c7fbb848dee76ad2bfc46461b20d1657ac35",
+      "source_sha256": "e836c0af523916b6117dd97c6a39dfdc73436b2daacc0b8d3a6b4f9e9d950beb",
+      "original_excerpt_sha256": "9d571637c531892a39b332a582779eeb6362041bc8c64caa79c54a7f50cb1a84",
+      "original_annotation_sha256": "70e4b9b40e178f3b151e69de28a024864da8d74765522d45abb18c743256903c",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24573,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 23689,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 22825,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 7077,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24393,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_008.json",
+      "midi": "prepared/rock_008.mid",
+      "prepared_sha256": "a8f9f2185ecf35a77414d902bce849db61818ae5511a388f43b246b3296952ff",
+      "annotation_sha256": "70e4b9b40e178f3b151e69de28a024864da8d74765522d45abb18c743256903c",
+      "duration_seconds": 36.923072000000005,
+      "melody_notes": 44,
+      "melody_signature_sha256": "eee04af278797c6f009dccf54afeec84215125a9a1e8c7994265b692c9bbac97",
+      "prior_pilot_matches": [],
+      "artist": "Cream",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "White Room",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_010",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 4,
+      "composition_id": "Back_In_Black.1",
+      "composition_key": "backinblack",
+      "source_midi": "data/rock/Back_In_Black.1.mid",
+      "source_git_blob": "a896c8e0a8ef500a25b37f386cdde0287d8ebfee",
+      "source_sha256": "bd4f0506cb78a572ef6687455e50e9e2e8ed981ee8afcc768cd8214b2f70257d",
+      "original_excerpt_sha256": "556750ae995a462880415fc0b05d1dc1b333a65bf6e704842c8547dfeb9450b8",
+      "original_annotation_sha256": "b140a094d83876088e7b0c78a93e43055560e28c33b90adfc37f217ccc448649",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 24481,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 19905,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 19905,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24513,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 8,
+          "original_end_tick": 24481,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_010.json",
+      "midi": "prepared/rock_010.mid",
+      "prepared_sha256": "c4c94f6250fd3e35ea2b64042a1e28fd982da2d9c0ee9a2ef8047a74acd0c1e6",
+      "annotation_sha256": "b140a094d83876088e7b0c78a93e43055560e28c33b90adfc37f217ccc448649",
+      "duration_seconds": 40.506304,
+      "melody_notes": 411,
+      "melody_signature_sha256": "3da8354ac34d1dd45eaa48500fdf5eaf6dc6bc6447d27c91adec56a4f3683c65",
+      "prior_pilot_matches": [],
+      "artist": "AC/DC",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Back In Black",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "rock_012",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 0,
+      "composition_id": "If_You_Needed_Somebody",
+      "composition_key": "ifyouneededsomebody",
+      "source_midi": "data/rock/If_You_Needed_Somebody.mid",
+      "source_git_blob": "72e2da9e6df0e1b0077728a527e9a88e07f7b955",
+      "source_sha256": "eb1c3293afa13d01b4ba5c6fa280dd118161aca7ec63b7c1eb6755cecdc05c78",
+      "original_excerpt_sha256": "347d0f5e8ec16353aab75b549c785a89bc002e0327b932ef3f34e79499775ef2",
+      "original_annotation_sha256": "498d008ca87004d6ef76420aef6587787f162de3516eb102bb9600d16d5b3cef",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 15337,
+          "normalized_end_tick": 15360
+        },
+        {
+          "track": 2,
+          "original_end_tick": 15337,
+          "normalized_end_tick": 15360
+        },
+        {
+          "track": 3,
+          "original_end_tick": 15337,
+          "normalized_end_tick": 15360
+        },
+        {
+          "track": 4,
+          "original_end_tick": 15337,
+          "normalized_end_tick": 15360
+        },
+        {
+          "track": 5,
+          "original_end_tick": 15271,
+          "normalized_end_tick": 15360
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_012.json",
+      "midi": "prepared/rock_012.mid",
+      "prepared_sha256": "c39d6b46dc0a884d60f92b6e84259eb4255e9abc3db1fd645587421f464be56d",
+      "annotation_sha256": "498d008ca87004d6ef76420aef6587787f162de3516eb102bb9600d16d5b3cef",
+      "duration_seconds": 38.4,
+      "melody_notes": 69,
+      "melody_signature_sha256": "0c2c92e90c73ce6ced2b592302543ae391824243dbcb909eba5bfb107f846575",
+      "prior_pilot_matches": [],
+      "artist": "Bad Company",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "If You Needed Somebody",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_013",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 3,
+      "composition_id": "Supernaut",
+      "composition_key": "supernaut",
+      "source_midi": "data/rock/Supernaut.mid",
+      "source_git_blob": "ab44dda15e91fba59ae461553a1159267682e5c3",
+      "source_sha256": "dc0f92918668747166a29026b1f72123c32d2013c60de02bd755a93d794727f1",
+      "original_excerpt_sha256": "18965bc054e6166f95be59b55ae0b7a8ee8baab3fbaf4d7dcf2b5a242e4dfed9",
+      "original_annotation_sha256": "f5cf87a1f3a683eda777af2283e73d3978744c1b10c898d2912b33769a9388c2",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 30565,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 2,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 3,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 4,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 5,
+          "original_end_tick": 26641,
+          "normalized_end_tick": 30720
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_013.json",
+      "midi": "prepared/rock_013.mid",
+      "prepared_sha256": "d9003ccc9514e4106bf5c64bf6963864512f47c493a60731a794df9b29fa43db",
+      "annotation_sha256": "f5cf87a1f3a683eda777af2283e73d3978744c1b10c898d2912b33769a9388c2",
+      "duration_seconds": 32.0,
+      "melody_notes": 97,
+      "melody_signature_sha256": "5d6c9edcf55d80f8dc5ab9b622c8411e8e114a76789aa8b2a8df8419e8ab56fa",
+      "prior_pilot_matches": [],
+      "artist": "Black Sabbath",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Supernaut",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_014",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 4,
+      "composition_id": "Highway_To_Hell.1",
+      "composition_key": "highwaytohell",
+      "source_midi": "data/rock/Highway_To_Hell.1.mid",
+      "source_git_blob": "278cdefe511ee05257ab4868af2ff20ad28aa566",
+      "source_sha256": "032edf6607e63aedec7c3f8d998caea8791f708682b955acf834bcba8a1a18ad",
+      "original_excerpt_sha256": "024bf4030b75c744ac5626401657a94e89806dfd542cad116557d15bca25aabb",
+      "original_annotation_sha256": "5c880fe42a406c6115ed1411e496a10ee5b0ad805b63eea9bb922a9472c0c59f",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 23041,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_014.json",
+      "midi": "prepared/rock_014.mid",
+      "prepared_sha256": "f62da770453e11a9c1fd9ae0700c81b7332b9b72230ba1e79f9bb0a0bc788d7a",
+      "annotation_sha256": "5c880fe42a406c6115ed1411e496a10ee5b0ad805b63eea9bb922a9472c0c59f",
+      "duration_seconds": 33.103424000000004,
+      "melody_notes": 68,
+      "melody_signature_sha256": "d847bc8dcf7a2b0941fbfe0c7af5e32fc70bb99b238ac59219638f169e4c8f08",
+      "prior_pilot_matches": [
+        {
+          "prior_case_id": "rock_Highway_To_Hell_1",
+          "prior_split": "test",
+          "match": "exact_source_blob"
+        }
+      ],
+      "artist": "AC/DC",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Highway To Hell",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_015",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "Who_Made_Who",
+      "composition_key": "whomadewho",
+      "source_midi": "data/rock/Who_Made_Who.mid",
+      "source_git_blob": "d24abe13dbf56f662c5bad3efbf1d19b5576fd7e",
+      "source_sha256": "35203344f5aab15c9abc535043a8e0ada176f3d6d20fd81f0f48501a461be1c2",
+      "original_excerpt_sha256": "da2207f019f74c1e0690ba62d44942daa623da34c52f9f65312bc996dc2ab470",
+      "original_annotation_sha256": "d216f1dc7b2dbccde4222f1e09bf4589c293f01a446914538a0d2ac72d093ff2",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 9969,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 12257,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 12197,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_015.json",
+      "midi": "prepared/rock_015.mid",
+      "prepared_sha256": "f37b4ee2e81972eef3286d7ed9f011b71dfd10c6213adf83d23bc92e6969bc39",
+      "annotation_sha256": "d216f1dc7b2dbccde4222f1e09bf4589c293f01a446914538a0d2ac72d093ff2",
+      "duration_seconds": 32.0,
+      "melody_notes": 208,
+      "melody_signature_sha256": "1ad3eaa0ccccc804480b3119c235a9536d1027bdef2795a8fffed9eca696f00f",
+      "prior_pilot_matches": [],
+      "artist": "AC/DC",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Who Made Who",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_001",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 3,
+      "composition_id": "Night_and_Day",
+      "composition_key": "nightandday",
+      "source_midi": "data/jazz/Night_and_Day.mid",
+      "source_git_blob": "b79121da997e143db6447035e65a016fa8dc0f86",
+      "source_sha256": "c63b977345ebf2629456ac1a5955bc8da1e1e88da40631d1a895bed4679fca01",
+      "original_excerpt_sha256": "37da2aa5a33fd560f3550bd80c0247a590c56ac9569c016219c2c0dae41184d4",
+      "original_annotation_sha256": "d75815dbbae96c908b420c3817ef2bcf57f2931c595040c495e02b9e1ea84a07",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 18433,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 2,
+          "original_end_tick": 18383,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 3,
+          "original_end_tick": 18433,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 4,
+          "original_end_tick": 18433,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 5,
+          "original_end_tick": 18305,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 6,
+          "original_end_tick": 18433,
+          "normalized_end_tick": 18432
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_001.json",
+      "midi": "prepared/jazz_001.mid",
+      "prepared_sha256": "01c5259b8fe312ccb2bd69d45a2355ebe3d76e7f1ba670c99d7005d6e8d0f723",
+      "annotation_sha256": "d75815dbbae96c908b420c3817ef2bcf57f2931c595040c495e02b9e1ea84a07",
+      "duration_seconds": 36.0,
+      "melody_notes": 125,
+      "melody_signature_sha256": "ecc9d59f6d16cfe87c63c911e35988a1a93a613cd0057c989c52f67c554bb120",
+      "prior_pilot_matches": [],
+      "artist": "Cole Porter",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Night and Day",
+      "upstream_annotation_changed_fields": [
+        "chords",
+        "phrases",
+        "provenance"
+      ]
+    },
+    {
+      "case_id": "jazz_002",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 0,
+      "composition_id": "So_Whats_New",
+      "composition_key": "sowhatsnew",
+      "source_midi": "data/jazz/So_Whats_New.mid",
+      "source_git_blob": "89f6c8a325c7d795356cea9f720e2d4d891425f2",
+      "source_sha256": "1d4da5a575922acb2f3ba5df7ca120da868c6a9f9f4f637c5fef27c8a633a705",
+      "original_excerpt_sha256": "db3434aed8e7586a02728739beb577381ba797fa11df41bc58078f573f6a2c9a",
+      "original_annotation_sha256": "baf7facc5381db6c1b49d49abc745b8573e075cace29e28be6e1088154809b92",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 18332,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 2,
+          "original_end_tick": 18298,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 3,
+          "original_end_tick": 18298,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 4,
+          "original_end_tick": 18414,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 5,
+          "original_end_tick": 18065,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 6,
+          "original_end_tick": 18257,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 7,
+          "original_end_tick": 18257,
+          "normalized_end_tick": 18432
+        },
+        {
+          "track": 8,
+          "original_end_tick": 18257,
+          "normalized_end_tick": 18432
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_002.json",
+      "midi": "prepared/jazz_002.mid",
+      "prepared_sha256": "71a4a0a6d32d1e5a15dfd9dbcc2147c85b493e8ffe55b9b584e05e318be06824",
+      "annotation_sha256": "baf7facc5381db6c1b49d49abc745b8573e075cace29e28be6e1088154809b92",
+      "duration_seconds": 33.882336,
+      "melody_notes": 85,
+      "melody_signature_sha256": "6ee12ecd1aae5d972c9d2e2bdc420e56132a3e83b0c48adb6aaf10ab53c3739c",
+      "prior_pilot_matches": [],
+      "artist": "Herb Alpert",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "So Whats New",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_003",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 7,
+      "composition_id": "Frankie_and_Johnny",
+      "composition_key": "frankieandjohnny",
+      "source_midi": "data/jazz/Frankie_and_Johnny.mid",
+      "source_git_blob": "c6e0b3cd1f51fa89d5c9dd70f109f52a77fe2057",
+      "source_sha256": "ede5fc01d1a34828fb7892a58734f6ef356e9f917ed3aa790394a6f0b80f86af",
+      "original_excerpt_sha256": "1f1435275e5badbaebd74db930faabfdee9daa96ccfaac6beb674b6787da781c",
+      "original_annotation_sha256": "51ebde30c9a216cb5b5ed08e157fe2e807b554b059e79e1204e34b302bf78187",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24469,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24441,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24573,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 8,
+          "original_end_tick": 24505,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 9,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_003.json",
+      "midi": "prepared/jazz_003.mid",
+      "prepared_sha256": "ed988b17a3628f828e8305de962eb4f207585e034c3e0852b4383ebb38619638",
+      "annotation_sha256": "51ebde30c9a216cb5b5ed08e157fe2e807b554b059e79e1204e34b302bf78187",
+      "duration_seconds": 32.0,
+      "melody_notes": 70,
+      "melody_signature_sha256": "6e6cb1d35356fecf8072377df53670f201bf4d1db774a565b18f2803e3517a04",
+      "prior_pilot_matches": [],
+      "artist": "Traditional",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Frankie and Johnny",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_004",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 2,
+      "composition_id": "Cest_si_bon",
+      "composition_key": "cestsibon",
+      "source_midi": "data/jazz/Cest_si_bon.mid",
+      "source_git_blob": "64e737756064274d985b443e979f0d9e9949f027",
+      "source_sha256": "8608ff2e9f4a44529bb9ac85def8a56ceb917d3725b98cf6fb5cafd64eed3608",
+      "original_excerpt_sha256": "0f20c6497c4b3367c4e860b15c08f29cd088b12b2d64cde8de0be795c8f23a19",
+      "original_annotation_sha256": "2e6a1881de676f6d49b5ba19a2a70c129ce4971540b462ff45f0d8f21a994b65",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24533,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24543,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 22547,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 24571,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 22243,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24555,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 8,
+          "original_end_tick": 24457,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 9,
+          "original_end_tick": 24559,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_004.json",
+      "midi": "prepared/jazz_004.mid",
+      "prepared_sha256": "45a55272bba31a247f078277f7b196c167e7987b3d7da800ca06e73a13f76833",
+      "annotation_sha256": "2e6a1881de676f6d49b5ba19a2a70c129ce4971540b462ff45f0d8f21a994b65",
+      "duration_seconds": 33.103424000000004,
+      "melody_notes": 64,
+      "melody_signature_sha256": "0c25c709516b40ecf2d08536b76e33d42867038df750f1215ae9e9049f16ab64",
+      "prior_pilot_matches": [
+        {
+          "prior_case_id": "jazz_Cest_si_bon",
+          "prior_split": "development",
+          "match": "exact_source_blob"
+        }
+      ],
+      "artist": "Henri Betti",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Cest si bon",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_005",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 3,
+      "composition_id": "In_Your_Eyes",
+      "composition_key": "inyoureyes",
+      "source_midi": "data/jazz/In_Your_Eyes.mid",
+      "source_git_blob": "cab118d1c0191ab01f44b196521a6ec60240c7c0",
+      "source_sha256": "b5c7170f5b5e579bd7aec4e086236fbf830df0a4d8f8176f776b5f0ec3e849d7",
+      "original_excerpt_sha256": "42f5919123ab2a1e8da1d128e6ae0f11a1129238394032c893e0f7e605786720",
+      "original_annotation_sha256": "9d7764cd609a92f4f2af9175956bb1afe0dbb587492fff5393bc105eeadb07e3",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 6053,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 2,
+          "original_end_tick": 6142,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 3,
+          "original_end_tick": 6145,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 4,
+          "original_end_tick": 6145,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 5,
+          "original_end_tick": 6145,
+          "normalized_end_tick": 6144
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_005.json",
+      "midi": "prepared/jazz_005.mid",
+      "prepared_sha256": "307ec4fa16fd768f01510ae582497d05da3f0d992412e9cd002e02b84fb91831",
+      "annotation_sha256": "9d7764cd609a92f4f2af9175956bb1afe0dbb587492fff5393bc105eeadb07e3",
+      "duration_seconds": 54.857088000000005,
+      "melody_notes": 89,
+      "melody_signature_sha256": "f062d21b6a110c3401eea87b499a74641bb834f23b4b69379b4915075bff7b5a",
+      "prior_pilot_matches": [],
+      "artist": "George Bensen",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "In Your Eyes",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_006",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 15,
+      "composition_id": "Ive_Got_the_World_on_a_String",
+      "composition_key": "ivegottheworldonastring",
+      "source_midi": "data/jazz/Ive_Got_the_World_on_a_String.mid",
+      "source_git_blob": "1e4b34aca373ea32f583ce6bcca7837e6bd3bbe6",
+      "source_sha256": "5dfadb20ce23a85b47be4a5f9e0ee5f24398258291c003701be585bdfaf55bad",
+      "original_excerpt_sha256": "3b95dd31eafc32e56841c0598f1a4aeb3cb198fb9845a74d5844a73e87d8c92b",
+      "original_annotation_sha256": "5e3dfba8accd5947d767cfacf9cc79212c971bad170b23ac9d2bb72b24c73a32",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 30695,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 2,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 3,
+          "original_end_tick": 30247,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 4,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 5,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 6,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 7,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 8,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 9,
+          "original_end_tick": 28721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 10,
+          "original_end_tick": 28726,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 11,
+          "original_end_tick": 28724,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 12,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 13,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 14,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 15,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        },
+        {
+          "track": 16,
+          "original_end_tick": 30721,
+          "normalized_end_tick": 30720
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_006.json",
+      "midi": "prepared/jazz_006.mid",
+      "prepared_sha256": "57d533e6f1fd8e72e365919a5d57e5948d40bbafe6de3da57b4e6bebb3bf4f68",
+      "annotation_sha256": "5e3dfba8accd5947d767cfacf9cc79212c971bad170b23ac9d2bb72b24c73a32",
+      "duration_seconds": 30.47616,
+      "melody_notes": 61,
+      "melody_signature_sha256": "e98b93dd697e296c26411e2002de60a375efc0367ec9fd9f973b8c205aabdbc0",
+      "prior_pilot_matches": [],
+      "artist": "Harold Arlen",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Ive Got the World on a String",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_007",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 8,
+      "melody_track": 3,
+      "composition_id": "What_a_Wonderful_World.1",
+      "composition_key": "whatawonderfulworld",
+      "source_midi": "data/jazz/What_a_Wonderful_World.1.mid",
+      "source_git_blob": "78308313bcec23f364ab8e3fc513c3362253b30a",
+      "source_sha256": "4201cef61d51ef03676d31f631f928e378ed20b928328574ef3e83efa2a8a380",
+      "original_excerpt_sha256": "0a565e2a9eac0e9f63402051e07da62a786eb7952808aec70c21e275be361a38",
+      "original_annotation_sha256": "048b48bd62cfcea7826a00b7e2a53c763efa652e18a7b45feb082520710f5189",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 12265,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 12275,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 12265,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 12225,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_007.json",
+      "midi": "prepared/jazz_007.mid",
+      "prepared_sha256": "8b7a980f34d9c8f6c602c97e1d41baeed978bffb37bd749b35b22c10d215534a",
+      "annotation_sha256": "048b48bd62cfcea7826a00b7e2a53c763efa652e18a7b45feb082520710f5189",
+      "duration_seconds": 30.0,
+      "melody_notes": 89,
+      "melody_signature_sha256": "fe50de3d1c7304edb8ecb4ef088cd1c56c93717a9f236507db374f6f22cf59f4",
+      "prior_pilot_matches": [
+        {
+          "prior_case_id": "jazz_What_a_Wonderful_World_1",
+          "prior_split": "test",
+          "match": "exact_source_blob"
+        }
+      ],
+      "artist": "Louis Armstrong",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "What a Wonderful World",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_012",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "When_Your_Lover_Has_Gone",
+      "composition_key": "whenyourloverhasgone",
+      "source_midi": "data/jazz/When_Your_Lover_Has_Gone.mid",
+      "source_git_blob": "61c69c83bfcbba36bb68ded4778a820cd6947aa7",
+      "source_sha256": "010b92d9044eebe51f29fe16a794e0de941df4cd2503c7cf4b2d930eb31ba48d",
+      "original_excerpt_sha256": "cb01a21a09539ae09658d68a756d12b54c3ea263a1a18cacc5463e4390505d0d",
+      "original_annotation_sha256": "2f471f1cf10c594d6103b7e2ece41caaee2dec08eab24e380c434ea0261be757",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24356,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_012.json",
+      "midi": "prepared/jazz_012.mid",
+      "prepared_sha256": "5302a019b36ab3e378b008b0987f707e6993ea03b76271d97410dd0225e58bec",
+      "annotation_sha256": "2f471f1cf10c594d6103b7e2ece41caaee2dec08eab24e380c434ea0261be757",
+      "duration_seconds": 34.909056,
+      "melody_notes": 76,
+      "melody_signature_sha256": "30df90b5a1703b59f1da10a87bbf089c3d79fcf3618faa22228a607888be8692",
+      "prior_pilot_matches": [],
+      "artist": "Einar Aaron Swan",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "When Your Lover Has Gone",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_013",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "Give_Me_the_Night",
+      "composition_key": "givemethenight",
+      "source_midi": "data/jazz/Give_Me_the_Night.mid",
+      "source_git_blob": "0c8e981f79fc112b64523bc7cd382ef2802b0add",
+      "source_sha256": "4d20a9d16572921ddc98c3e1ff382e36410a60c76d2485f870e07244ae4af463",
+      "original_excerpt_sha256": "6a8b4046eac228493a4099d4b85a79568ecd783b96b298e7f39b321135e2f029",
+      "original_annotation_sha256": "9f1f8f8863f4af412e97d7270bf80669881bf3e1e05c3686cae3a9ed5f76f15e",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 6008,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 2,
+          "original_end_tick": 6094,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 3,
+          "original_end_tick": 6092,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 4,
+          "original_end_tick": 6138,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 5,
+          "original_end_tick": 6088,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 6,
+          "original_end_tick": 6075,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 7,
+          "original_end_tick": 6105,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 8,
+          "original_end_tick": 6096,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 9,
+          "original_end_tick": 6125,
+          "normalized_end_tick": 6144
+        },
+        {
+          "track": 10,
+          "original_end_tick": 3145,
+          "normalized_end_tick": 6144
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_013.json",
+      "midi": "prepared/jazz_013.mid",
+      "prepared_sha256": "e61e17de6172aa69cdb79e7cf733bd3d5e571d144ca4fa4e8881d381a2a3861c",
+      "annotation_sha256": "9f1f8f8863f4af412e97d7270bf80669881bf3e1e05c3686cae3a9ed5f76f15e",
+      "duration_seconds": 34.285696,
+      "melody_notes": 92,
+      "melody_signature_sha256": "7debd7496b74a9491ddcd09acee3f93a39fe97cd945f4acd5c9fa01ff6eadd9e",
+      "prior_pilot_matches": [],
+      "artist": "George Bensen",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Give Me the Night",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_014",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 0,
+      "composition_id": "The_Girl_From_Ipanema",
+      "composition_key": "thegirlfromipanema",
+      "source_midi": "data/jazz/The_Girl_From_Ipanema.mid",
+      "source_git_blob": "e90c11b2ffa7701051d4a4b18bf3fec93d34d0ec",
+      "source_sha256": "f473a1bd88a16ed79ee453f462d5b89517a412b366366972c410bb6604fc12f7",
+      "original_excerpt_sha256": "89f5de925a86117ce1d1fc79aa2f39dc7dc4ec8debeb49eddfe3ef99aa9d647e",
+      "original_annotation_sha256": "ffdb23a88779cf4a35931c4736360d5a2fa04ef8799bb61a6566c983e458c34c",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 36865,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 4,
+          "original_end_tick": 36860,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 5,
+          "original_end_tick": 36860,
+          "normalized_end_tick": 36864
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_014.json",
+      "midi": "prepared/jazz_014.mid",
+      "prepared_sha256": "ea52d86adce53a4323fd379eb315b696a2557158438fa3977e394c1c2cd744f1",
+      "annotation_sha256": "ffdb23a88779cf4a35931c4736360d5a2fa04ef8799bb61a6566c983e458c34c",
+      "duration_seconds": 44.30764799999999,
+      "melody_notes": 85,
+      "melody_signature_sha256": "bdded8e905149b2e60ae976da94d3e6b0a0fa0e9d0fe5782ca78846c97dafd06",
+      "prior_pilot_matches": [],
+      "artist": "Antonio Carlos Jobim",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "The Girl From Ipanema",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "case_id": "rock_001",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "Nix_wie_bessher",
+      "composition_key": "nixwiebessher",
+      "source_midi": "data/rock/Nix_wie_bessher.mid",
+      "source_git_blob": "d72db10c1a4dcf8f54651a6dff6daca2d13a2cfc",
+      "source_sha256": "2f69d5f7a6e45cdf9d5d5c221b1901acdacd137a2b3d537b58ec841095b7e6ad",
+      "original_excerpt_sha256": "d091ae5253cfa88a520ca6b5a48ac050458d70d1d2668badb081066a015bffe9",
+      "original_annotation_sha256": "9f7af71206b142e64b07d48c3941b97b81082fa6e98cae580c1d653822afb9de",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 12239,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 11673,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 12101,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 12281,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 12285,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 6,
+          "original_end_tick": 11573,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 7,
+          "original_end_tick": 11903,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 8,
+          "original_end_tick": 12287,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_001.json",
+      "midi": "prepared/rock_001.mid",
+      "prepared_sha256": "954c36e1e3291fc4eedddf5d320f5d06420780a8b4b49e4f4532610b3d79e6b7",
+      "annotation_sha256": "9f7af71206b142e64b07d48c3941b97b81082fa6e98cae580c1d653822afb9de",
+      "duration_seconds": 31.219456,
+      "melody_notes": 45,
+      "melody_signature_sha256": "4bb88d86911c4658cbc86ae33a79eef84f92df882b6da4bf176c3dba901d46cb",
+      "prior_pilot_matches": [],
+      "artist": "BAP",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Nix wie bessher",
+      "upstream_annotation_changed_fields": [
+        "provenance"
+      ]
+    },
+    {
+      "case_id": "rock_004",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 3,
+      "composition_id": "When_I_Come_Around",
+      "composition_key": "whenicomearound",
+      "source_midi": "data/rock/When_I_Come_Around.mid",
+      "source_git_blob": "56c1005bef56f4a6ecf24e8b403b6c1370abc6e1",
+      "source_sha256": "768d41047d26a4f3bc92099264a4200279bd1e936be79c31b48a3616c0ee12a6",
+      "original_excerpt_sha256": "e5679667933b836587f95da98a787e46f96d20ae60088436f6abbd906764d558",
+      "original_annotation_sha256": "19eebe0716257daa4d494be88428ec1b98c8dd5e04b7ecf21c5fe2a54a0e48e3",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 2,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 3,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        },
+        {
+          "track": 4,
+          "original_end_tick": 7681,
+          "normalized_end_tick": 7680
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_004.json",
+      "midi": "prepared/rock_004.mid",
+      "prepared_sha256": "0f33fd9c5908d0b5b9f4835839bc85d5595e89ded7a6238dae55aed9a70e6a00",
+      "annotation_sha256": "19eebe0716257daa4d494be88428ec1b98c8dd5e04b7ecf21c5fe2a54a0e48e3",
+      "duration_seconds": 39.183616,
+      "melody_notes": 81,
+      "melody_signature_sha256": "d33909cc67633298af595f34498938dc8162cc8696ef35428b39068e8233e4f3",
+      "prior_pilot_matches": [
+        {
+          "prior_case_id": "rock_When_I_Come_Around",
+          "prior_split": "test",
+          "match": "exact_source_blob"
+        }
+      ],
+      "artist": "Green Day",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "When I Come Around",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_006",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 5,
+      "composition_id": "Dont_Cry",
+      "composition_key": "dontcry",
+      "source_midi": "data/rock/Dont_Cry.mid",
+      "source_git_blob": "f786f777f59bb6b9da10605fcd0c6dc9eae6ec9e",
+      "source_sha256": "46b0e60639e1a03e6ac0a7f1deb82af94433cc06c85f269d45d8db7a80da1d08",
+      "original_excerpt_sha256": "3343a1f75fae172936c9d24b0e9df69d9b528f1cbe15a5ccf2cf3dc4d57e17c7",
+      "original_annotation_sha256": "2ba780be20397070122c96acb361a08cb8e680b04c69f516ec6c73ceb93c3a2b",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 36841,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 2,
+          "original_end_tick": 36841,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 3,
+          "original_end_tick": 1521,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 4,
+          "original_end_tick": 16865,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 5,
+          "original_end_tick": 1521,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 6,
+          "original_end_tick": 36841,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 7,
+          "original_end_tick": 36865,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 8,
+          "original_end_tick": 1521,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 9,
+          "original_end_tick": 16881,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 10,
+          "original_end_tick": 28769,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 11,
+          "original_end_tick": 35305,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 12,
+          "original_end_tick": 36833,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 13,
+          "original_end_tick": 16881,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 14,
+          "original_end_tick": 36705,
+          "normalized_end_tick": 36864
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_006.json",
+      "midi": "prepared/rock_006.mid",
+      "prepared_sha256": "70327c5023e0cbf3be29daf5b137b646864c5319a499f56dbd676325ca21d686",
+      "annotation_sha256": "2ba780be20397070122c96acb361a08cb8e680b04c69f516ec6c73ceb93c3a2b",
+      "duration_seconds": 39.451968,
+      "melody_notes": 72,
+      "melody_signature_sha256": "6183881d77b1c05b7df130af0aa04fd049d7a8c17b9268dd2ec29b78d8477b71",
+      "prior_pilot_matches": [],
+      "artist": "Guns N\u2019 Roses",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Dont Cry",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_009",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 3,
+      "composition_id": "The_Flame",
+      "composition_key": "theflame",
+      "source_midi": "data/rock/The_Flame.mid",
+      "source_git_blob": "d5b0a83819b09ea8df946c2f37d969e3e81c72c9",
+      "source_sha256": "eac6169dc695b749c5e6571763f880fd05f6fcfc2a790fee765dfc328b40586d",
+      "original_excerpt_sha256": "fcde2df484487ea5ae4c886955b3d38efdd84919d8d62125c14b6aaa260816e6",
+      "original_annotation_sha256": "4b3f49efd8362220a4fc36688fc4d5064c6a8bd985ab37741535f4e6ec46dbfc",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 6924,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 12289,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 12241,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 6,
+          "original_end_tick": 12227,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 7,
+          "original_end_tick": 12252,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 8,
+          "original_end_tick": 12267,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_009.json",
+      "midi": "prepared/rock_009.mid",
+      "prepared_sha256": "f37777dd835b2c199626684e3c23e66e0b009ee8aed7043881bde091af60a7ce",
+      "annotation_sha256": "4b3f49efd8362220a4fc36688fc4d5064c6a8bd985ab37741535f4e6ec46dbfc",
+      "duration_seconds": 37.281535999999996,
+      "melody_notes": 53,
+      "melody_signature_sha256": "ead87a3c8bd73605681bdba938a0bef6a2a05188e0c201ba5a94437a759fe1cd",
+      "prior_pilot_matches": [],
+      "artist": "Cheap Trick",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "The Flame",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "rock_011",
+      "source_style": "rock",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 3,
+      "composition_id": "86",
+      "composition_key": "86",
+      "source_midi": "data/rock/86.mid",
+      "source_git_blob": "902ae2ff181146c9815da3e37ee11455c5266f7a",
+      "source_sha256": "f2d381d00f71a4cba5f96a1acab1420d5a40b0ec74dc1ae29aac199358060e03",
+      "original_excerpt_sha256": "6df0e3d4d249ca426b7f3fa1ece4a089d272ffe5e0046636c6ba64bd350d8413",
+      "original_annotation_sha256": "5ec77bdf0a52f267f88ffc50b533ee1b8605dc9bfacb1f8fb96277f792173045",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 36801,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 2,
+          "original_end_tick": 36801,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 3,
+          "original_end_tick": 36801,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 4,
+          "original_end_tick": 36801,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 5,
+          "original_end_tick": 36801,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 6,
+          "original_end_tick": 36865,
+          "normalized_end_tick": 36864
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/rock_011.json",
+      "midi": "prepared/rock_011.mid",
+      "prepared_sha256": "da5e9a14deeecb5f36491b117aa62cd9a94b1d553e9e50ac49398f3c475d98dd",
+      "annotation_sha256": "5ec77bdf0a52f267f88ffc50b533ee1b8605dc9bfacb1f8fb96277f792173045",
+      "duration_seconds": 30.315744,
+      "melody_notes": 171,
+      "melody_signature_sha256": "e64ffe29bb09aa2a24c0202acccf0bc77ee25e404e1a911f82c04c972194fb0e",
+      "prior_pilot_matches": [],
+      "artist": "Green Day",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "86",
+      "upstream_annotation_changed_fields": []
+    },
+    {
+      "case_id": "jazz_008",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 4,
+      "composition_id": "Let_There_Be_Love",
+      "composition_key": "lettherebelove",
+      "source_midi": "data/jazz/Let_There_Be_Love.mid",
+      "source_git_blob": "8b1c5aefd1db3a9469af7654e1c9df694c83b990",
+      "source_sha256": "cc6232c727c81d4eee78c586697e61f727ae0bbcc7b9a35df4279b456631a53a",
+      "original_excerpt_sha256": "6a724c9d2df55a6042c0d242637362ae9c590321642ba758713c0e172340717a",
+      "original_annotation_sha256": "a89183816ef4d39495d0589b8ace89e7c43c03971ba34c286468472ee2bc5ff9",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24565,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 22937,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 23813,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 24565,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_008.json",
+      "midi": "prepared/jazz_008.mid",
+      "prepared_sha256": "8b5c45ee24fec803d05d394271d926dd8ae4e580e3998e9f3d9a2d3e79305d90",
+      "annotation_sha256": "a89183816ef4d39495d0589b8ace89e7c43c03971ba34c286468472ee2bc5ff9",
+      "duration_seconds": 32.0,
+      "melody_notes": 168,
+      "melody_signature_sha256": "b5a240d6390172c219befb9c0d5065dc59d892dfb6760ca6e9d919665106e4ea",
+      "prior_pilot_matches": [
+        {
+          "prior_case_id": "jazz_Let_There_Be_Love",
+          "prior_split": "test",
+          "match": "exact_source_blob"
+        }
+      ],
+      "artist": "Nat King Cole",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Let There Be Love",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_009",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 2,
+      "composition_id": "Dont_Worry_Be_Happy",
+      "composition_key": "dontworrybehappy",
+      "source_midi": "data/jazz/Dont_Worry_Be_Happy.mid",
+      "source_git_blob": "62a416732076d3cbe114ae29e4005db9e43a7e13",
+      "source_sha256": "e839c5c1c701bc400e83b523cae2b041779f8803096f025a5aae75d09453616c",
+      "original_excerpt_sha256": "e43ce276efa46b3d2286ccbcf236f05484e8e6c231e27b8873a0907cb0bc4e06",
+      "original_annotation_sha256": "9197bbb725134c53979c817e60ae0f347e6f69fd5f4bc752f3402eb56157cd94",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 2,
+          "original_end_tick": 3024,
+          "normalized_end_tick": 3072
+        },
+        {
+          "track": 3,
+          "original_end_tick": 3024,
+          "normalized_end_tick": 3072
+        },
+        {
+          "track": 4,
+          "original_end_tick": 3024,
+          "normalized_end_tick": 3072
+        },
+        {
+          "track": 5,
+          "original_end_tick": 2440,
+          "normalized_end_tick": 3072
+        },
+        {
+          "track": 7,
+          "original_end_tick": 3058,
+          "normalized_end_tick": 3072
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_009.json",
+      "midi": "prepared/jazz_009.mid",
+      "prepared_sha256": "b270423039b689897d2275c727a4539e406017142d3c822bcfc73fbca9bd03d4",
+      "annotation_sha256": "9197bbb725134c53979c817e60ae0f347e6f69fd5f4bc752f3402eb56157cd94",
+      "duration_seconds": 32.0,
+      "melody_notes": 89,
+      "melody_signature_sha256": "4302d94f889dfd7969f50b725f8f22d7b06da14744840ecfbc30afaea1c0ba10",
+      "prior_pilot_matches": [],
+      "artist": "Bobby McFerrin",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Dont Worry Be Happy",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_010",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 1,
+      "composition_id": "Orpheus",
+      "composition_key": "orpheus",
+      "source_midi": "data/jazz/Orpheus.mid",
+      "source_git_blob": "d6fd201abb492b1292ded195dd084fdcff4cf18e",
+      "source_sha256": "d6bd2382c4a8093510389fee82338cf08b5633f8186795674bd13e0ba183729e",
+      "original_excerpt_sha256": "a3a5b1b4f1374f5bd9f675513650b8792c4c0dbfb4706f019900e900973963ed",
+      "original_annotation_sha256": "eaae740270c26e0b2f2dfc5044bea23b223e46ba0d5139f07f59ef0cac0a04ae",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 12269,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 2,
+          "original_end_tick": 12253,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 3,
+          "original_end_tick": 11917,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 4,
+          "original_end_tick": 8803,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 5,
+          "original_end_tick": 11911,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 6,
+          "original_end_tick": 11901,
+          "normalized_end_tick": 12288
+        },
+        {
+          "track": 7,
+          "original_end_tick": 12054,
+          "normalized_end_tick": 12288
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_010.json",
+      "midi": "prepared/jazz_010.mid",
+      "prepared_sha256": "95529f6d1b4a46744d9faef6f9fc660343ad83c5ff2ab30d4b817379cf464f62",
+      "annotation_sha256": "eaae740270c26e0b2f2dfc5044bea23b223e46ba0d5139f07f59ef0cac0a04ae",
+      "duration_seconds": 33.68416,
+      "melody_notes": 62,
+      "melody_signature_sha256": "38c038dc059c0d6f23664465bced4e69cd4f87cf4e7264ee97fe6da81d4ba29b",
+      "prior_pilot_matches": [],
+      "artist": "Egberto Gismonti",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "Orpheus",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_011",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 24,
+      "melody_track": 5,
+      "composition_id": "When_the_Saints_Go_Marching_In",
+      "composition_key": "whenthesaintsgomarchingin",
+      "source_midi": "data/jazz/When_the_Saints_Go_Marching_In.mid",
+      "source_git_blob": "a91a9ae09f1e86afc4f9986f3c7ee80c806ed4d2",
+      "source_sha256": "c9fec7461a3f0033001e73f1cd0988c4595ae1830e64ff49c6bdd0644452c799",
+      "original_excerpt_sha256": "25e49d35c12b5e2a1ae86599e482f857a35c54b85a8a8f4675fc5ccb807744bc",
+      "original_annotation_sha256": "613a8ba64456e7600576d0c4e40715464ddd36fe758ffc57dca6aa18c64fa32a",
+      "original_loader": {
+        "passed": true,
+        "error": null
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 35728,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 2,
+          "original_end_tick": 36752,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 3,
+          "original_end_tick": 36848,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 4,
+          "original_end_tick": 36848,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 5,
+          "original_end_tick": 36840,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 6,
+          "original_end_tick": 36740,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 7,
+          "original_end_tick": 36832,
+          "normalized_end_tick": 36864
+        },
+        {
+          "track": 8,
+          "original_end_tick": 36865,
+          "normalized_end_tick": 36864
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_011.json",
+      "midi": "prepared/jazz_011.mid",
+      "prepared_sha256": "d06ca4963bf6e34390b91e4bde25ae82a11bce20f2fa59a95e02679798c49589",
+      "annotation_sha256": "613a8ba64456e7600576d0c4e40715464ddd36fe758ffc57dca6aa18c64fa32a",
+      "duration_seconds": 41.739072,
+      "melody_notes": 78,
+      "melody_signature_sha256": "2ca34ad21726c2ab10a10358aa48fe3f4e56b8c0fcfa6cdea1f04630ac85e999",
+      "prior_pilot_matches": [],
+      "artist": "Traditional",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "When the Saints Go Marching In",
+      "upstream_annotation_changed_fields": [
+        "chords"
+      ]
+    },
+    {
+      "case_id": "jazz_015",
+      "source_style": "jazz",
+      "split": "train",
+      "bars": 16,
+      "melody_track": 5,
+      "composition_id": "The_Girl_From_Ipanema_Garota_de_Ipanema_.1",
+      "composition_key": "thegirlfromipanemagarotadeipanema",
+      "source_midi": "data/jazz/The_Girl_From_Ipanema_Garota_de_Ipanema_.1.mid",
+      "source_git_blob": "bb3226d85f7589fec3b7cde2071fb0af35c36f69",
+      "source_sha256": "c71d149865c82df503f555949abb910727111e18872a4dc1153e140f42d41df6",
+      "original_excerpt_sha256": "c4e010a7c077110e8c504cad550fe015be9850b96478615c70c61e52573c0a1e",
+      "original_annotation_sha256": "4273e7be86e1eb5b33b260ab28c6b934bda3513b71b63c55f04e32d34e46182c",
+      "original_loader": {
+        "passed": false,
+        "error": "MIDI end time must match annotated length; crop the file first"
+      },
+      "endpoint_metadata_changes": [
+        {
+          "track": 1,
+          "original_end_tick": 24225,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 2,
+          "original_end_tick": 23399,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 3,
+          "original_end_tick": 23081,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 4,
+          "original_end_tick": 21559,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 5,
+          "original_end_tick": 24521,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 6,
+          "original_end_tick": 24445,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 7,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 8,
+          "original_end_tick": 24527,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 9,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 10,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 11,
+          "original_end_tick": 24011,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 12,
+          "original_end_tick": 23769,
+          "normalized_end_tick": 24576
+        },
+        {
+          "track": 13,
+          "original_end_tick": 24577,
+          "normalized_end_tick": 24576
+        }
+      ],
+      "non_endpoint_events_unchanged": true,
+      "annotation": "prepared/jazz_015.json",
+      "midi": "prepared/jazz_015.mid",
+      "prepared_sha256": "089aac30ce2c2fa8f93da9621239aab24488a870e20e80ecfbd6e2a94fad118f",
+      "annotation_sha256": "4273e7be86e1eb5b33b260ab28c6b934bda3513b71b63c55f04e32d34e46182c",
+      "duration_seconds": 30.47616,
+      "melody_notes": 160,
+      "melody_signature_sha256": "b99c15b96755c6922c77ef48a7a314a7fe87640b6314234444f250e6ac4c8156",
+      "prior_pilot_matches": [],
+      "artist": "Antonio Carlos Jobim",
+      "annotation_review": "No completed hash-bound review supplied",
+      "licence_review": "not_recorded; upstream says TODO",
+      "title": "The Girl From Ipanema Garota de Ipanema",
+      "upstream_annotation_changed_fields": []
+    }
+  ],
+  "original_split_required": "train"
+}
