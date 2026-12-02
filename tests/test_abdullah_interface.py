@@ -36,6 +36,7 @@ class InterfaceWidgetTests(unittest.TestCase):
 
     def app_with_source(self):
         app = AppTest.from_file(str(APP)).run(timeout=20)
+        app.radio[0].set_value("Play prepared MIDI").run(timeout=20)
         return app.file_uploader[0].set_value(("source.mid", midi_bytes(), "audio/midi")).run(timeout=20)
 
     def test_upload_validation_and_melody_and_style_choices(self):

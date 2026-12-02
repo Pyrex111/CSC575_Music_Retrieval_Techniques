@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "automated_tests_passed": 87,
+  "automated_test_runtime_seconds": 10.87,
+  "automated_test_command": "python -m pytest -q",
+  "planned_grid_conditions": 270,
+  "grid_passes": 270,
+  "matched_conditions": 60,
+  "raw_audit_passes": 60,
+  "b0_exact_note_preservation_cases": 10,
+  "b0_one_microsecond_metadata_repairs": 2,
+  "rendered_clips": 70,
+  "rendered_clips_validated": true,
+  "example_raw_audit_passes": 12,
+  "matching_render_handoff_hashes": 70,
+  "listener_responses_collected": 0,
+  "final_evaluation_ready": false,
+  "limitations": [
+    "Upstream frozen manifest checksum is stale",
+    "jazz_020 prepared excerpt is not replaced",
+    "Five current test compositions have prior pilot exposure",
+    "Final hash-bound annotation reviews are absent",
+    "Six-method development kit is not the final balanced listener study"
+  ]
+}

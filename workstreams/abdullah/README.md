@@ -2,7 +2,7 @@
 
 This workstream implements Objective 1 through PI5 on the documented synthetic demonstration set. It renders MIDI exports with FluidSynth, applies the same loudness procedure to each file, and records WAV validation and timing. The PI5 runner compares two SoundFonts on matched inputs. The [progress record](../../docs/abdullah_progress.md) describes the inputs and measured results.
 
-The [demonstration interface](app.py) also implements Objective 2 PI1 and PI2 using uploaded source MIDI and a prepared transformed MIDI export.
+The [demonstration interface](app.py) now also connects supplied annotations to automatic arrangement, validated rendering, configuration logging, replay and a phrase-aligned piano roll. [Complete demonstration guide](../../docs/abdullah_demo.md). PI4 technical checks cover the supplied examples in both directions; final reviewed-example agreement remains pending.
 
 ## Setup
 
@@ -101,6 +101,8 @@ CSC575_TEST_SOUNDFONT=/usr/share/sounds/sf2/FluidR3_GM.sf2 \
 ```
 
 ## Demonstration interface for Objective 2 PI1 and PI2
+
+This section documents the retained **Play prepared MIDI** mode. The default **Generate arrangement** mode and Objective 2 PI3–PI5 are documented in the [complete workflow guide](../../docs/abdullah_demo.md). Choose **Play prepared MIDI** before following the prepared-export steps below.
 
 Use Python 3.11 or newer for the interface. Install the existing FluidSynth, FFmpeg, and SoundFont dependencies above, activate the virtual environment, and run these commands from the repository root.
 

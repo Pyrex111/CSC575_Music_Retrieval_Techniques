@@ -48,3 +48,11 @@ The local `abdullah/demo-integration` branch adds the PI1/PI2 interface, built f
 | **PI2 basic** | Implemented source and prepared-transformed playback with the existing renderer and four MIDI/WAV download controls. Playback assets are invalidated when the relevant inputs or settings change. Transformed input is supplied as an exported MIDI from the arrangement backend. |
 
 All 20 tests passed with synthesis enabled and no skipped tests. The Streamlit widget harness exercised valid and malformed uploads, selection changes, missing/failed renderers, stale-preview invalidation, both players, and download control state. Two original backend example pairs also exercised the actual download payloads and produced stereo PCM16 WAVs with 1,433,250 frames at 44,100 Hz. The cloud browser could not reach the local preview server, so live browser visual inspection remains unverified. [Recorded checks](../results/abdullah_interface/verification.json)
+
+## Objective 2 complete-workflow checkpoint
+
+The automatic path now connects supplied MIDI/annotation analysis, Taimoor's unchanged adaptive arranger, preservation metrics/raw-event audit, the existing renderer, source/output playback and downloads, configuration/failure logs and replay bundles. The new phrase-aligned piano roll highlights the selected source melody and its protected output counterpart.
+
+The merged suite passes 128 tests with no skips; 41 are Abdullah test methods. The two supplied development cases pass both-direction technical checks. CLI replays produce identical transformed MIDI, both WAVs and both comparison artifacts in this environment. Startup returned HTTP 200; no live browser visual or macOS execution is claimed.
+
+PI3 and PI5 are implemented. PI4 technical validation and reproduction cover the supplied examples; final agreement on reviewed examples still requires the preparation/reviewer handoff. Existing corpus replacement, freeze/split and independent listening tasks remain with their owners. See the [complete demo guide](abdullah_demo.md) and [new evidence](../results/abdullah_workflow/README.md). This does not change the historical progress-report PDF.

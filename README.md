@@ -204,6 +204,49 @@ Each member has two objectives and five indicators per objective: two basic, two
 - **PI4 (expected):** Run ablations removing adaptive selection and continuity constraints, analyze per-composition results, and relate findings to the observed musical outputs.
 - **PI5 (advanced):** Conduct a sensitivity study of style-distance and continuity weights, using validation data for selection and reporting the trade-offs on the frozen final configuration.
 
+### Progress checkpoint: 3 November 2026
+
+A standalone arrangement prototype is available in [Taimoor's workstream](workstreams/taimoor/README.md). It implements a reviewed MIDI/annotation contract, chord-aware pattern adaptation, phrase-level dynamic programming, repeated-phrase constraints, and an experiment runner with fixed-pattern and continuity-ablation comparisons.
+
+Initial verification used four original synthetic excerpts lasting 32 or 48 seconds. All 16 exported conditions passed the implemented melody, tempo, duration, metre, and phrase-marker checks. The automated suite contains 35 passing cases, including an independent brute-force check of the selection objective. These are engineering results, not evidence of perceptual genre quality or a completed real-song held-out evaluation.
+
+The [detailed progress record](docs/taimoor_progress.md) maps evidence to each indicator and proposes stronger advanced indicators for review. Real-music integration, validation-based parameter selection, listening evaluation, learned ranking, and the advanced robustness study remain pending. The existing design objectives above remain the approved specification.
+
+### Integration checkpoint: 20 November 2026
+
+The [team report inventory](docs/team_progress_inventory.md) records available
+reports and current handoffs. Taimoor's [prepared-corpus adapter](results/taimoor_handoff/README.md)
+loads all 60 of Smit's annotated excerpts after lossless end-of-track metadata
+normalization. Thirty training compositions produce 120/120 technically valid
+comparison outputs and raw-event audit passes; the automated suite passes 54
+tests. A cross-split composition variant, prior pilot exposure in five proposed
+test compositions, and missing annotation/provenance review remain blockers for
+final evaluation. No validation/test outputs or listener ratings are claimed
+by this new checkpoint. The approved objectives above are unchanged.
+
+### Advanced development checkpoint: 21 November 2026
+
+Taimoor's [learned extension and team handoff](docs/taimoor_advanced_handoff.md)
+integrates Vinay's pinned model/scoring code with constrained candidate
+selection. The [development evidence](results/taimoor_advanced/README.md) records
+a 20-fitting/10-development-check model drawn only from original training inputs,
+270/270 sensitivity conditions and 60/60 matched comparisons passing technical
+and raw-MIDI audits, and 76 passing tests. A proposed split and blank review/
+rendering handoffs support coordination. Final held-out and human-listening
+evaluation remain pending; the original approved indicators are retained.
+
+### Team integration checkpoint: 1 December 2026
+
+Taimoor's [current integration record](docs/taimoor_december_integration.md)
+uses Smit's current B0/templates and updated original-training annotations,
+Vinay's unchanged model functions, and Abdullah's current renderer. The refreshed
+development grid passes 270/270 conditions; all 60 matched outputs pass raw-MIDI
+audits; 70 listening clips are rendered; and 87 automated tests pass. The
+[evidence bundle](results/taimoor_team_integration_20261201/README.md) includes
+examples in both directions and reproduction commands. The `jazz_020`
+replacement, manifest freeze/split decisions and genuine annotation/listening
+reviews still block final evaluation. The approved objectives above are retained.
+
 ## Vinay Kumar Devarakonda
 
 ### Objective 1: Develop and critically validate a symbolic style representation
@@ -244,9 +287,13 @@ Each member has two objectives and five indicators per objective: two basic, two
 
 The [audio rendering workstream](workstreams/abdullah/README.md) implements Objective 1 through PI5 on the documented synthetic demonstration fixtures. The original PI1-PI4 run produced five reference WAVs and 12 matched B0/B1/M WAVs across both transfer directions. All 17 passed audio validation. The [PI5 SoundFont comparison](results/abdullah_soundfont_comparison/README.md) adds 16 renders under TimGM6mb and FluidR3, with eight matched pairs and measured acoustic differences. See the [progress record](docs/abdullah_progress.md) for the measurements, setup, and reproducible commands.
 
-### Demonstration interface checkpoint
+### Prepared-playback interface checkpoint
 
 Objective 2 PI1 and PI2 have a local [Streamlit interface](workstreams/abdullah/app.py) for supported MIDI uploads, melody-track and target-style selection, source/transformed audio playback, and MIDI/WAV downloads. The interface accepts a prepared transformed MIDI exported by the arrangement backend and uses the existing renderer for both previews. [Setup and use](workstreams/abdullah/README.md#demonstration-interface-for-objective-2-pi1-and-pi2) · [Verification](results/abdullah_interface/verification.json)
+
+### Complete demonstration workflow checkpoint
+
+The interface now adds Objective 2 PI3 and PI5: supplied MIDI/annotation analysis, Taimoor's unchanged adaptive arranger, reopened-MIDI preservation checks and raw-event audit, consistent source/output rendering, configuration and failure logs, downloadable replay bundles, and a phrase-aligned piano roll highlighting melody and accompaniment. The current team backend and both committed development examples are included. PI4 technical validation covers Rock-to-Jazz and Jazz-to-Rock; final agreement on musically reviewed demonstration inputs remains pending. [Demonstration and reproduction guide](docs/abdullah_demo.md) · [New evidence](results/abdullah_workflow/README.md). The earlier prepared-playback mode and its evidence remain available.
 
 ## Risks and contingencies
 
