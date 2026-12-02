@@ -1,0 +1,7 @@
+condition,total_cases,same_note_count,same_pitches,same_onsets,same_durations,melody_preserved,tempo_preserved,bar_count_preserved,phrase_labels_preserved,phrase_boundaries_preserved,phrase_markers_preserved,overall_preserved
+adaptive,10,10,10,10,10,10,10,10,10,10,10,10
+development_selected,10,10,10,10,10,10,10,10,10,10,10,10
+fixed,10,10,10,10,10,10,10,10,10,10,10,10
+instrument_only,10,10,10,10,10,10,10,10,10,10,10,10
+learned,10,10,10,10,10,10,10,10,10,10,10,10
+no_continuity,10,10,10,10,10,10,10,10,10,10,10,10

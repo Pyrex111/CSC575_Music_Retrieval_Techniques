@@ -4,11 +4,18 @@ import json
 from pathlib import Path
 
 import joblib
+import matplotlib.pyplot as plt
 import pandas as pd
 import pretty_midi
+
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import classification_report, confusion_matrix, f1_score
+from sklearn.metrics import (
+    classification_report,
+    confusion_matrix,
+    ConfusionMatrixDisplay,
+    f1_score,
+)
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -40,6 +47,7 @@ def load_dataset(csv_path):
         column for column in REQUIRED_COLUMNS
         if column not in data.columns
     ]
+
     if missing:
         raise ValueError(f"Missing columns: {missing}")
 
@@ -83,7 +91,7 @@ def build_feature_table(data, dataset_directory):
 
         melody_index = int(item.get("melody_track_index", 0))
 
-        # Load the MIDI file as a PrettyMIDI object.
+        # Load the MIDI file.
         midi = pretty_midi.PrettyMIDI(str(midi_path))
 
         # Extract accompaniment style descriptors.
@@ -231,6 +239,47 @@ def train_and_select_model(feature_table):
     return best_model, metrics, errors
 
 
+def save_confusion_matrix(errors, output_directory):
+    # Use the actual predictions from the held-out test split.
+    matrix = confusion_matrix(
+        errors["genre"],
+        errors["predicted_genre"],
+        labels=["jazz", "rock"],
+    )
+
+    display = ConfusionMatrixDisplay(
+        confusion_matrix=matrix,
+        display_labels=["Jazz", "Rock"],
+    )
+
+    fig, ax = plt.subplots(figsize=(5, 4))
+
+    display.plot(
+        ax=ax,
+        cmap="Blues",
+        values_format="d",
+        colorbar=False,
+    )
+
+    ax.set_title("Jazz vs Rock Classification")
+    ax.set_xlabel("Predicted genre")
+    ax.set_ylabel("Actual genre")
+
+    fig.tight_layout()
+
+    image_path = output_directory / "confusion_matrix.png"
+
+    fig.savefig(
+        image_path,
+        dpi=300,
+        bbox_inches="tight",
+    )
+
+    plt.close(fig)
+
+    print(f"Confusion matrix saved to: {image_path}")
+
+
 def save_results(model, metrics, errors, output_directory):
     output_directory = Path(output_directory)
 
@@ -253,6 +302,12 @@ def save_results(model, metrics, errors, output_directory):
     errors.to_csv(
         output_directory / "test_predictions.csv",
         index=False,
+    )
+
+    # Save the confusion matrix figure for the progress report.
+    save_confusion_matrix(
+        errors,
+        output_directory,
     )
 
     print(f"\nResults saved to: {output_directory}")

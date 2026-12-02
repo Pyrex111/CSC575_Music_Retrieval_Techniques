@@ -144,7 +144,14 @@ def calculate_onset_position_histogram(midi, melody_track_index):
             position = (note.start - beats[beat_index]) / beat_duration
             position = position % 1
 
-            bin_index = min(int(position * 4), 3)
+            subdivision = position * 4
+            nearest_boundary = round(subdivision)
+
+            # Correct floating-point errors at subdivision boundaries
+            if abs(subdivision - nearest_boundary) <= 1e-7:
+                subdivision = nearest_boundary
+
+            bin_index = int(np.floor(subdivision)) % 4
             onset_counts[bin_index] += 1
 
     total_onsets = np.sum(onset_counts)

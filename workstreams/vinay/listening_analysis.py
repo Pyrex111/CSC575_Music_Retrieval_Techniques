@@ -1,12 +1,17 @@
 import argparse
 import json
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from listening_evaluation import (
+    METHODS,
+    EXTENDED_METHODS,
+    normalize_method,
+)
 
-METHODS = ("B0", "B1", "M")
 
 QUESTIONS = (
     "style_fit",
@@ -14,11 +19,20 @@ QUESTIONS = (
     "musical_coherence",
 )
 
-COMPARISONS = (
-    ("B0", "B1"),
-    ("B0", "M"),
-    ("B1", "M"),
-)
+COMPARISONS = tuple(combinations(METHODS, 2))
+
+
+def get_methods(data):
+    observed = set(data["method"])
+
+    if not observed.issubset(EXTENDED_METHODS):
+        raise ValueError("Unknown arrangement method.")
+
+    return tuple(
+        method
+        for method in EXTENDED_METHODS
+        if method in observed
+    )
 
 
 def load_study_data(responses_path, private_key_path):
@@ -65,14 +79,12 @@ def load_study_data(responses_path, private_key_path):
 
     if missing_responses:
         raise ValueError(
-            "Missing response columns: "
-            f"{sorted(missing_responses)}"
+            f"Missing response columns: {sorted(missing_responses)}"
         )
 
     if missing_key:
         raise ValueError(
-            "Missing private-key columns: "
-            f"{sorted(missing_key)}"
+            f"Missing private-key columns: {sorted(missing_key)}"
         )
 
     if responses.empty or private_key.empty:
@@ -80,7 +92,10 @@ def load_study_data(responses_path, private_key_path):
             "Responses and private key cannot be empty."
         )
 
-    identifiers = ["participant_id", "trial_id"]
+    identifiers = [
+        "participant_id",
+        "trial_id",
+    ]
 
     for name, frame in (
         ("responses", responses),
@@ -125,9 +140,25 @@ def load_study_data(responses_path, private_key_path):
                 f"Blank {column} in private key."
             )
 
-    if not private_key["method"].isin(METHODS).all():
+    private_key["method"] = (
+        private_key["method"].map(normalize_method)
+    )
+
+    if not private_key["method"].isin(EXTENDED_METHODS).all():
         raise ValueError(
             "Private key contains unknown methods."
+        )
+
+    group_columns = [
+        "participant_id",
+        "composition_id",
+        "target_genre",
+        "method",
+    ]
+
+    if private_key.duplicated(group_columns).any():
+        raise ValueError(
+            "Duplicate participant/composition/method entries."
         )
 
     for question in QUESTIONS:
@@ -148,6 +179,10 @@ def load_study_data(responses_path, private_key_path):
                 f"{question} must use integer ratings."
             )
 
+    responses = responses[
+        identifiers + list(QUESTIONS)
+    ]
+
     merged = responses.merge(
         private_key,
         on=identifiers,
@@ -162,13 +197,6 @@ def load_study_data(responses_path, private_key_path):
         )
 
     merged = merged.drop(columns="_merge")
-
-    group_columns = [
-        "participant_id",
-        "composition_id",
-        "target_genre",
-        "method",
-    ]
 
     if merged.duplicated(group_columns).any():
         raise ValueError(
@@ -208,9 +236,7 @@ def build_coverage(ratings, private_key):
     ).fillna(0)
 
     for column in coverage.columns:
-        coverage[column] = (
-            coverage[column].astype(int)
-        )
+        coverage[column] = coverage[column].astype(int)
 
     coverage["missing_trials"] = (
         coverage["expected_trials"]
@@ -240,8 +266,6 @@ def prepare_question_data(ratings, question):
         columns={question: "rating"}
     )
 
-    # Composition and transfer direction together
-    # identify the matched musical example.
     data["composition_group"] = (
         data["composition_id"]
         + "|"
@@ -257,14 +281,6 @@ def clustered_bootstrap_means(
     bootstrap_iterations,
     rng,
 ):
-    """
-    Resample participants and composition groups
-    independently, with replacement.
-
-    Repeated selections are represented by weights.
-    Each selected participant/composition intersection
-    receives the product of its sampling weights.
-    """
     participants = np.array(
         sorted(data["participant_id"].unique())
     )
@@ -273,10 +289,7 @@ def clustered_bootstrap_means(
         sorted(data["composition_group"].unique())
     )
 
-    if (
-        len(participants) < 2
-        or len(compositions) < 2
-    ):
+    if len(participants) < 2 or len(compositions) < 2:
         return np.empty(
             (0, len(methods)),
             dtype=float,
@@ -309,18 +322,15 @@ def clustered_bootstrap_means(
         method_index
     ).to_numpy(dtype=int)
 
-    values = data["rating"].to_numpy(
-        dtype=float
-    )
+    values = data["rating"].to_numpy(dtype=float)
 
     samples = np.full(
         (bootstrap_iterations, len(methods)),
         np.nan,
     )
 
-    for iteration in range(
-        bootstrap_iterations
-    ):
+    # Resample participants and compositions independently.
+    for iteration in range(bootstrap_iterations):
         sampled_p = rng.integers(
             len(participants),
             size=len(participants),
@@ -374,9 +384,7 @@ def confidence_interval(values):
         dtype=float,
     )
 
-    values = values[
-        np.isfinite(values)
-    ]
+    values = values[np.isfinite(values)]
 
     if len(values) == 0:
         return None, None, 0
@@ -397,7 +405,11 @@ def summarize_methods(
     ratings,
     bootstrap_iterations,
     rng,
+    methods=None,
 ):
+    if methods is None:
+        methods = get_methods(ratings)
+
     rows = []
 
     for question in QUESTIONS:
@@ -406,33 +418,14 @@ def summarize_methods(
             question,
         )
 
-        if data.empty:
-            for method in METHODS:
-                rows.append({
-                    "question": question,
-                    "method": method,
-                    "rating_count": 0,
-                    "participant_count": 0,
-                    "composition_count": 0,
-                    "mean_rating": None,
-                    "median_rating": None,
-                    "ci_lower": None,
-                    "ci_upper": None,
-                    "valid_bootstrap_samples": 0,
-                })
-
-            continue
-
         bootstrap = clustered_bootstrap_means(
             data,
-            METHODS,
+            methods,
             bootstrap_iterations,
             rng,
         )
 
-        for method_index, method in enumerate(
-            METHODS
-        ):
+        for method_index, method in enumerate(methods):
             subset = data[
                 data["method"] == method
             ]
@@ -448,9 +441,7 @@ def summarize_methods(
             rows.append({
                 "question": question,
                 "method": method,
-                "rating_count": int(
-                    len(subset)
-                ),
+                "rating_count": int(len(subset)),
                 "participant_count": int(
                     subset["participant_id"].nunique()
                 ),
@@ -469,8 +460,7 @@ def summarize_methods(
                 ),
                 "ci_lower": lower,
                 "ci_upper": upper,
-                "valid_bootstrap_samples":
-                    valid_samples,
+                "valid_bootstrap_samples": valid_samples,
             })
 
     return pd.DataFrame(rows)
@@ -480,7 +470,11 @@ def summarize_paired_comparisons(
     ratings,
     bootstrap_iterations,
     rng,
+    methods=None,
 ):
+    if methods is None:
+        methods = get_methods(ratings)
+
     rows = []
 
     for question in QUESTIONS:
@@ -489,9 +483,6 @@ def summarize_paired_comparisons(
             question,
         )
 
-        if data.empty:
-            continue
-
         paired = data.pivot(
             index=[
                 "participant_id",
@@ -499,9 +490,9 @@ def summarize_paired_comparisons(
             ],
             columns="method",
             values="rating",
-        ).reindex(columns=list(METHODS))
+        ).reindex(columns=list(methods))
 
-        for first, second in COMPARISONS:
+        for first, second in combinations(methods, 2):
             complete = (
                 paired[[first, second]]
                 .dropna()
@@ -513,18 +504,16 @@ def summarize_paired_comparisons(
                 - complete[first]
             )
 
-            # Bootstrap paired differences rather than
-            # independently bootstrapping method means.
-            difference_data = (
-                complete[
-                    [
-                        "participant_id",
-                        "composition_group",
-                    ]
-                ].copy()
-            )
+            # Bootstrap matched rating differences.
+            difference_data = complete[
+                [
+                    "participant_id",
+                    "composition_group",
+                ]
+            ].copy()
 
             difference_data["method"] = "difference"
+
             difference_data["rating"] = (
                 differences.to_numpy(dtype=float)
             )
@@ -552,9 +541,7 @@ def summarize_paired_comparisons(
                 "question": question,
                 "method_1": first,
                 "method_2": second,
-                "paired_rating_count": int(
-                    len(complete)
-                ),
+                "paired_rating_count": int(len(complete)),
                 "participant_count": int(
                     complete["participant_id"].nunique()
                 ),
@@ -573,8 +560,7 @@ def summarize_paired_comparisons(
                 ),
                 "ci_lower": lower,
                 "ci_upper": upper,
-                "valid_bootstrap_samples":
-                    valid_samples,
+                "valid_bootstrap_samples": valid_samples,
             })
 
     return pd.DataFrame(rows)
@@ -602,25 +588,25 @@ def analyze_listening_study(
         private_key,
     )
 
+    methods = get_methods(private_key)
+
     rng = np.random.default_rng(seed)
 
     method_summary = summarize_methods(
         ratings,
         bootstrap_iterations,
         rng,
+        methods=methods,
     )
 
-    paired_comparisons = (
-        summarize_paired_comparisons(
-            ratings,
-            bootstrap_iterations,
-            rng,
-        )
+    paired_comparisons = summarize_paired_comparisons(
+        ratings,
+        bootstrap_iterations,
+        rng,
+        methods=methods,
     )
 
-    output_directory = Path(
-        output_directory
-    )
+    output_directory = Path(output_directory)
 
     output_directory.mkdir(
         parents=True,
@@ -628,30 +614,28 @@ def analyze_listening_study(
     )
 
     ratings.to_csv(
-        output_directory
-        / "validated_ratings.csv",
+        output_directory / "validated_ratings.csv",
         index=False,
     )
 
     method_summary.to_csv(
-        output_directory
-        / "method_summary.csv",
+        output_directory / "method_summary.csv",
         index=False,
     )
 
     paired_comparisons.to_csv(
-        output_directory
-        / "paired_comparisons.csv",
+        output_directory / "paired_comparisons.csv",
         index=False,
     )
 
     coverage.to_csv(
-        output_directory
-        / "participant_coverage.csv",
+        output_directory / "participant_coverage.csv",
         index=False,
     )
 
     metadata = {
+        "methods": list(methods),
+        "method_count": len(methods),
         "participant_count": int(
             ratings["participant_id"].nunique()
         ),
@@ -660,19 +644,14 @@ def analyze_listening_study(
                 ["composition_id", "target_genre"]
             ].drop_duplicates().shape[0]
         ),
-        "response_row_count": int(
-            len(ratings)
-        ),
-        "expected_trial_count": int(
-            len(private_key)
-        ),
+        "response_row_count": int(len(ratings)),
+        "expected_trial_count": int(len(private_key)),
         "fully_rated_trial_count": int(
             ratings[
                 list(QUESTIONS)
             ].notna().all(axis=1).sum()
         ),
-        "bootstrap_iterations":
-            bootstrap_iterations,
+        "bootstrap_iterations": bootstrap_iterations,
         "random_seed": seed,
         "confidence_level": 0.95,
         "interval_method": (
@@ -682,52 +661,58 @@ def analyze_listening_study(
         "difference_definition": (
             "method_2 minus method_1"
         ),
+        "pairwise_comparisons_per_question": len(
+            list(combinations(methods, 2))
+        ),
         "limitations": [
             (
                 "Intervals are exploratory and may "
                 "be unstable with small samples."
             ),
             (
-                "Bootstrap uncertainty is not "
-                "estimated with fewer than two "
-                "participants or composition groups."
+                "Bootstrap uncertainty is not estimated "
+                "with fewer than two participants "
+                "or composition groups."
             ),
             (
-                "Missing ratings are excluded "
-                "per question; coverage is reported."
+                "Missing ratings are excluded per "
+                "question; coverage is reported."
             ),
             (
                 "No formal hypothesis tests or "
-                "multiple-testing corrections "
-                "are performed."
+                "multiple-testing corrections are performed."
             ),
             (
-                "Study recruitment and exclusion "
-                "reasons must be documented "
-                "separately."
+                "Study recruitment and exclusion reasons "
+                "must be documented separately."
             ),
         ],
     }
 
     with (
-        output_directory
-        / "analysis_metadata.json"
+        output_directory / "analysis_metadata.json"
     ).open("w", encoding="utf-8") as file:
-        json.dump(
-            metadata,
-            file,
-            indent=4,
-        )
+        json.dump(metadata, file, indent=4)
 
     print("Listening analysis completed.")
+
     print(
         "Participants with responses:",
         metadata["participant_count"],
     )
+
     print(
         "Complete trial ratings:",
         metadata["fully_rated_trial_count"],
     )
+
+    print("Methods:", ", ".join(methods))
+
+    print(
+        "Pairwise comparisons:",
+        len(paired_comparisons),
+    )
+
     print("Results saved to:", output_directory)
 
     return (

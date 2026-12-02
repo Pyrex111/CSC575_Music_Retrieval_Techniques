@@ -3,6 +3,8 @@ import json
 import tempfile
 from pathlib import Path
 
+import matplotlib.pyplot as plt
+from matplotlib.colors import ListedColormap
 import numpy as np
 import pandas as pd
 import pretty_midi
@@ -33,7 +35,9 @@ from preservation_evaluation import (
 )
 
 
-# PI1: Style feature extraction
+# ============================================================
+# PI1: STYLE FEATURE EXTRACTION
+# ============================================================
 
 def create_test_midi():
     midi = pretty_midi.PrettyMIDI(initial_tempo=120)
@@ -78,6 +82,7 @@ def test_basic_features():
 
 def test_offbeat_notes():
     midi = create_test_midi()
+
     midi.instruments[2].notes.append(
         pretty_midi.Note(100, 69, 0.25, 0.5)
     )
@@ -92,6 +97,7 @@ def test_offbeat_notes():
 
 def test_overlapping_notes():
     midi = create_test_midi()
+
     midi.instruments[2].notes.append(
         pretty_midi.Note(100, 72, 0.5, 1.5)
     )
@@ -133,7 +139,9 @@ def test_melody_exclusion():
     print("Melody exclusion test passed")
 
 
-# PI2/PI3: Classification
+# ============================================================
+# PI2/PI3: CLASSIFICATION
+# ============================================================
 
 def create_test_features():
     rows = []
@@ -289,6 +297,7 @@ def test_midi_feature_table():
         assert np.isfinite(
             feature_table[FEATURE_NAMES].to_numpy(dtype=float)
         ).all()
+
         assert feature_table["composition_id"].tolist() == [
             example[2] for example in examples
         ]
@@ -307,6 +316,7 @@ def test_midi_feature_table():
 
 def test_classifier_training():
     features = create_test_features()
+
     model, metrics, predictions = train_and_select_model(features)
 
     assert metrics["selected_model"] in [
@@ -322,18 +332,34 @@ def test_classifier_training():
 
 
 def test_result_saving(model, metrics, predictions):
-    with tempfile.TemporaryDirectory() as folder:
-        output = Path(folder)
-        save_results(model, metrics, predictions, output)
+    # Save synthetic classification results permanently
+    output = (
+        Path(__file__).resolve().parent
+        / "results"
+        / "synthetic"
+    )
 
-        assert (output / "style_classifier.joblib").exists()
-        assert (output / "metrics.json").exists()
-        assert (output / "test_predictions.csv").exists()
+    output.mkdir(parents=True, exist_ok=True)
 
-        print("Result saving test passed")
+    save_results(model, metrics, predictions, output)
+
+    assert (output / "style_classifier.joblib").exists()
+    assert (output / "metrics.json").exists()
+    assert (output / "test_predictions.csv").exists()
+    assert (output / "confusion_matrix.png").exists(), (
+        "Confusion matrix was not created."
+    )
+
+    print("Result saving test passed")
+    print(
+        "Permanent confusion matrix:",
+        output / "confusion_matrix.png"
+    )
 
 
-# PI4: Analysis
+# ============================================================
+# PI4: CLASSIFICATION ANALYSIS
+# ============================================================
 
 def test_feature_validation():
     data = create_test_features()
@@ -402,6 +428,7 @@ def test_feature_group_ablation(model):
 def test_analysis_saving(errors, importance, groups):
     with tempfile.TemporaryDirectory() as folder:
         output = Path(folder)
+
         save_analysis(errors, importance, groups, output)
 
         assert (output / "classification_errors.csv").exists()
@@ -412,7 +439,9 @@ def test_analysis_saving(errors, importance, groups):
         print("Analysis saving test passed")
 
 
-# PI5: Candidate ranking
+# ============================================================
+# PI5: CANDIDATE RANKING
+# ============================================================
 
 def test_style_score(model):
     features = create_test_features().iloc[0].to_dict()
@@ -473,6 +502,7 @@ def test_ranking_saving():
 
     with tempfile.TemporaryDirectory() as folder:
         output_path = Path(folder) / "ranking.json"
+
         save_ranking(results, output_path)
 
         assert output_path.exists()
@@ -483,7 +513,9 @@ def test_ranking_saving():
         print("Ranking saving test passed")
 
 
-# Objective 2: Preservation evaluation
+# ============================================================
+# OBJECTIVE 2: PRESERVATION EVALUATION
+# ============================================================
 
 def test_identical_midi_preservation():
     original = create_test_midi()
@@ -628,7 +660,207 @@ def test_preservation_saving():
         print("Preservation saving test passed")
 
 
-# Objective 2: Listening study and end-to-end evaluation tests
+# ============================================================
+# FIGURE 2: SYNTHETIC PRESERVATION VALIDATION MATRIX
+# ============================================================
+
+def save_preservation_validation_figure():
+    scenarios = [
+        "Unchanged MIDI",
+        "Melody pitch changed",
+        "Melody onset changed",
+        "Melody duration changed",
+        "Tempo changed",
+        "Bar count changed",
+        "Phrase boundaries changed",
+    ]
+
+    # 1 = preserved, 0 = not preserved
+    expected = [1, 0, 0, 0, 0, 0, 0]
+    observed = []
+
+    for i in range(len(scenarios)):
+        original = create_test_midi()
+        transformed = create_test_midi()
+
+        kwargs = {}
+
+        if i == 1:
+            transformed.instruments[0].notes[0].pitch = 80
+
+        elif i == 2:
+            transformed.instruments[0].notes[1].start = 1.2
+
+        elif i == 3:
+            transformed.instruments[0].notes[0].end = 0.7
+
+        elif i == 4:
+            transformed._tick_scales[0] = (
+                0, 60.0 / (140 * transformed.resolution)
+            )
+
+        elif i == 5:
+            transformed.instruments[1].notes.append(
+                pretty_midi.Note(100, 48, 4.0, 5.0)
+            )
+
+        elif i == 6:
+            kwargs = {
+                "original_phrase_boundaries": [0.0, 1.0, 2.0],
+                "transformed_phrase_boundaries": [0.0, 1.3, 2.0],
+            }
+
+        result = evaluate_preservation(
+            original,
+            transformed,
+            **kwargs,
+        )
+
+        observed.append(int(result["overall_preserved"]))
+
+    matches = [
+        int(expected[i] == observed[i])
+        for i in range(len(scenarios))
+    ]
+
+    assert all(matches), (
+        "Preservation validation failed. "
+        f"Expected: {expected}, Observed: {observed}"
+    )
+
+    # Create compact validation matrix
+    matrix = np.array(matches).reshape(-1, 1)
+
+    fig, ax = plt.subplots(figsize=(8.5, 4.2))
+
+    cmap = ListedColormap([
+        "#F4A6A6",
+        "#B7DFC4",
+    ])
+
+    ax.imshow(
+        matrix,
+        cmap=cmap,
+        vmin=0,
+        vmax=1,
+        aspect="auto",
+    )
+
+    ax.set_xticks([0])
+    ax.set_xticklabels(["Validation result"])
+
+    ax.set_yticks(np.arange(len(scenarios)))
+    ax.set_yticklabels(scenarios)
+
+    ax.tick_params(
+        axis="both",
+        length=0,
+        labelsize=10,
+    )
+
+    for i in range(len(scenarios)):
+        label = "PASS" if matches[i] else "FAIL"
+
+        ax.text(
+            0,
+            i,
+            label,
+            ha="center",
+            va="center",
+            fontsize=11,
+            fontweight="bold",
+            color="#17452B" if matches[i] else "#8B2020",
+        )
+
+    ax.set_title(
+        "Synthetic Preservation Validation",
+        fontsize=14,
+        pad=14,
+    )
+
+    # Add separators between test scenarios
+    ax.set_xticks(
+        np.arange(-0.5, 1, 1),
+        minor=True,
+    )
+
+    ax.set_yticks(
+        np.arange(-0.5, len(scenarios), 1),
+        minor=True,
+    )
+
+    ax.grid(
+        which="minor",
+        color="white",
+        linewidth=2,
+    )
+
+    ax.tick_params(
+        which="minor",
+        bottom=False,
+        left=False,
+    )
+
+    fig.tight_layout()
+
+    # Save permanently
+    output = (
+        Path(__file__).resolve().parent
+        / "results"
+        / "synthetic"
+    )
+
+    output.mkdir(parents=True, exist_ok=True)
+
+    image_path = output / "preservation_validation.png"
+    csv_path = output / "preservation_validation.csv"
+
+    fig.savefig(
+        image_path,
+        dpi=300,
+        bbox_inches="tight",
+    )
+
+    plt.close(fig)
+
+    # Save the underlying expected and observed results
+    details = []
+
+    for i in range(len(scenarios)):
+        expected_label = (
+            "Preserved" if expected[i] else "Not preserved"
+        )
+        observed_label = (
+            "Preserved" if observed[i] else "Not preserved"
+        )
+
+        details.append({
+            "scenario": scenarios[i],
+            "expected": expected_label,
+            "observed": observed_label,
+            "result": "PASS" if matches[i] else "FAIL",
+        })
+
+    pd.DataFrame(details).to_csv(
+        csv_path,
+        index=False,
+    )
+
+    assert image_path.exists()
+    assert csv_path.exists()
+
+    print("Preservation validation figure test passed")
+    print(
+        f"Validation scenarios passed: "
+        f"{sum(matches)}/{len(matches)}"
+    )
+    print(f"Preservation figure saved: {image_path}")
+    print(f"Validation data saved: {csv_path}")
+
+
+# ============================================================
+# OBJECTIVE 2: LISTENING EVALUATION
+# ============================================================
 
 def create_listening_manifest():
     rows = []
@@ -668,8 +900,11 @@ def test_listening_protocol():
 
     assert len(public) == len(key) == len(responses) == 72
     assert public["participant_id"].nunique() == 12
-    assert not {"method", "composition_id"}.intersection(public.columns)
+    assert not {"method", "composition_id"}.intersection(
+        public.columns
+    )
     assert set(key["method"]) == {"B0", "B1", "M"}
+
     assert not public.duplicated(
         ["participant_id", "trial_id"]
     ).any()
@@ -690,7 +925,8 @@ def test_listening_protocol():
         second,
     ):
         pd.testing.assert_frame_equal(
-            first_frame, second_frame
+            first_frame,
+            second_frame,
         )
 
     assert "style_fit" in str(create_questionnaire())
@@ -838,6 +1074,7 @@ def test_listening_analysis_pipeline():
         assert len(pairs) == 9
         assert summary["rating_count"].min() == 23
         assert summary["rating_count"].max() == 24
+
         assert (
             summary["mean_rating"].dropna().between(1, 5)
         ).all()
@@ -897,26 +1134,22 @@ def test_listening_analysis_pipeline():
 def test_chord_evaluation():
     from chord_evaluation import compare_chords
 
-    chords = [
-        {
-            "start": 0.0,
-            "end": 2.0,
-            "label": "Cmaj",
-        }
-    ]
+    chords = [{
+        "start": 0.0,
+        "end": 2.0,
+        "label": "Cmaj",
+    }]
 
     assert compare_chords(
         chords,
         chords,
     )["chords_preserved"] is True
 
-    changed = [
-        {
-            "start": 0.0,
-            "end": 2.0,
-            "label": "Gmaj",
-        }
-    ]
+    changed = [{
+        "start": 0.0,
+        "end": 2.0,
+        "label": "Gmaj",
+    }]
 
     assert compare_chords(
         chords,
@@ -973,6 +1206,7 @@ def test_batch_comparison():
 
         assert len(summary) == 3
         assert len(paired) == 3
+
         assert (
             paired["paired_compositions"] == 0
         ).all()
@@ -987,6 +1221,7 @@ def test_batch_comparison():
         )
 
         assert (output / "batch_report.md").exists()
+
         assert (
             output / "paired_style_comparison.csv"
         ).exists()
@@ -997,10 +1232,14 @@ def test_batch_comparison():
     )
 
 
-# Run all tests
+# ============================================================
+# RUN ALL SYNTHETIC TESTS
+# ============================================================
 
 if __name__ == "__main__":
+
     print("\n--- PI1: Feature Extraction ---")
+
     test_basic_features()
     test_offbeat_notes()
     test_overlapping_notes()
@@ -1008,6 +1247,7 @@ if __name__ == "__main__":
     test_melody_exclusion()
 
     print("\n--- PI2/PI3: Classification ---")
+
     test_dataset_loading()
     test_composition_leakage()
     test_midi_feature_table()
@@ -1016,19 +1256,24 @@ if __name__ == "__main__":
     test_result_saving(model, metrics, predictions)
 
     print("\n--- PI4: Analysis ---")
+
     test_feature_validation()
+
     errors = test_error_analysis(model)
     importance = test_feature_importance(model)
     groups = test_feature_group_ablation(model)
+
     test_analysis_saving(errors, importance, groups)
 
     print("\n--- PI5: Candidate Ranking ---")
+
     test_style_score(model)
     test_invalid_target_genre(model)
     test_candidate_ranking(model)
     test_ranking_saving()
 
     print("\n--- Objective 2: Preservation Evaluation ---")
+
     test_identical_midi_preservation()
     test_changed_melody_pitch()
     test_changed_melody_onset()
@@ -1038,7 +1283,14 @@ if __name__ == "__main__":
     test_phrase_boundaries()
     test_preservation_saving()
 
-    print("\n--- Objective 2: Listening, Statistics and Reporting ---")
+    print("\n--- Preservation Validation Figure ---")
+
+    save_preservation_validation_figure()
+
+    print(
+        "\n--- Objective 2: Listening, Statistics and Reporting ---"
+    )
+
     test_listening_protocol()
     test_listening_manifest_validation()
     test_response_validation()

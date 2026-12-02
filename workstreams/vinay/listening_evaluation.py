@@ -1,31 +1,3 @@
-
-"""
-CSC 575 - Cross-Genre Song Transformer
-
-Vinay - Objective 2, PI2
-
-Generate a method-anonymized, balanced listening study
-for matched B0/B1/M arrangements.
-
-Input manifest columns:
-    composition_id
-    target_genre
-    method
-    audio_path
-
-Optional column:
-    source_audio_path
-
-Outputs:
-    public_trials.csv
-    private_trial_key.csv
-    response_template.csv
-    questionnaire.json
-    study_metadata.json
-
-The private key must never be distributed to listeners.
-"""
-
 import argparse
 import hashlib
 import json
@@ -36,6 +8,18 @@ import pandas as pd
 
 
 METHODS = ("B0", "B1", "M")
+
+EXTENDED_METHODS = METHODS + (
+    "no_continuity",
+    "learned",
+    "development_selected",
+)
+
+METHOD_ALIASES = {
+    "instrument_only": "B0",
+    "fixed": "B1",
+    "adaptive": "M",
+}
 
 RATING_QUESTIONS = {
     "style_fit": (
@@ -61,6 +45,10 @@ RATING_SCALE = {
 }
 
 
+def normalize_method(method):
+    return METHOD_ALIASES.get(method, method)
+
+
 def make_identifier(*values):
     text = "|".join(str(value) for value in values)
 
@@ -69,15 +57,15 @@ def make_identifier(*values):
     ).hexdigest()[:12]
 
 
-def load_manifest(manifest_path):
-    manifest_path = Path(manifest_path)
+def validate_manifest(data, methods=METHODS):
+    data = data.copy()
+    methods = tuple(methods)
 
-    if not manifest_path.is_file():
-        raise FileNotFoundError(
-            f"Manifest not found: {manifest_path}"
-        )
+    if len(methods) < 2 or len(set(methods)) != len(methods):
+        raise ValueError("Invalid method selection.")
 
-    data = pd.read_csv(manifest_path)
+    if not set(methods).issubset(EXTENDED_METHODS):
+        raise ValueError("Unknown arrangement method.")
 
     required = {
         "composition_id",
@@ -111,9 +99,11 @@ def load_manifest(manifest_path):
                 f"Blank values in column: {column}"
             )
 
-    if not data["method"].isin(METHODS).all():
+    data["method"] = data["method"].map(normalize_method)
+
+    if not data["method"].isin(methods).all():
         raise ValueError(
-            "Methods must be B0, B1, or M."
+            f"Methods must be in {methods}."
         )
 
     keys = [
@@ -129,26 +119,22 @@ def load_manifest(manifest_path):
 
     if data["audio_path"].duplicated().any():
         raise ValueError(
-            "Each arrangement must have a distinct "
-            "audio path."
+            "Each arrangement must have a distinct audio path."
         )
+
+    if "source_audio_path" not in data.columns:
+        data["source_audio_path"] = None
 
     grouped = data.groupby(
         ["composition_id", "target_genre"]
     )
 
     for group_key, group in grouped:
-        methods = set(group["method"])
-
-        if methods != set(METHODS):
+        if set(group["method"]) != set(methods):
             raise ValueError(
-                f"Incomplete B0/B1/M group: {group_key}"
+                f"Incomplete method group: {group_key}"
             )
 
-    if "source_audio_path" not in data.columns:
-        data["source_audio_path"] = None
-
-    for group_key, group in grouped:
         source_paths = (
             group["source_audio_path"]
             .dropna()
@@ -156,11 +142,9 @@ def load_manifest(manifest_path):
             .str.strip()
         )
 
-        source_paths = source_paths[
-            source_paths != ""
-        ]
+        source_paths = source_paths[source_paths != ""]
 
-        if len(set(source_paths)) > 1:
+        if source_paths.nunique() > 1:
             raise ValueError(
                 f"Conflicting source audio: {group_key}"
             )
@@ -168,33 +152,75 @@ def load_manifest(manifest_path):
     return data
 
 
-def balanced_method_orders():
-    """
-    All six permutations of three methods.
+def load_manifest(manifest_path, methods=METHODS):
+    manifest_path = Path(manifest_path)
 
-    Across each complete block of six participants,
-    each method appears equally often in each
-    presentation position.
-    """
-    return [
-        ("B0", "B1", "M"),
-        ("B1", "M", "B0"),
-        ("M", "B0", "B1"),
-        ("B0", "M", "B1"),
-        ("M", "B1", "B0"),
-        ("B1", "B0", "M"),
+    if not manifest_path.is_file():
+        raise FileNotFoundError(
+            f"Manifest not found: {manifest_path}"
+        )
+
+    data = pd.read_csv(manifest_path)
+
+    return validate_manifest(data, methods)
+
+
+def balanced_method_orders(methods=METHODS):
+    methods = tuple(methods)
+    count = len(methods)
+
+    if count < 2 or len(set(methods)) != count:
+        raise ValueError("Invalid method selection.")
+
+    if methods == METHODS:
+        return [
+            ("B0", "B1", "M"),
+            ("B1", "M", "B0"),
+            ("M", "B0", "B1"),
+            ("B0", "M", "B1"),
+            ("M", "B1", "B0"),
+            ("B1", "B0", "M"),
+        ]
+
+    # Balanced Latin-square ordering
+    indices = [0]
+
+    for position in range(1, count):
+        if position % 2:
+            indices.append((position + 1) // 2)
+        else:
+            indices.append(count - position // 2)
+
+    orders = [
+        tuple(
+            methods[(index + shift) % count]
+            for index in indices
+        )
+        for shift in range(count)
     ]
+
+    if count % 2:
+        orders += [
+            tuple(reversed(order))
+            for order in orders
+        ]
+
+    return orders
 
 
 def create_listening_trials(
     manifest,
     participant_count=12,
     seed=42,
+    methods=METHODS,
 ):
     if participant_count < 1:
         raise ValueError(
             "Participant count must be positive."
         )
+
+    methods = tuple(methods)
+    manifest = validate_manifest(manifest, methods)
 
     rng = np.random.default_rng(seed)
 
@@ -204,66 +230,42 @@ def create_listening_trials(
     ]
 
     groups = list(
-        manifest.groupby(
-            group_columns,
-            sort=True,
-        )
+        manifest.groupby(group_columns, sort=True)
     )
 
-    method_orders = balanced_method_orders()
+    method_orders = balanced_method_orders(methods)
 
-    # Shuffle the six order assignments once per
-    # composition group. Repeat the balanced cycle
-    # for additional participants.
     group_orders = {}
 
     for group_key, _ in groups:
-        order_indices = np.arange(
-            len(method_orders)
-        )
-
+        order_indices = np.arange(len(method_orders))
         rng.shuffle(order_indices)
-
         group_orders[group_key] = order_indices
 
     public_rows = []
     private_rows = []
     response_rows = []
 
-    for participant_index in range(
-        participant_count
-    ):
-        participant_id = (
-            f"P{participant_index + 1:03d}"
-        )
+    for participant_index in range(participant_count):
+        participant_id = f"P{participant_index + 1:03d}"
 
-        group_indices = rng.permutation(
-            len(groups)
-        )
-
+        group_indices = rng.permutation(len(groups))
         trial_number = 0
 
         for group_index in group_indices:
-            group_key, group = groups[
-                int(group_index)
-            ]
+            group_key, group = groups[int(group_index)]
 
-            composition_id, target_genre = (
-                group_key
-            )
+            composition_id, target_genre = group_key
 
             cycle_position = (
-                participant_index
-                % len(method_orders)
+                participant_index % len(method_orders)
             )
 
             order_index = group_orders[
                 group_key
             ][cycle_position]
 
-            method_order = method_orders[
-                int(order_index)
-            ]
+            method_order = method_orders[int(order_index)]
 
             group_lookup = {
                 row["method"]: row
@@ -298,9 +300,7 @@ def create_listening_trials(
             ):
                 trial_number += 1
 
-                candidate = group_lookup[
-                    method
-                ]
+                candidate = group_lookup[method]
 
                 trial_id = make_identifier(
                     participant_id,
@@ -310,50 +310,31 @@ def create_listening_trials(
                 )
 
                 public_rows.append({
-                    "participant_id":
-                        participant_id,
-                    "trial_number":
-                        trial_number,
-                    "trial_id":
-                        trial_id,
-                    "group_id":
-                        group_id,
-                    "target_genre":
-                        target_genre,
-                    "presentation_position":
-                        position,
-                    "source_audio_path":
-                        source_audio,
-                    "audio_path":
-                        candidate["audio_path"],
+                    "participant_id": participant_id,
+                    "trial_number": trial_number,
+                    "trial_id": trial_id,
+                    "group_id": group_id,
+                    "target_genre": target_genre,
+                    "presentation_position": position,
+                    "source_audio_path": source_audio,
+                    "audio_path": candidate["audio_path"],
                 })
 
                 private_rows.append({
-                    "participant_id":
-                        participant_id,
-                    "trial_id":
-                        trial_id,
-                    "composition_id":
-                        composition_id,
-                    "target_genre":
-                        target_genre,
-                    "method":
-                        method,
-                    "group_id":
-                        group_id,
+                    "participant_id": participant_id,
+                    "trial_id": trial_id,
+                    "composition_id": composition_id,
+                    "target_genre": target_genre,
+                    "method": method,
+                    "group_id": group_id,
                 })
 
                 response_rows.append({
-                    "participant_id":
-                        participant_id,
-                    "trial_id":
-                        trial_id,
-                    "style_fit":
-                        None,
-                    "source_recognizability":
-                        None,
-                    "musical_coherence":
-                        None,
+                    "participant_id": participant_id,
+                    "trial_id": trial_id,
+                    "style_fit": None,
+                    "source_recognizability": None,
+                    "musical_coherence": None,
                 })
 
     return (
@@ -370,26 +351,11 @@ def create_questionnaire():
             "- Listening Evaluation"
         ),
         "instructions": [
-            (
-                "Listen to the original source "
-                "excerpt first."
-            ),
-            (
-                "Listen to each transformed "
-                "arrangement carefully."
-            ),
-            (
-                "Rate each arrangement independently "
-                "using the three questions."
-            ),
-            (
-                "Do not attempt to identify the "
-                "arrangement method."
-            ),
-            (
-                "You may replay the audio before "
-                "submitting your ratings."
-            ),
+            "Listen to the original source excerpt first.",
+            "Listen to each transformed arrangement carefully.",
+            "Rate each arrangement independently using the three questions.",
+            "Do not attempt to identify the arrangement method.",
+            "You may replay the audio before submitting your ratings.",
         ],
         "rating_scale": RATING_SCALE,
         "questions": [
@@ -398,25 +364,9 @@ def create_questionnaire():
                 "question": question,
                 "minimum": 1,
                 "maximum": 5,
-                "required": True,
             }
             for question_id, question
             in RATING_QUESTIONS.items()
-        ],
-        "participant_metadata": [
-            {
-                "id": "musical_experience",
-                "question": (
-                    "How would you describe "
-                    "your musical experience?"
-                ),
-                "options": [
-                    "None",
-                    "Beginner",
-                    "Intermediate",
-                    "Advanced",
-                ],
-            }
         ],
     }
 
@@ -425,44 +375,91 @@ def validate_trial_balance(
     public_trials,
     private_key,
 ):
+    identifiers = [
+        "participant_id",
+        "trial_id",
+    ]
+
     merged = public_trials.merge(
-        private_key[
-            [
-                "participant_id",
-                "trial_id",
-                "method",
-            ]
-        ],
-        on=[
-            "participant_id",
-            "trial_id",
-        ],
+        private_key[identifiers + ["method"]],
+        on=identifiers,
+        how="outer",
         validate="one_to_one",
+        indicator=True,
     )
 
-    balance = (
-        merged.groupby(
-            [
-                "group_id",
-                "presentation_position",
-                "method",
-            ]
+    if merged.empty:
+        raise ValueError("Listening trials are empty.")
+
+    if (merged["_merge"] != "both").any():
+        raise ValueError(
+            "Public trials and private key do not match."
         )
+
+    methods = tuple(
+        method
+        for method in EXTENDED_METHODS
+        if method in set(merged["method"])
+    )
+
+    if set(merged["method"]) != set(methods):
+        raise ValueError("Unknown method in listening trials.")
+
+    participant_count = merged["participant_id"].nunique()
+
+    method_count = len(methods)
+
+    for _, group in merged.groupby(
+        ["participant_id", "group_id"]
+    ):
+        if (
+            len(group) != method_count
+            or set(group["method"]) != set(methods)
+            or set(group["presentation_position"])
+            != set(range(1, method_count + 1))
+        ):
+            raise ValueError(
+                "Incomplete participant trial group."
+            )
+
+    balance = (
+        merged.groupby([
+            "group_id",
+            "presentation_position",
+            "method",
+        ])
         .size()
         .reset_index(name="count")
     )
 
-    # With participant counts divisible by six,
-    # all methods should occur equally often at
-    # every position for every composition group.
-    participant_count = (
-        merged["participant_id"].nunique()
-    )
+    cycle_size = len(balanced_method_orders(methods))
 
-    if participant_count % 6 == 0:
-        counts = balance["count"]
+    if participant_count % cycle_size == 0:
+        expected_count = participant_count // method_count
 
-        if counts.nunique() != 1:
+        expected_index = pd.MultiIndex.from_product(
+            [
+                merged["group_id"].unique(),
+                range(1, method_count + 1),
+                methods,
+            ],
+            names=[
+                "group_id",
+                "presentation_position",
+                "method",
+            ],
+        )
+
+        counts = (
+            balance.set_index([
+                "group_id",
+                "presentation_position",
+                "method",
+            ])["count"]
+            .reindex(expected_index, fill_value=0)
+        )
+
+        if not (counts == expected_count).all():
             raise ValueError(
                 "Balanced trial validation failed."
             )
@@ -480,9 +477,7 @@ def save_listening_study(
     seed,
     participant_count,
 ):
-    output_directory = Path(
-        output_directory
-    )
+    output_directory = Path(output_directory)
 
     output_directory.mkdir(
         parents=True,
@@ -490,96 +485,70 @@ def save_listening_study(
     )
 
     public_trials.to_csv(
-        output_directory
-        / "public_trials.csv",
+        output_directory / "public_trials.csv",
         index=False,
     )
 
     private_key.to_csv(
-        output_directory
-        / "private_trial_key.csv",
+        output_directory / "private_trial_key.csv",
         index=False,
     )
 
     response_template.to_csv(
-        output_directory
-        / "response_template.csv",
+        output_directory / "response_template.csv",
         index=False,
     )
 
     balance.to_csv(
-        output_directory
-        / "trial_balance.csv",
+        output_directory / "trial_balance.csv",
         index=False,
     )
 
     with (
-        output_directory
-        / "questionnaire.json"
+        output_directory / "questionnaire.json"
     ).open("w", encoding="utf-8") as file:
-        json.dump(
-            questionnaire,
-            file,
-            indent=4,
-        )
+        json.dump(questionnaire, file, indent=4)
+
+    methods = tuple(
+        method
+        for method in EXTENDED_METHODS
+        if method in set(private_key["method"])
+    )
+
+    cycle_size = len(balanced_method_orders(methods))
 
     metadata = {
         "seed": seed,
-        "participant_count":
-            participant_count,
-        "method_count":
-            len(METHODS),
-        "trial_count":
-            len(public_trials),
-        "rating_questions":
-            list(RATING_QUESTIONS),
-        "balanced_cycle_size": 6,
+        "participant_count": participant_count,
+        "methods": list(methods),
+        "method_count": len(methods),
+        "trial_count": len(public_trials),
+        "trials_per_participant": (
+            len(public_trials) // participant_count
+        ),
+        "rating_questions": list(RATING_QUESTIONS),
+        "balanced_cycle_size": cycle_size,
         "fully_balanced": (
-            participant_count % 6 == 0
+            participant_count % cycle_size == 0
         ),
         "notes": [
-            (
-                "Keep the private trial key "
-                "separate from participants."
-            ),
-            (
-                "Audio filenames and delivery "
-                "interfaces must not reveal "
-                "method identities."
-            ),
-            (
-                "Partial six-person blocks "
-                "are not guaranteed to be "
-                "perfectly balanced."
-            ),
+            "Keep the private trial key separate from participants.",
+            "Audio filenames and delivery interfaces must not reveal method identities.",
+            "Incomplete balancing cycles may not be perfectly balanced.",
+            "Actual audio availability must be verified before participant evaluation.",
         ],
     }
 
     with (
-        output_directory
-        / "study_metadata.json"
+        output_directory / "study_metadata.json"
     ).open("w", encoding="utf-8") as file:
-        json.dump(
-            metadata,
-            file,
-            indent=4,
-        )
+        json.dump(metadata, file, indent=4)
 
-    print(
-        "Listening study generated successfully."
-    )
-
-    print(
-        f"Participants: {participant_count}"
-    )
-
-    print(
-        f"Trials: {len(public_trials)}"
-    )
-
-    print(
-        f"Output: {output_directory}"
-    )
+    print("Listening study generated successfully.")
+    print(f"Participants: {participant_count}")
+    print(f"Methods: {', '.join(methods)}")
+    print(f"Trials: {len(public_trials)}")
+    print(f"Output: {output_directory}")
 
 
 def main():
@@ -587,7 +556,7 @@ def main():
 
     parser.add_argument(
         "manifest",
-        help="CSV with matched B0/B1/M audio.",
+        help="CSV containing matched arrangement audio.",
     )
 
     parser.add_argument(
@@ -603,6 +572,12 @@ def main():
     )
 
     parser.add_argument(
+        "--extended",
+        action="store_true",
+        help="Include all six arrangement methods.",
+    )
+
+    parser.add_argument(
         "--output",
         default=(
             "workstreams/vinay/results/"
@@ -612,8 +587,15 @@ def main():
 
     args = parser.parse_args()
 
+    methods = (
+        EXTENDED_METHODS
+        if args.extended
+        else METHODS
+    )
+
     manifest = load_manifest(
-        args.manifest
+        args.manifest,
+        methods=methods,
     )
 
     (
@@ -624,6 +606,7 @@ def main():
         manifest,
         participant_count=args.participants,
         seed=args.seed,
+        methods=methods,
     )
 
     balance = validate_trial_balance(
