@@ -3,18 +3,34 @@
   "case_id": "jazz_020",
   "source_style": "jazz",
   "split": "val",
-  "provenance": "Lakh MIDI Clean Dataset; file The_Girl_From_Ipanema_Garota_de_Ipanema_.mid (sha256 2ab17e1f9f94); title: TODO; artist: TODO; excerpt = source bars 33-48; licence: TODO; chords and phrases: automatic estimate, not manually reviewed",
+  "provenance": "Lakh MIDI Clean Dataset; file Comin_Home_Baby.mid (sha256 583e871e978e); title: Comin Home Baby; artist: Mei Torme; excerpt = source bars 81-104; licence: TODO; chords and phrases: automatic estimate, not manually reviewed",
   "midi_path": "jazz_020.mid",
-  "melody_track": 2,
-  "tempo_bpm": 116.00008506672904,
+  "melody_track": 7,
+  "tempo_bpm": 136.0001450668214,
   "time_signature": [
     4,
     4
   ],
-  "bars": 16,
+  "bars": 24,
   "chords": [
     {
-      "root_pc": 1,
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 10,
       "intervals": [
         0,
         4,
@@ -22,7 +38,67 @@
       ]
     },
     {
+      "root_pc": 9,
+      "intervals": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
       "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root_pc": 9,
       "intervals": [
         0,
         3,
@@ -35,17 +111,24 @@
       "intervals": [
         0,
         3,
-        7,
+        6,
         10
       ]
     },
     {
-      "root_pc": 8,
+      "root_pc": 7,
       "intervals": [
         0,
-        4,
-        7,
-        10
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
       ]
     },
     {
@@ -53,48 +136,20 @@
       "intervals": [
         0,
         4,
-        7,
-        11
-      ]
-    },
-    {
-      "root_pc": 6,
-      "intervals": [
-        0,
-        4,
-        7,
-        10
+        7
       ]
     },
     {
       "root_pc": 9,
       "intervals": [
         0,
-        3,
-        7,
-        10
-      ]
-    },
-    {
-      "root_pc": 5,
-      "intervals": [
-        0,
         4,
         7,
         11
       ]
     },
     {
-      "root_pc": 4,
-      "intervals": [
-        0,
-        3,
-        7,
-        10
-      ]
-    },
-    {
-      "root_pc": 4,
+      "root_pc": 7,
       "intervals": [
         0,
         3,
@@ -112,34 +167,15 @@
       ]
     },
     {
-      "root_pc": 6,
+      "root_pc": 7,
       "intervals": [
         0,
-        4,
-        7,
-        10
+        3,
+        7
       ]
     },
     {
-      "root_pc": 5,
-      "intervals": [
-        0,
-        4,
-        7,
-        11
-      ]
-    },
-    {
-      "root_pc": 6,
-      "intervals": [
-        0,
-        4,
-        7,
-        11
-      ]
-    },
-    {
-      "root_pc": 9,
+      "root_pc": 7,
       "intervals": [
         0,
         3,
@@ -148,12 +184,38 @@
       ]
     },
     {
-      "root_pc": 5,
+      "root_pc": 7,
       "intervals": [
         0,
-        4,
+        3,
         7,
-        11
+        10
+      ]
+    },
+    {
+      "root_pc": 7,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "root_pc": 0,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "root_pc": 0,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
       ]
     }
   ],
@@ -176,6 +238,16 @@
     {
       "label": "D",
       "start_bar": 12,
+      "bars": 4
+    },
+    {
+      "label": "E",
+      "start_bar": 16,
+      "bars": 4
+    },
+    {
+      "label": "F",
+      "start_bar": 20,
       "bars": 4
     }
   ]

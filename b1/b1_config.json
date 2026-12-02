@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02T04:30:50",
+  "manifest": "data/excerpt_manifest.csv",
+  "template_file": "/project/def-a2nyi4/smitamin/CSC575_Music_Retrieval_Techniques/b1_templates.json",
+  "palettes": {
+    "rock": {
+      "bass_program": 33,
+      "chords_program": 27,
+      "drum_kit_program": 0
+    },
+    "jazz": {
+      "bass_program": 32,
+      "chords_program": 0,
+      "drum_kit_program": 0
+    }
+  },
+  "bass_range": [
+    36,
+    60
+  ],
+  "chord_range": [
+    48,
+    84
+  ],
+  "note_lengths_beats": {
+    "bass": 0.8,
+    "chords": 0.45,
+    "drums": 0.12
+  },
+  "velocities": {
+    "bass": 82,
+    "chords": 64,
+    "drums": 65
+  },
+  "tolerance_seconds": 0.002
+}
