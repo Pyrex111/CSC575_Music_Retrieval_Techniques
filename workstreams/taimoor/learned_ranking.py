@@ -25,22 +25,30 @@ VINAY_FILES = {
     'style_classifier': '663b4be857f7f023574bd84cae2cc392e1d73390',
     'style_ranking': 'ac87130a1a541dd5f0c373cfaf744e72adc1b2b5',
 }
+CORRECTED_VINAY_REVISION = '0bf80a0e43871e597078fe3c742d23d9a2284a30'
+CORRECTED_VINAY_FILES = {
+    'style_features': '9e242f05e06b1e61d9063c6eff3d64f4ff6668ff',
+    'style_classifier': 'b4269cf6694cb322c912fbb0c2e33e5ac4ed97a8',
+    'style_ranking': 'ac87130a1a541dd5f0c373cfaf744e72adc1b2b5',
+}
 
 
 def file_sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def load_vinay(checkout):
+def load_vinay(checkout, *, expected_revision=VINAY_REVISION):
     """Load unchanged teammate functions without leaking bare import aliases."""
     checkout = Path(checkout).resolve()
     revision = subprocess.check_output(['git', '-C', str(checkout), 'rev-parse', 'HEAD'], text=True).strip()
-    if revision != VINAY_REVISION:
-        raise ValueError('Vinay checkout must match pinned revision ' + VINAY_REVISION)
+    contracts = {VINAY_REVISION: VINAY_FILES, CORRECTED_VINAY_REVISION: CORRECTED_VINAY_FILES}
+    if expected_revision not in contracts or revision != expected_revision:
+        raise ValueError('Vinay checkout must match pinned revision ' + expected_revision)
+    expected_files = contracts[expected_revision]
     folder = checkout / 'workstreams/vinay'
     hashes, modules, saved = {}, {}, {name: sys.modules.get(name) for name in VINAY_FILES}
     try:
-        for name, expected in VINAY_FILES.items():
+        for name, expected in expected_files.items():
             path = folder / (name + '.py')
             data = path.read_bytes()
             actual = hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()

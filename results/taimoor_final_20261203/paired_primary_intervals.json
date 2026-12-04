@@ -1,0 +1,201 @@
+{
+  "unit": "Composition; condition minus core M",
+  "scope": "Descriptive paired bootstrap intervals; not listener inference or multiple-comparison-corrected significance tests",
+  "results": [
+    {
+      "condition": "instrument_only",
+      "baseline": "adaptive",
+      "metric": "target_reference_distance",
+      "paired_compositions": 15,
+      "mean_difference": -0.4904419684170733,
+      "bootstrap_95_percent_interval": [
+        -0.6675455009151959,
+        -0.2868764012432623
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "instrument_only",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_phrase_texture_change_notes_per_bar",
+      "paired_compositions": 15,
+      "mean_difference": 7.464444444444443,
+      "bootstrap_95_percent_interval": [
+        4.0809999999999995,
+        11.46569444444444
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "instrument_only",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_boundary_bass_jump_semitones",
+      "paired_compositions": 15,
+      "mean_difference": -0.7733333333333332,
+      "bootstrap_95_percent_interval": [
+        -2.7023333333333333,
+        1.4756666666666662
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "fixed",
+      "baseline": "adaptive",
+      "metric": "target_reference_distance",
+      "paired_compositions": 15,
+      "mean_difference": -0.038723562602209695,
+      "bootstrap_95_percent_interval": [
+        -0.13151029990006027,
+        0.026953877249886488
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "fixed",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_phrase_texture_change_notes_per_bar",
+      "paired_compositions": 15,
+      "mean_difference": -1.63,
+      "bootstrap_95_percent_interval": [
+        -2.7602499999999996,
+        -0.6533333333333334
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "fixed",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_boundary_bass_jump_semitones",
+      "paired_compositions": 15,
+      "mean_difference": -0.24888888888888888,
+      "bootstrap_95_percent_interval": [
+        -0.6577777777777778,
+        0.0
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "no_continuity",
+      "baseline": "adaptive",
+      "metric": "target_reference_distance",
+      "paired_compositions": 15,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "no_continuity",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_phrase_texture_change_notes_per_bar",
+      "paired_compositions": 15,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "no_continuity",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_boundary_bass_jump_semitones",
+      "paired_compositions": 15,
+      "mean_difference": 0.0,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "learned",
+      "baseline": "adaptive",
+      "metric": "target_reference_distance",
+      "paired_compositions": 15,
+      "mean_difference": -0.03337379995887362,
+      "bootstrap_95_percent_interval": [
+        -0.07653338796007635,
+        0.0021659772489994733
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "learned",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_phrase_texture_change_notes_per_bar",
+      "paired_compositions": 15,
+      "mean_difference": 0.32444444444444437,
+      "bootstrap_95_percent_interval": [
+        -0.6266666666666667,
+        1.3866666666666665
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "learned",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_boundary_bass_jump_semitones",
+      "paired_compositions": 15,
+      "mean_difference": 0.05333333333333332,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.15999999999999998
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "development_selected",
+      "baseline": "adaptive",
+      "metric": "target_reference_distance",
+      "paired_compositions": 15,
+      "mean_difference": -0.03337379995887362,
+      "bootstrap_95_percent_interval": [
+        -0.07653338796007635,
+        0.0021659772489994733
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "development_selected",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_phrase_texture_change_notes_per_bar",
+      "paired_compositions": 15,
+      "mean_difference": 0.32444444444444437,
+      "bootstrap_95_percent_interval": [
+        -0.6266666666666667,
+        1.3866666666666665
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    },
+    {
+      "condition": "development_selected",
+      "baseline": "adaptive",
+      "metric": "boundary.mean_boundary_bass_jump_semitones",
+      "paired_compositions": 15,
+      "mean_difference": 0.05333333333333332,
+      "bootstrap_95_percent_interval": [
+        0.0,
+        0.15999999999999998
+      ],
+      "bootstrap_replicates": 2000,
+      "seed": 42
+    }
+  ]
+}

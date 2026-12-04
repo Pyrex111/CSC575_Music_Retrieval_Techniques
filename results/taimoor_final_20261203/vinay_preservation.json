@@ -1,0 +1,3489 @@
+{
+  "evaluator_revision": "0bf80a0e43871e597078fe3c742d23d9a2284a30",
+  "evaluator_sha256": "2120a5f9bc02ca21278f8be4232466aa8f15fde8fabaaaea346e7ec360381c6d",
+  "rows": [
+    {
+      "case_id": "rock_021",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_021",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_021",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_021",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_021",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_021",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 84,
+        "transformed_note_count": 84,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_022",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 85,
+        "transformed_note_count": 85,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_023",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 40,
+        "transformed_note_count": 40,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_024",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 191,
+        "transformed_note_count": 191,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_025",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 77,
+        "transformed_note_count": 77,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_026",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 117,
+        "transformed_note_count": 117,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_027",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 90,
+        "transformed_note_count": 90,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_028",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 68,
+        "transformed_note_count": 68,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_029",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 58,
+        "transformed_note_count": 58,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "rock_030",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 82,
+        "transformed_note_count": 82,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_021",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 64,
+        "transformed_note_count": 64,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_022",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 63,
+        "transformed_note_count": 63,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_023",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 76,
+        "transformed_note_count": 76,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_024",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 184,
+        "transformed_note_count": 184,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_025",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 118,
+        "transformed_note_count": 118,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_026",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 107,
+        "transformed_note_count": 107,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_027",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 95,
+        "transformed_note_count": 95,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_028",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 121,
+        "transformed_note_count": 121,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_029",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 91,
+        "transformed_note_count": 91,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 24,
+        "transformed_bars": 24,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "instrument_only",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "fixed",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "adaptive",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "no_continuity",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "learned",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    },
+    {
+      "case_id": "jazz_030",
+      "condition": "development_selected",
+      "melody": {
+        "original_note_count": 108,
+        "transformed_note_count": 108,
+        "same_note_count": true,
+        "same_pitches": true,
+        "same_onsets": true,
+        "same_durations": true,
+        "melody_preserved": true
+      },
+      "tempo": {
+        "same_tempo_event_count": true,
+        "same_tempo_times": true,
+        "same_tempo_values": true,
+        "tempo_preserved": true
+      },
+      "bars": {
+        "original_bars": 16,
+        "transformed_bars": 16,
+        "bar_count_preserved": true
+      },
+      "phrases": {
+        "phrase_boundaries_checked": true,
+        "phrase_boundaries_preserved": true
+      },
+      "overall_preserved": true
+    }
+  ],
+  "planned_conditions": 120,
+  "overall_passes": 120,
+  "interpretation": "Unchanged Vinay evaluator, actual output markers and exact MIDI endpoints; does not evaluate perceived style"
+}

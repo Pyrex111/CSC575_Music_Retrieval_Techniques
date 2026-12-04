@@ -1,5 +1,10 @@
 # Taimoor: progress evidence and remaining work
 
+Latest result: the [frozen final evaluation](taimoor_final_evaluation.md) completes
+validation-only parameter selection and the 15-primary/20-supplementary final
+comparison, with 120/120 raw and teammate preservation passes. Actual listener
+responses remain pending. The earlier checkpoints below are historical evidence.
+
 Latest checkpoint: [1 December team integration](taimoor_december_integration.md)
 uses Smit's current B0/templates and updated training annotations, refreshes the
 270-condition grid and 60 matched outputs, and renders 70 development clips.

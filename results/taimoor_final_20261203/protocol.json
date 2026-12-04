@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "protocol_status": "Adopted by Taimoor in the project conversation before any final test output generation",
+  "source_revision": "9a1eec1e8e201f868f1ecb43a43f1107353ad865",
+  "vinay_revision": "0bf80a0e43871e597078fe3c742d23d9a2284a30",
+  "split_policy": "Existing composition split; 15 unexposed original-test cases primary, all 20 original-test cases supplementary; overlapping summaries",
+  "previously_exposed_test_cases": [
+    "jazz_022",
+    "jazz_023",
+    "jazz_026",
+    "rock_021",
+    "rock_023"
+  ],
+  "primary_methods": [
+    "instrument_only",
+    "fixed",
+    "adaptive"
+  ],
+  "experimental_methods": [
+    "no_continuity",
+    "learned",
+    "development_selected"
+  ],
+  "primary_transformation": "Core heuristic adaptive M, without learned scoring",
+  "annotation_policy": "Supplied automatically estimated chord/phrase annotations; harmony measures test agreement with the supplied map, not independently established musical correctness",
+  "model_fit_split": "train",
+  "selection_split": "val",
+  "model_selection": "Validation macro-F1; ties prefer logistic regression",
+  "fitting_compositions": 30,
+  "validation_compositions": 10,
+  "test_compositions": 20,
+  "primary_test_compositions": 15,
+  "seed": 42,
+  "style_weight": 1,
+  "continuity_grid": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.8,
+    1,
+    2,
+    4,
+    8
+  ],
+  "reranker_weight_grid": [
+    0,
+    0.25,
+    1
+  ],
+  "descriptor_scale_floor": [
+    2,
+    2,
+    0.15,
+    0.25
+  ],
+  "selection_proxy": "Target-training-reference four-descriptor RMS distance + 0.25 * mean boundary bass jump / 12",
+  "core_selection": "Lowest validation proxy among zero learned-weight settings; ties prefer lower continuity",
+  "learned_selection": "Lowest validation proxy among positive learned-weight settings; ties prefer lower learned weight, then lower continuity",
+  "learned_matched_control": "Use selected learned weight at the frozen core continuity; selected experimental configuration may vary both weights",
+  "quality_claim": "Classifier scores and descriptor distances are generation/structural diagnostics. Actual blinded listening is required for perceptual claims."
+}

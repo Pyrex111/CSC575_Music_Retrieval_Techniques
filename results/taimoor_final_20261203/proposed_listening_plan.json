@@ -1,0 +1,25 @@
+{
+  "status": "Proposed participant schedule; excerpt/recruitment coordination still pending",
+  "chosen_at_utc": "2026-12-04T03:28:45.785240+00:00",
+  "selection": "Three cases per source genre from the primary subset, ordered by SHA256(575final:case_id), before final outcomes",
+  "case_ids": [
+    "jazz_028",
+    "jazz_024",
+    "jazz_030",
+    "rock_025",
+    "rock_024",
+    "rock_022"
+  ],
+  "participant_slots": 12,
+  "participant_responses_collected": 0,
+  "methods": [
+    "B0",
+    "B1",
+    "M"
+  ],
+  "questions": [
+    "target-style fit",
+    "source recognizability",
+    "musical coherence"
+  ]
+}

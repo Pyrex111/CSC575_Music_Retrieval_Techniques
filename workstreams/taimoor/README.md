@@ -1,5 +1,15 @@
 # Taimoor: constrained arrangement prototype
 
+## Frozen final study
+
+The [final evaluation](../../docs/taimoor_final_evaluation.md) integrates the
+refrozen Smit corpus/baseline generators and corrected Vinay features. Training
+and validation precede a hash-bound freeze; final output generation cannot tune.
+All 120 final conditions pass preservation checks. See the
+[evidence and reproduction commands](../../results/taimoor_final_20261203/README.md).
+The proposed listening materials contain blank responses; actual ratings remain
+outstanding.
+
 ## Current team integration (1 December 2026)
 
 The [current checkpoint](../../docs/taimoor_december_integration.md) connects

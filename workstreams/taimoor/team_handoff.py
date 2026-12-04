@@ -27,6 +27,8 @@ from .model import load_song, write_midi
 
 
 SMIT_REVISION = 'ac9eb64673a4c6cfa086acbda5296f302dbf9ee9'
+FINAL_SMIT_REVISION = '9a1eec1e8e201f868f1ecb43a43f1107353ad865'
+SOURCE_REVISIONS = (SMIT_REVISION, FINAL_SMIT_REVISION)
 METHODS = ('instrument_only', 'fixed', 'adaptive', 'no_continuity')
 HERE = Path(__file__).parent
 
@@ -53,12 +55,12 @@ def inside(root, relative):
     return result
 
 
-def assert_revision(root):
+def assert_revision(root, expected_revision=SMIT_REVISION):
     actual = subprocess.check_output(['git', '-C', str(root), 'rev-parse', 'HEAD'], text=True).strip()
     dirty = subprocess.check_output(
         ['git', '-C', str(root), 'status', '--porcelain', '--untracked-files=no'], text=True)
-    if actual != SMIT_REVISION or dirty:
-        raise ValueError('Use an unchanged checkout at the pinned Smit revision: ' + SMIT_REVISION)
+    if expected_revision not in SOURCE_REVISIONS or actual != expected_revision or dirty:
+        raise ValueError('Use an unchanged checkout at the pinned Smit revision: ' + expected_revision)
 
 
 def semantic_events(raw):
@@ -150,19 +152,29 @@ def write_style_manifest(root, records):
                              'melody_track_index': row['melody_track'], 'case_id': row['case_id']})
 
 
-def prepare(source_root, root):
+def prepare(source_root, root, *, source_revision=SMIT_REVISION):
     source_root, root = source_root.resolve(), root.resolve()
     if root.is_relative_to(source_root):
         raise ValueError('Write handoff outputs outside the pinned teammate checkout')
     if root.exists() and any(root.iterdir()):
         raise ValueError('Use a new, empty output directory; existing handoff evidence is immutable')
-    assert_revision(source_root)
+    assert_revision(source_root, source_revision)
     root.mkdir(parents=True, exist_ok=True)
     manifest = source_root / 'data/excerpt_manifest.csv'
-    original_manifest = source_root / 'data/dataset_manifest.csv'
     frozen = json.loads((source_root / 'data/manifest_frozen.json').read_text())
+    original_manifest = source_root / ('data/excerpt_manifest.csv' if source_revision == FINAL_SMIT_REVISION
+                                     else 'data/dataset_manifest.csv')
     if sha(original_manifest) != frozen['manifest_sha256']:
         raise ValueError('Frozen source manifest hash mismatch')
+    if source_revision == FINAL_SMIT_REVISION:
+        if frozen.get('manifest_file') != 'excerpt_manifest.csv':
+            raise ValueError('Final freeze must identify the excerpt manifest')
+        expected_files = {p.name for p in (source_root/'data/excerpts').glob('*') if p.suffix in ('.json','.mid')}
+        if set(frozen.get('excerpt_sha256', {})) != expected_files or len(expected_files) != 120:
+            raise ValueError('Final freeze must bind all 60 MIDI/annotation pairs')
+        if any(sha(inside(source_root/'data/excerpts', name)) != digest
+               for name, digest in frozen['excerpt_sha256'].items()):
+            raise ValueError('Frozen MIDI/annotation hash mismatch')
     rows = list(csv.DictReader(manifest.open(encoding='utf-8')))
     ids = [r['case_id'] for r in rows]
     if len(ids) != len(set(ids)):
@@ -240,7 +252,7 @@ def prepare(source_root, root):
     test_exposure = [r['case_id'] for r in records if r['split'] == 'test' and r['prior_pilot_matches']]
     report = {'scope': 'Team handoff compatibility audit; no model fitting or held-out output generation',
               'source_repository': 'Pyrex111/CSC575_Music_Retrieval_Techniques',
-              'source_revision': SMIT_REVISION,
+              'source_revision': source_revision,
               'manifest_sha256': sha(manifest), 'frozen_manifest_sha256': sha(original_manifest),
               'prior_pilot_protocol_sha256': sha(pilot_path),
               'planned_compositions': len(rows), 'compatible_compositions': len(records),
@@ -268,7 +280,7 @@ def prepare(source_root, root):
 
 def checked_records(root, *, allow_split_conflicts=False):
     report = json.loads((root / 'handoff_audit.json').read_text())
-    if report['source_revision'] != SMIT_REVISION or report['failures']:
+    if report['source_revision'] not in SOURCE_REVISIONS or report['failures']:
         raise ValueError('Handoff audit has an unsupported revision or unresolved failures/conflicts')
     if report['cross_split_conflicts'] and not allow_split_conflicts:
         raise ValueError('Handoff audit has unresolved cross-split conflicts')
@@ -344,12 +356,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=('prepare', 'smoke'))
     parser.add_argument('--source-root', type=Path)
+    parser.add_argument('--source-revision', choices=SOURCE_REVISIONS, default=SMIT_REVISION)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     if args.stage == 'prepare':
         if args.source_root is None:
             parser.error('prepare requires --source-root')
-        prepare(args.source_root, args.output)
+        prepare(args.source_root, args.output, source_revision=args.source_revision)
     else:
         smoke(args.output)
 

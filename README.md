@@ -1,5 +1,12 @@
 # Cross-Genre Song Transformer
 
+Latest evaluation: [Taimoor's frozen final study](docs/taimoor_final_evaluation.md)
+uses the corrected corpus and feature extractor, with 15 unexposed test cases as
+primary and all 20 original test cases as supplementary. All 120 final conditions
+pass raw-MIDI and teammate preservation checks. Actual listener responses and
+presentation-machine verification remain pending. The approved objectives below
+are unchanged.
+
 **CSC575 project design and requirements specification**  
 **Team:** Smit Amin, Taimoor Shahzad, Vinay Kumar Devarakonda, and Abdullah Shah  
 **Date:** 23 October 2026

@@ -1,0 +1,41 @@
+{
+  "scope": "Six controlled tempo checks on original training cases; only onset histogram invariance claimed",
+  "rows": [
+    {
+      "case_id": "jazz_001",
+      "tempo_factor": 0.75,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": "jazz_001",
+      "tempo_factor": 1.25,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": "jazz_001",
+      "tempo_factor": 1.5,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": "rock_001",
+      "tempo_factor": 0.75,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": "rock_001",
+      "tempo_factor": 1.25,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": "rock_001",
+      "tempo_factor": 1.5,
+      "max_onset_histogram_difference": 0.0,
+      "passed": true
+    }
+  ]
+}

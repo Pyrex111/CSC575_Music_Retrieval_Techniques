@@ -1,0 +1,114 @@
+[
+  {
+    "case_id": "jazz_028",
+    "status": "pass",
+    "matches_frozen_final_M": true,
+    "configuration": {
+      "melody_track": 4,
+      "target_style": "rock",
+      "method": "adaptive",
+      "weights": {
+        "style": 1,
+        "continuity": 0.1,
+        "max_states": 100000
+      },
+      "random_seed": null,
+      "sample_rate_hz": 44100,
+      "synth_gain": 0.2,
+      "tail_seconds": 0.5,
+      "fade_seconds": 0.1,
+      "target_lufs": -23.0,
+      "true_peak_ceiling_dbtp": -2.0,
+      "chorus": false,
+      "reverb": false,
+      "soundfont": {
+        "filename": "TimGM6mb.sf2",
+        "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854"
+      }
+    },
+    "raw_audit": {
+      "case_id": "jazz_028",
+      "method": "adaptive",
+      "source_sha256": "a4788c1f3a9b30772b899d17d9ea563f83bb813cc4d6a7b6397f7d2ca43606a7",
+      "output_sha256": "f35d24c50768cc69185ece28b9d7a937dea60c078f4fdfc27452ef1ca2cc2d8b",
+      "melody_notes": 121,
+      "melody_event_differences": 0,
+      "duration_seconds": 30.967679999999998,
+      "duration_preserved": true,
+      "annotation_duration_agreement_within_one_tick": true,
+      "tempo_preserved": true,
+      "metre_preserved": true,
+      "markers_preserved": true,
+      "unmatched_note_events": 0,
+      "chord_membership_violations": 0,
+      "register_violations": 0,
+      "bounds_violations": 0,
+      "accompaniment_notes_per_bar_by_phrase": [
+        23.5,
+        23.5,
+        24.0,
+        24.0
+      ],
+      "mean_phrase_texture_change_notes_per_bar": 0.16666666666666666,
+      "generated_harmony_register_constraints_applicable": true,
+      "technical_pass": true
+    }
+  },
+  {
+    "case_id": "rock_025",
+    "status": "pass",
+    "matches_frozen_final_M": true,
+    "configuration": {
+      "melody_track": 3,
+      "target_style": "jazz",
+      "method": "adaptive",
+      "weights": {
+        "style": 1,
+        "continuity": 0.1,
+        "max_states": 100000
+      },
+      "random_seed": null,
+      "sample_rate_hz": 44100,
+      "synth_gain": 0.2,
+      "tail_seconds": 0.5,
+      "fade_seconds": 0.1,
+      "target_lufs": -23.0,
+      "true_peak_ceiling_dbtp": -2.0,
+      "chorus": false,
+      "reverb": false,
+      "soundfont": {
+        "filename": "TimGM6mb.sf2",
+        "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854"
+      }
+    },
+    "raw_audit": {
+      "case_id": "rock_025",
+      "method": "adaptive",
+      "source_sha256": "3f490994d40cbd092d7c4e107276556a80f8fe56232f289e5669e96c2bbd2370",
+      "output_sha256": "e4f15d0c0d14c5919670fe7d51447c1bfbb255ff222a16d9a45eb5405c04f8f7",
+      "melody_notes": 77,
+      "melody_event_differences": 0,
+      "duration_seconds": 42.352895999999994,
+      "duration_preserved": true,
+      "annotation_duration_agreement_within_one_tick": true,
+      "tempo_preserved": true,
+      "metre_preserved": true,
+      "markers_preserved": true,
+      "unmatched_note_events": 0,
+      "chord_membership_violations": 0,
+      "register_violations": 0,
+      "bounds_violations": 0,
+      "accompaniment_notes_per_bar_by_phrase": [
+        20.0,
+        19.5,
+        32.0,
+        31.0,
+        20.0,
+        19.5
+      ],
+      "mean_phrase_texture_change_notes_per_bar": 5.1,
+      "generated_harmony_register_constraints_applicable": true,
+      "technical_pass": true
+    }
+  }
+]
