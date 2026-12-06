@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "about": "Fixed accompaniment templates for B1 (and the shared candidate library for M). One template = one bar of 4/4. See B1_TEMPLATES.md.",
+  "positions": "Every position is in beats from the start of the bar (0 up to but not including 4). A fraction can be written as a string, e.g. \"2/3\" for a swung off-beat.",
+  "bass": "List of [beat, degree]. degree is an index into the chord's interval list: 0 = root, 1 = second chord tone (third), 2 = third chord tone (fifth), 3 = fourth chord tone (seventh). It wraps round for chords with fewer tones.",
+  "chords": "List of beats. At each beat every tone of the current chord is played together.",
+  "drums": "List of [beat, General MIDI drum note]. 36 kick, 38 snare, 42 closed hi-hat, 44 pedal hi-hat, 51 ride cymbal.",
+  "palettes": {
+    "rock": {"bass_program": 33, "chords_program": 27, "drum_kit_program": 0},
+    "jazz": {"bass_program": 32, "chords_program": 0, "drum_kit_program": 0}
+  },
+  "templates": [
+    {
+      "id": "rock_sparse",
+      "style": "rock",
+      "name": "sparse",
+      "b1_default": false,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [60, 200],
+      "description": "Half-time feel. Kick on beat 1, snare on beat 2, quarter-note hi-hat. Bass: root on beats 1 and 3. One chord hit on beat 1.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], [2, 0]],
+      "chords": [0],
+      "drums": [[0, 42], [1, 42], [2, 42], [3, 42], [0, 36], [1, 38]]
+    },
+    {
+      "id": "rock_regular",
+      "style": "rock",
+      "name": "regular",
+      "b1_default": true,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [60, 200],
+      "description": "Backbeat. Kick on beats 1 and 3, snare on beats 2 and 4, eighth-note hi-hat. Bass: root, root, fifth, root on the four beats. Chord hits on beats 1 and 3.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], [1, 0], [2, 2], [3, 0]],
+      "chords": [0, 2],
+      "drums": [[0, 42], [0.5, 42], [1, 42], [1.5, 42], [2, 42], [2.5, 42], [3, 42], [3.5, 42], [0, 36], [2, 36], [1, 38], [3, 38]]
+    },
+    {
+      "id": "rock_busy",
+      "style": "rock",
+      "name": "busy",
+      "b1_default": false,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [60, 200],
+      "description": "Backbeat plus an extra kick on the 'and' of 3 and an extra snare on the 'and' of 4. Bass: eighth notes cycling root, third, fifth. Chord hits on beat 1, the 'and' of 2, beat 3 and the 'and' of 4.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], [0.5, 1], [1, 2], [1.5, 0], [2, 1], [2.5, 2], [3, 0], [3.5, 1]],
+      "chords": [0, 1.5, 2, 3.5],
+      "drums": [[0, 42], [0.5, 42], [1, 42], [1.5, 42], [2, 42], [2.5, 42], [3, 42], [3.5, 42], [0, 36], [2, 36], [1, 38], [3, 38], [2.5, 36], [3.5, 38]]
+    },
+    {
+      "id": "jazz_sparse",
+      "style": "jazz",
+      "name": "sparse",
+      "b1_default": false,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [70, 200],
+      "description": "Sparse swing. Ride on beat 1, the swung off-beat of beat 2, and beat 4. Bass: root on beat 1, fifth on beat 3. One chord hit on the swung off-beat of beat 1.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], [2, 2]],
+      "chords": ["2/3"],
+      "drums": [[0, 51], ["5/3", 51], [3, 51]]
+    },
+    {
+      "id": "jazz_regular",
+      "style": "jazz",
+      "name": "regular",
+      "b1_default": true,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [70, 200],
+      "description": "Swing ride pattern (spang-a-lang). Ride on beats 1, 2, 3, 4 plus the swung off-beats of beats 2 and 4. Foot hi-hat on beats 2 and 4, kick on beat 1. Bass: walking root, third, fifth, third. Chord hits on the swung off-beats of beats 1 and 3.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], [1, 1], [2, 2], [3, 1]],
+      "chords": ["2/3", "8/3"],
+      "drums": [[0, 51], [1, 51], ["5/3", 51], [2, 51], [3, 51], ["11/3", 51], [1, 44], [3, 44], [0, 36]]
+    },
+    {
+      "id": "jazz_busy",
+      "style": "jazz",
+      "name": "busy",
+      "b1_default": false,
+      "meter": "4/4",
+      "length_bars": 1,
+      "tempo_range_bpm": [70, 200],
+      "description": "Swing ride pattern with light snare accents on the swung off-beats of beats 2 and 4. Bass: root, third, fifth, root, fifth, third with off-beat pickups. Chord hits on all four swung off-beats.",
+      "provenance": "Hand-authored by Taimoor Shahzad in workstreams/taimoor/arranger.py (branch taimoor/final-evaluation-integration); transcribed to this file by Smit Amin so that B1 and M share one library. Original work, no external dataset.",
+      "bass": [[0, 0], ["2/3", 1], [1, 2], [2, 0], ["8/3", 2], [3, 1]],
+      "chords": ["2/3", "5/3", "8/3", "11/3"],
+      "drums": [[0, 51], [1, 51], ["5/3", 51], [2, 51], [3, 51], ["11/3", 51], [1, 44], [3, 44], [0, 36], ["5/3", 38], ["11/3", 38]]
+    }
+  ]
+}

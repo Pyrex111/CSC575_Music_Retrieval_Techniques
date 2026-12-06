@@ -1,0 +1,10 @@
+{
+  "repository": "Pyrex111/CSC575_Music_Retrieval_Techniques",
+  "revision": "5931b4245256aad05d8cd2b5a954ac9c459321a7",
+  "files_sha256": {
+    "workstreams/taimoor/model.py": "320ac2c5e2b2564bb3b2bec3f3a7ebe52f0012d91b4053c01e1fa95f76ed3384",
+    "workstreams/taimoor/arranger.py": "46e67d61a5d1e0463cfdb452741b3bdc763a9b7dac66a5c0bd691ec899d4daed",
+    "workstreams/taimoor/evaluate.py": "dd3dae67b4c36329529c82f761b0997e3ec62727eb8bbbc437f6bf34de3a30c3",
+    "workstreams/taimoor/independent_audit.py": "c041b8643f2ee3545a9b1a321d06d36f4487f6d810d8822af84cd32e61aa494d"
+  }
+}

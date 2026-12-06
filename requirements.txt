@@ -1,0 +1,7 @@
+-r workstreams/taimoor/final_requirements.txt
+-r workstreams/abdullah/demo_requirements.txt
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+pytest==9.2.0
+tabulate==0.10.0

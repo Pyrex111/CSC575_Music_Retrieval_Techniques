@@ -1,0 +1,8 @@
+scenario,expected,observed,result
+Unchanged MIDI,Preserved,Preserved,PASS
+Melody pitch changed,Not preserved,Not preserved,PASS
+Melody onset changed,Not preserved,Not preserved,PASS
+Melody duration changed,Not preserved,Not preserved,PASS
+Tempo changed,Not preserved,Not preserved,PASS
+Bar count changed,Not preserved,Not preserved,PASS
+Phrase boundaries changed,Not preserved,Not preserved,PASS

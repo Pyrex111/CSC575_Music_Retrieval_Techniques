@@ -1,0 +1,91 @@
+{
+  "scope": "New complete-workflow executions and CLI replay, using the supplied development examples",
+  "cases": [
+    {
+      "case_id": "rock_001",
+      "source_style": "rock",
+      "target_style": "jazz",
+      "input_melody_index": 1,
+      "source_sha256": "954c36e1e3291fc4eedddf5d320f5d06420780a8b4b49e4f4532610b3d79e6b7",
+      "annotation_sha256": "9f7af71206b142e64b07d48c3941b97b81082fa6e98cae580c1d653822afb9de",
+      "midi_duration_seconds": 31.219455999999997,
+      "wav_duration_seconds": 31.719455782312924,
+      "melody_event_differences": 0,
+      "raw_midi_audit_pass": true,
+      "matched_frames": true,
+      "replay_identical_artifacts": {
+        "transformed.mid": true,
+        "source.wav": true,
+        "transformed.wav": true,
+        "comparison.png": true,
+        "comparison.json": true
+      },
+      "rendering": {
+        "source": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.52,
+          "frames": 1398828,
+          "sha256": "f22795b0026eeae8342f4fd5b5132faec722f05f1f7c4f4c5c8ca66436525922"
+        },
+        "transformed": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -10.94,
+          "frames": 1398828,
+          "sha256": "a5f373bbe394367459a90e58fd93867d7cec80168d39521f07ece9351fd0cf17"
+        }
+      },
+      "timings_seconds": {
+        "input_analysis": 0.03400467000005847,
+        "arrangement": 0.004715175000001182,
+        "midi_write_and_validation": 0.1163951050000378,
+        "visualization": 0.2627562720001606,
+        "rendering": 5.601382332999947,
+        "total": 6.341934414999969
+      },
+      "replay_report": "results/local/abdullah_workflow/rock_001_replay/run.json"
+    },
+    {
+      "case_id": "jazz_008",
+      "source_style": "jazz",
+      "target_style": "rock",
+      "input_melody_index": 4,
+      "source_sha256": "8b5c45ee24fec803d05d394271d926dd8ae4e580e3998e9f3d9a2d3e79305d90",
+      "annotation_sha256": "a89183816ef4d39495d0589b8ace89e7c43c03971ba34c286468472ee2bc5ff9",
+      "midi_duration_seconds": 32.0,
+      "wav_duration_seconds": 32.5,
+      "melody_event_differences": 0,
+      "raw_midi_audit_pass": true,
+      "matched_frames": true,
+      "replay_identical_artifacts": {
+        "transformed.mid": true,
+        "source.wav": true,
+        "transformed.wav": true,
+        "comparison.png": true,
+        "comparison.json": true
+      },
+      "rendering": {
+        "source": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.78,
+          "frames": 1433250,
+          "sha256": "ab6ca2f7c1573b04ead21e8d0a079327afea4c489cff3f9c1622d641bd72ef80"
+        },
+        "transformed": {
+          "lufs": -23.01,
+          "true_peak_dbtp": -6.98,
+          "frames": 1433250,
+          "sha256": "571c9ddb2e02d608f9078b6904464da82e8acf720f8ee185201d7ca8f28ed30a"
+        }
+      },
+      "timings_seconds": {
+        "input_analysis": 0.02259722300004796,
+        "arrangement": 0.007576801000141131,
+        "midi_write_and_validation": 0.08724411900016094,
+        "visualization": 0.29221523199998956,
+        "rendering": 6.278540314999873,
+        "total": 6.9354885610000565
+      },
+      "replay_report": "results/local/abdullah_workflow/jazz_008_replay/run.json"
+    }
+  ]
+}

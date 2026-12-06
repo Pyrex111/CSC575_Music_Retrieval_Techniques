@@ -1,0 +1,45 @@
+{
+  "release_status": "Feature-frozen candidate; actual walkthrough-machine verification pending",
+  "planning_date": "2026-12-05",
+  "presentation": {
+    "date": "2026-12-11",
+    "minutes": 13,
+    "speakers": 4,
+    "live_walkthrough_separate": true
+  },
+  "walkthrough_date": "2026-12-16",
+  "component_revisions": {
+    "taimoor": "c61941bdba01397ce12d551843c37304ad794f3e",
+    "smit": "9a1eec1e8e201f868f1ecb43a43f1107353ad865",
+    "vinay": "0bf80a0e43871e597078fe3c742d23d9a2284a30",
+    "abdullah": "a80b8689bbff5bb991642e39487d5513758983d0"
+  },
+  "weights": {
+    "style": 1,
+    "continuity": 0.1,
+    "max_states": 100000
+  },
+  "verification": {
+    "integrated_tests_passed": 142,
+    "subtests_passed": 34,
+    "skipped": 0,
+    "vinay_standalone_tests_passed": 33,
+    "preflight_passed": true,
+    "real_smoke_cases": 2,
+    "source_files_verified": 120,
+    "final_MIDI_outputs_verified": 120,
+    "actual_walkthrough_machine_verified": false
+  },
+  "protected_file_sha256": {
+    "workstreams/taimoor/arranger.py": "46e67d61a5d1e0463cfdb452741b3bdc763a9b7dac66a5c0bd691ec899d4daed",
+    "workstreams/taimoor/model.py": "320ac2c5e2b2564bb3b2bec3f3a7ebe52f0012d91b4053c01e1fa95f76ed3384",
+    "workstreams/taimoor/evaluate.py": "dd3dae67b4c36329529c82f761b0997e3ec62727eb8bbbc437f6bf34de3a30c3",
+    "workstreams/taimoor/independent_audit.py": "c041b8643f2ee3545a9b1a321d06d36f4487f6d810d8822af84cd32e61aa494d",
+    "results/taimoor_final_20261203/frozen_configuration.json": "ddb61dd02b79102de957442054614ecbbd93cd864a701c40cc5f926826b12934",
+    "results/taimoor_final_20261203/comparison_results.json": "b734329026b2611cfd2145c1dd09cfc6e1c251d6943615afeb83c31c9a3e5195",
+    "requirements.txt": "8202d82111f503c99cdcf072e03123e7b251e503fdb486d2e03d70a3eef65ac7",
+    "workstreams/abdullah/app.py": "4fb9a08010d77c05ea33a50218757b6cf53811a2fd04fd59579a1c3b8d09e987",
+    "workstreams/abdullah/presentation.py": "d8047c0a8e23bbe7862ded19224ff06ec8aae6925ad8957e42f7eb7dc6b3da62",
+    "scripts/project_preflight.py": "c1e18e028784e9b29cf5ff85ff804c6d30c7f7a482eb816a2d7484ba2a2e8ee4"
+  }
+}

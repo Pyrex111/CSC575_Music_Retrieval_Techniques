@@ -1,5 +1,11 @@
 # Cross-Genre Song Transformer
 
+Presentation release candidate: see [the lock plan and quick start](docs/presentation_release.md)
+for the 11 December presentation and 16 December walkthrough. Install the combined
+`requirements.txt` and run `python -m scripts.project_preflight --smoke` on the
+actual presentation machine before confirming the release. The interface uses the
+frozen core-M settings; original research outputs remain unchanged.
+
 Evaluation-scope update: the participant study was omitted because of the project
 time limit. [Objective evaluation scores](results/taimoor_objective_scores/ASSESSMENT.md)
 report separate fidelity, structure, descriptor-agreement, chord-map and rendering
@@ -295,6 +301,18 @@ reviews still block final evaluation. The approved objectives above are retained
 - **PI3 (expected):** Connect input analysis, arrangement, rendering, and configuration logging into one workflow with clear handling of unsupported inputs.
 - **PI4 (expected):** Verify the workflow on the agreed demonstration examples in both directions, document setup and known limitations, and prepare reproducible demonstration instructions.
 - **PI5 (advanced):** Add a phrase-aligned piano-roll comparison that highlights the preserved melody and changed accompaniment alongside audio playback.
+
+### Rendering progress checkpoint
+
+The [audio rendering workstream](workstreams/abdullah/README.md) implements Objective 1 through PI5 on the documented synthetic demonstration fixtures. The original PI1-PI4 run produced five reference WAVs and 12 matched B0/B1/M WAVs across both transfer directions. All 17 passed audio validation. The [PI5 SoundFont comparison](results/abdullah_soundfont_comparison/README.md) adds 16 renders under TimGM6mb and FluidR3, with eight matched pairs and measured acoustic differences. See the [progress record](docs/abdullah_progress.md) for the measurements, setup, and reproducible commands.
+
+### Prepared-playback interface checkpoint
+
+Objective 2 PI1 and PI2 have a local [Streamlit interface](workstreams/abdullah/app.py) for supported MIDI uploads, melody-track and target-style selection, source/transformed audio playback, and MIDI/WAV downloads. The interface accepts a prepared transformed MIDI exported by the arrangement backend and uses the existing renderer for both previews. [Setup and use](workstreams/abdullah/README.md#demonstration-interface-for-objective-2-pi1-and-pi2) · [Verification](results/abdullah_interface/verification.json)
+
+### Complete demonstration workflow checkpoint
+
+The interface now adds Objective 2 PI3 and PI5: supplied MIDI/annotation analysis, Taimoor's unchanged adaptive arranger, reopened-MIDI preservation checks and raw-event audit, consistent source/output rendering, configuration and failure logs, downloadable replay bundles, and a phrase-aligned piano roll highlighting melody and accompaniment. The current team backend and both committed development examples are included. PI4 technical validation covers Rock-to-Jazz and Jazz-to-Rock; final agreement on musically reviewed demonstration inputs remains pending. [Demonstration and reproduction guide](docs/abdullah_demo.md) · [New evidence](results/abdullah_workflow/README.md). The earlier prepared-playback mode and its evidence remain available.
 
 ## Risks and contingencies
 
