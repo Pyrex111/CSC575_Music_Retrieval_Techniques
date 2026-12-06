@@ -1,0 +1,17 @@
+{
+  "evaluation_type": "Objective symbolic/audio rubric assessment",
+  "rubric_scope": "Post hoc descriptive presentation of the frozen results; no model/configuration retuning",
+  "melody_fidelity": "5 for exact pitch/onset/end/velocity preservation; 1 otherwise",
+  "structural_validity": "One point each for duration, tempo, metre, phrase markers and valid bounded note events",
+  "target_descriptor_agreement": "Distance <=0.5:5; <=1:4; <=1.5:3; <=2:2; >2:1. Bins are descriptive, not perceptually calibrated.",
+  "harmony_map_agreement": "1 + 4 * fraction of pitched accompaniment notes matching the supplied chord map",
+  "rendering_validity": "One point each for finite/nonempty recorded audio, no clipping, format, true-peak ceiling and loudness target",
+  "audio_evidence": "Saved per-file rendering measurements from the verified final run; experimental variants without renders remain unscored for audio",
+  "interpretation": "Fidelity and map agreement are not perceived recognizability or coherence. B1/M use the chord map by construction; map agreement is not independent musical-quality evidence.",
+  "final_result_sha256": "b734329026b2611cfd2145c1dd09cfc6e1c251d6943615afeb83c31c9a3e5195",
+  "audio_validation_sha256": "c5ad23b4273508cd012c152f5a800906b5e044d3b5c601a634b12a638e370b36",
+  "script_sha256": "d7e0f319e9bfcf1139a6c831a51cbe12724cdcb66279f601bae5437280170285",
+  "fresh_raw_audit_passes": 120,
+  "participant_responses_collected": 0,
+  "overall_composite_score": "Not defined; criteria are reported separately"
+}

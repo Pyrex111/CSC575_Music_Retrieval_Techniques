@@ -1,5 +1,15 @@
 # Taimoor: frozen final evaluation and remaining handoffs
 
+## Evaluation-scope update
+
+The participant listening component was omitted because of the project time
+limit. The [objective rubric assessment](../results/taimoor_objective_scores/ASSESSMENT.md)
+adds separate criterion-based scores and a fresh 120-output raw-MIDI audit.
+Its target-descriptor bins are descriptive and its harmony score is agreement
+with the supplied map; neither is a substitute for perceptual ratings. Final
+reporting must retain that scope limitation. The original frozen results below
+are unchanged; references below to listener recruitment describe the earlier plan.
+
 Checkpoint: 3 December 2026. The approved project objectives are retained. The
 final symbolic/technical evaluation is complete under the protocol adopted by
 Taimoor in the project conversation. Perceptual conclusions await actual ratings.

@@ -1,0 +1,16 @@
+{
+  "score_rows": 120,
+  "primary_score_rows": 90,
+  "audio_scored_outputs": 60,
+  "fresh_raw_audit_passes": 120,
+  "all_score_values_bounded": true,
+  "source_revision": "b400d7c89c54a71b41a6ffbe57d443c623758f5e",
+  "participant_responses_collected": 0,
+  "files": {
+    "ASSESSMENT.md": "de0386bacb5261828e94ab0994d5cb4026bad44726528e853350a2c48954d597",
+    "raw_audit.json": "dc96b7d1a208d82a4464c2d106b0fe09c8ea71f331f8916f69fa299119993bee",
+    "per_composition_scores.csv": "d14d1b1c1bf2d2204f1126ff422007f1ff7a136a5ccd682461aa449436c921c9",
+    "summary_scores.csv": "7851a6b466b0376d4472eee0f6a22f5c24db559df29c40c5359c37d0952a76fc",
+    "rubric.json": "fd5a05423f3f404c1580aac74348906485e9d5beeecfb5c0cd03cd765c3ef800"
+  }
+}

@@ -1,5 +1,11 @@
 # Cross-Genre Song Transformer
 
+Evaluation-scope update: the participant study was omitted because of the project
+time limit. [Objective evaluation scores](results/taimoor_objective_scores/ASSESSMENT.md)
+report separate fidelity, structure, descriptor-agreement, chord-map and rendering
+criteria with an explicit rubric. They do not establish perceived genre quality
+or listener preference. The final outputs and frozen configuration are unchanged.
+
 Latest evaluation: [Taimoor's frozen final study](docs/taimoor_final_evaluation.md)
 uses the corrected corpus and feature extractor, with 15 unexposed test cases as
 primary and all 20 original test cases as supplementary. All 120 final conditions
