@@ -1,0 +1,152 @@
+{
+  "scope": "Objective 2 PI3 and PI5 implementation; PI4 technical validation on the supplied development examples",
+  "base_revision": "fb3ce6f0aa8aae2074a89d639271f345079cb519",
+  "arranger_revision": "5931b4245256aad05d8cd2b5a954ac9c459321a7",
+  "input_examples": "results/taimoor_team_integration_20261201/examples/{rock_001,jazz_008}",
+  "automated_tests": {
+    "command": "CSC575_TEST_SOUNDFONT=/path/to/TimGM6mb.sf2 CSC575_TEST_FLUIDSYNTH=/path/to/fluidsynth python -m pytest -q",
+    "passed": 128,
+    "subtests_passed": 34,
+    "skipped": 0,
+    "runtime_seconds": 103.09,
+    "abdullah_test_methods": 41,
+    "other_test_cases": 87,
+    "log": "tests.log",
+    "log_sha256": "d8795a3610857f7b06da17b8fa33d70b5232846acf7b76b34a7a7c88761f389e"
+  },
+  "interface_checks": "Streamlit AppTest, normal app.py entry point, uploaded and bundled inputs, real FluidSynth rendering, exact download payload comparisons",
+  "server_startup": {
+    "command": [
+      "python",
+      "-m",
+      "streamlit",
+      "run",
+      "workstreams/abdullah/app.py",
+      "--server.headless",
+      "true"
+    ],
+    "check": "Headless server startup in the same execution session; no live browser inspection",
+    "http_status": 200,
+    "body": "ok"
+  },
+  "piano_roll_visual_inspection": "Both exported comparison PNGs inspected; correct aligned panels, visible blue melody, orange accompaniment, and phrase/bar labels",
+  "live_browser_visual_check": "Not performed; interface behavior verified with Streamlit AppTest and server health, exported piano rolls inspected directly",
+  "macos_execution": "Not verified",
+  "code_sha256": {
+    "workstreams/abdullah/__init__.py": "7b0a1eb5835c33c5ff8782b5bbb8618a900570d4107489640698cca0362dda0a",
+    "workstreams/abdullah/app.py": "fdd0d1959a5530f36b5a3a20ce3720b4c7c0d9ebf84c3a4c95aa21372831f937",
+    "workstreams/abdullah/compare_soundfonts.py": "7df6e4a10597f58356aa5c8cb793a7591888e74887b9296d51e8abf0f5de1ef8",
+    "workstreams/abdullah/demo_backend.py": "1cde335bee9399e0bd2279b510b58267f88f736c880b60778fb1bfa1790d12b1",
+    "workstreams/abdullah/fixtures.py": "fb0104526aa8296da42d7425cac289ee3df558d747ee3a299967a482e5ab8729",
+    "workstreams/abdullah/piano_roll.py": "9f3f53828987a4f4d7b9389f6bb17419f983da22d29aa78c3c2d93ce58f24e4e",
+    "workstreams/abdullah/render.py": "a5ba1b5be36cc76a6960e6768dea6d979c62027af49d5ba190f497990bb42c0e",
+    "workstreams/abdullah/run.py": "976d755d829da8604784c653e412c0180f6184f339193c5711c3d9230a8ba352",
+    "workstreams/abdullah/workflow.py": "f973a8410d0d65183fb31b5c292eb76dc9a3640afaa07fdcdb81d7b8fa629227",
+    "tests/test_abdullah_demo.py": "fe6aef2df684f1a4d50e7c4ec147616dc37ed6c2a931df8366edbb4a3882d1a9",
+    "tests/test_abdullah_interface.py": "33d8474570cf6b2a3fb3212f0b216179fc81952d2e4dca65269c598a76367a73",
+    "tests/test_abdullah_rendering.py": "d75951594acd2e5d8b4742261b6415486d4dc4b9bec1b1fbbe764b38c4358cfc",
+    "tests/test_abdullah_soundfonts.py": "621c0c1b7f41bc5ea79d48b1a6a1b800293f178f67ae60f6bb563baf1021da33",
+    "tests/test_abdullah_workflow.py": "823488bee28d9666194a1215677c8e11c1dce5ff35c71eca2644cd773d582fc1",
+    "tests/test_abdullah_workflow_interface.py": "3f842631681d451df0d219ea37c56ced8bfddb0d7313058436b6599e54a14a6a",
+    "workstreams/abdullah/demo_requirements.txt": "492e828fd6dcb7b4669ce6d54b35937017b138db2e83330c4b47ea0b48ddebe2",
+    "workstreams/abdullah/backend_provenance.json": "8c137c6d5fd7538dc5311b045e02997ae97fef52d03995c84c2858fc733ccac3"
+  },
+  "cases": [
+    {
+      "case_id": "rock_001",
+      "source_style": "rock",
+      "target_style": "jazz",
+      "input_melody_index": 1,
+      "source_sha256": "954c36e1e3291fc4eedddf5d320f5d06420780a8b4b49e4f4532610b3d79e6b7",
+      "annotation_sha256": "9f7af71206b142e64b07d48c3941b97b81082fa6e98cae580c1d653822afb9de",
+      "midi_duration_seconds": 31.219455999999997,
+      "wav_duration_seconds": 31.719455782312924,
+      "melody_event_differences": 0,
+      "raw_midi_audit_pass": true,
+      "matched_frames": true,
+      "replay_identical_artifacts": {
+        "transformed.mid": true,
+        "source.wav": true,
+        "transformed.wav": true,
+        "comparison.png": true,
+        "comparison.json": true
+      },
+      "rendering": {
+        "source": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.52,
+          "frames": 1398828,
+          "sha256": "f22795b0026eeae8342f4fd5b5132faec722f05f1f7c4f4c5c8ca66436525922"
+        },
+        "transformed": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -10.94,
+          "frames": 1398828,
+          "sha256": "a5f373bbe394367459a90e58fd93867d7cec80168d39521f07ece9351fd0cf17"
+        }
+      },
+      "timings_seconds": {
+        "input_analysis": 0.03400467000005847,
+        "arrangement": 0.004715175000001182,
+        "midi_write_and_validation": 0.1163951050000378,
+        "visualization": 0.2627562720001606,
+        "rendering": 5.601382332999947,
+        "total": 6.341934414999969
+      },
+      "replay_report": "results/local/abdullah_workflow/rock_001_replay/run.json"
+    },
+    {
+      "case_id": "jazz_008",
+      "source_style": "jazz",
+      "target_style": "rock",
+      "input_melody_index": 4,
+      "source_sha256": "8b5c45ee24fec803d05d394271d926dd8ae4e580e3998e9f3d9a2d3e79305d90",
+      "annotation_sha256": "a89183816ef4d39495d0589b8ace89e7c43c03971ba34c286468472ee2bc5ff9",
+      "midi_duration_seconds": 32.0,
+      "wav_duration_seconds": 32.5,
+      "melody_event_differences": 0,
+      "raw_midi_audit_pass": true,
+      "matched_frames": true,
+      "replay_identical_artifacts": {
+        "transformed.mid": true,
+        "source.wav": true,
+        "transformed.wav": true,
+        "comparison.png": true,
+        "comparison.json": true
+      },
+      "rendering": {
+        "source": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.78,
+          "frames": 1433250,
+          "sha256": "ab6ca2f7c1573b04ead21e8d0a079327afea4c489cff3f9c1622d641bd72ef80"
+        },
+        "transformed": {
+          "lufs": -23.01,
+          "true_peak_dbtp": -6.98,
+          "frames": 1433250,
+          "sha256": "571c9ddb2e02d608f9078b6904464da82e8acf720f8ee185201d7ca8f28ed30a"
+        }
+      },
+      "timings_seconds": {
+        "input_analysis": 0.02259722300004796,
+        "arrangement": 0.007576801000141131,
+        "midi_write_and_validation": 0.08724411900016094,
+        "visualization": 0.29221523199998956,
+        "rendering": 6.278540314999873,
+        "total": 6.9354885610000565
+      },
+      "replay_report": "results/local/abdullah_workflow/jazz_008_replay/run.json"
+    }
+  ],
+  "indicator_status": {
+    "PI3": "Implemented and technically verified",
+    "PI4": "Technical checks and reproduction complete for the two supplied development cases; final reviewed/agreed demonstration-set sign-off pending",
+    "PI5": "Implemented and technically verified"
+  },
+  "remaining_handoffs": [
+    "Smit/designated reviewers: hash-bound melody/chord/phrase/genre/provenance reviews for the final agreed examples",
+    "Team: final example agreement; corpus replacement/freeze/split issues remain outside this interface implementation",
+    "Vinay/evaluation team: independent listening/genre-quality evaluation if those claims are to be reported"
+  ]
+}

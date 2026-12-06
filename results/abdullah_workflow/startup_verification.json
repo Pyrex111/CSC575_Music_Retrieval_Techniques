@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "streamlit",
+    "run",
+    "workstreams/abdullah/app.py",
+    "--server.headless",
+    "true"
+  ],
+  "check": "Headless server startup in the same execution session; no live browser inspection",
+  "http_status": 200,
+  "body": "ok"
+}

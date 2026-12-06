@@ -1,0 +1,18 @@
+{
+  "status": "Proposed participant schedule; excerpt/recruitment coordination still pending",
+  "participant_slots": 12,
+  "actual_responses": 0,
+  "compositions": 6,
+  "trials_per_participant": 18,
+  "planned_trial_rows": 216,
+  "balance_validated": true,
+  "public_audio_files": 24,
+  "case_ids": [
+    "jazz_028",
+    "jazz_024",
+    "jazz_030",
+    "rock_025",
+    "rock_024",
+    "rock_022"
+  ]
+}

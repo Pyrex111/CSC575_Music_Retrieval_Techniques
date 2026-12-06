@@ -1,0 +1,11 @@
+{
+  "integrated_tests_passed": 142,
+  "subtests_passed": 34,
+  "skipped": 0,
+  "vinay_standalone_tests_passed": 33,
+  "preflight_passed": true,
+  "real_smoke_cases": 2,
+  "source_files_verified": 120,
+  "final_MIDI_outputs_verified": 120,
+  "actual_walkthrough_machine_verified": false
+}

@@ -1,0 +1,61 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "checks": {
+    "python_3_11_or_newer": true,
+    "python_dependencies_present": true,
+    "soundfont_available": true,
+    "fluidsynth_available": true,
+    "ffmpeg_available": true,
+    "dataset_manifest_hash": true,
+    "all_120_source_file_hashes": true,
+    "locked_soundfont_hash": true,
+    "all_120_final_MIDI_hashes": true,
+    "frozen_core_backend_hashes": true,
+    "frozen_core_M_configuration": true
+  },
+  "packages": {
+    "mido": "1.3.3",
+    "pretty_midi": "0.2.11",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0",
+    "tabulate": "0.10.0"
+  },
+  "smoke_runs": [],
+  "presentation_machine_verified": false,
+  "scope": "Run this command on the actual presentation machine; this record describes its current execution environment",
+  "renderer_paths": {
+    "soundfont": "/workspace/scratch/2801fbd64370/csc575-release/assets/soundfonts/TimGM6mb.sf2",
+    "fluidsynth": "/workspace/scratch/2801fbd64370/release-runtime/usr/bin/fluidsynth",
+    "ffmpeg": "ffmpeg"
+  },
+  "soundfont_sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854",
+  "fluidsynth_version": [
+    "FluidSynth runtime version 2.4.4",
+    "Copyright (C) 2000-2025 Peter Hanappe and others.",
+    "Distributed under the LGPL license.",
+    "SoundFont(R) is a registered trademark of Creative Technology Ltd.",
+    "",
+    "FluidSynth executable version 2.4.4",
+    "Sample type=double"
+  ],
+  "ffmpeg_version": [
+    "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "built with gcc 14 (Debian 14.2.0-19)",
+    "configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared",
+    "libavutil      59. 39.100 / 59. 39.100",
+    "libavcodec     61. 19.101 / 61. 19.101",
+    "libavformat    61.  7.103 / 61.  7.103",
+    "libavdevice    61.  3.100 / 61.  3.100"
+  ],
+  "arranger_weights": {
+    "style": 1,
+    "continuity": 0.1,
+    "max_states": 100000
+  },
+  "passed": true
+}

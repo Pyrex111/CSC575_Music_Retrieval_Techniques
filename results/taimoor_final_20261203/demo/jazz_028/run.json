@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "stage": "complete",
+  "started_at_utc": "2026-12-04T03:34:07.507663+00:00",
+  "inputs": {
+    "source_filename": "jazz_028.mid",
+    "source_sha256": "a4788c1f3a9b30772b899d17d9ea563f83bb813cc4d6a7b6397f7d2ca43606a7",
+    "annotation_filename": "jazz_028.json",
+    "annotation_sha256": "ec2521887181f4779ed4fba2f4e93060bd0d365b960411aaba927a7fcc70bf51"
+  },
+  "configuration": {
+    "melody_track": 4,
+    "target_style": "rock",
+    "method": "adaptive",
+    "weights": {
+      "style": 1,
+      "continuity": 0.1,
+      "max_states": 100000
+    },
+    "random_seed": null,
+    "sample_rate_hz": 44100,
+    "synth_gain": 0.2,
+    "tail_seconds": 0.5,
+    "fade_seconds": 0.1,
+    "target_lufs": -23.0,
+    "true_peak_ceiling_dbtp": -2.0,
+    "chorus": false,
+    "reverb": false,
+    "soundfont": {
+      "filename": "TimGM6mb.sf2",
+      "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854"
+    }
+  },
+  "timings_seconds": {
+    "input_analysis": 0.06731618499998149,
+    "arrangement": 0.007992195000042557,
+    "midi_write_and_validation": 0.20943004800005838,
+    "visualization": 0.24177638499986642,
+    "rendering": 5.489833379999936,
+    "total": 6.315373847000046
+  },
+  "limitations": [
+    "Chord and phrase annotations are caller-supplied; the interface does not establish their musical review status.",
+    "Preservation and rendering checks do not measure genre quality or listener preference."
+  ],
+  "backend": {
+    "repository": "Pyrex111/CSC575_Music_Retrieval_Techniques",
+    "revision": "5931b4245256aad05d8cd2b5a954ac9c459321a7",
+    "files_sha256": {
+      "workstreams/taimoor/model.py": "320ac2c5e2b2564bb3b2bec3f3a7ebe52f0012d91b4053c01e1fa95f76ed3384",
+      "workstreams/taimoor/arranger.py": "46e67d61a5d1e0463cfdb452741b3bdc763a9b7dac66a5c0bd691ec899d4daed",
+      "workstreams/taimoor/evaluate.py": "dd3dae67b4c36329529c82f761b0997e3ec62727eb8bbbc437f6bf34de3a30c3",
+      "workstreams/taimoor/independent_audit.py": "c041b8643f2ee3545a9b1a321d06d36f4487f6d810d8822af84cd32e61aa494d"
+    }
+  },
+  "analysis": {
+    "case_id": "jazz_028",
+    "source_style": "jazz",
+    "split": "test",
+    "bars": 16,
+    "tempo_bpm": 124.000248000496,
+    "duration_seconds": 30.967679999999998,
+    "tracks": [
+      {
+        "index": 0,
+        "name": "",
+        "program": 48,
+        "is_drum": true,
+        "note_count": 443
+      },
+      {
+        "index": 1,
+        "name": "",
+        "program": 58,
+        "is_drum": false,
+        "note_count": 60
+      },
+      {
+        "index": 2,
+        "name": "",
+        "program": 32,
+        "is_drum": false,
+        "note_count": 60
+      },
+      {
+        "index": 3,
+        "name": "",
+        "program": 26,
+        "is_drum": false,
+        "note_count": 205
+      },
+      {
+        "index": 4,
+        "name": "",
+        "program": 56,
+        "is_drum": false,
+        "note_count": 121
+      },
+      {
+        "index": 5,
+        "name": "",
+        "program": 57,
+        "is_drum": false,
+        "note_count": 108
+      },
+      {
+        "index": 6,
+        "name": "",
+        "program": 12,
+        "is_drum": false,
+        "note_count": 210
+      },
+      {
+        "index": 7,
+        "name": "",
+        "program": 56,
+        "is_drum": false,
+        "note_count": 31
+      },
+      {
+        "index": 8,
+        "name": "",
+        "program": 48,
+        "is_drum": false,
+        "note_count": 8
+      }
+    ],
+    "annotation_provenance": "Lakh MIDI Clean Dataset; file A_Banda.mid (sha256 138dc9df9ba8); title: TODO; artist: TODO; excerpt = source bars 41-56; licence: TODO; chords and phrases: automatic estimate, not manually reviewed",
+    "annotation_review_verified_by_interface": false,
+    "source_binding": "Uploaded source bytes; annotation midi_path rebound inside an isolated directory."
+  },
+  "selection_trace": {
+    "method": "adaptive",
+    "melody_track": 0,
+    "weights": {
+      "style": 1,
+      "continuity": 0.1,
+      "max_states": 100000
+    },
+    "selection_objective": 3.78125,
+    "selection": [
+      {
+        "phrase": "A",
+        "start_bar": 0,
+        "bars": 4,
+        "plan": "regular",
+        "patterns": [
+          "regular",
+          "regular",
+          "regular",
+          "regular"
+        ],
+        "local_cost": 0.6875,
+        "transition_from_previous": 0
+      },
+      {
+        "phrase": "B",
+        "start_bar": 4,
+        "bars": 4,
+        "plan": "regular",
+        "patterns": [
+          "regular",
+          "regular",
+          "regular",
+          "regular"
+        ],
+        "local_cost": 1.140625,
+        "transition_from_previous": 0.0
+      },
+      {
+        "phrase": "C",
+        "start_bar": 8,
+        "bars": 4,
+        "plan": "regular",
+        "patterns": [
+          "regular",
+          "regular",
+          "regular",
+          "regular"
+        ],
+        "local_cost": 0.6875,
+        "transition_from_previous": 0.5208333333333334
+      },
+      {
+        "phrase": "C",
+        "start_bar": 12,
+        "bars": 4,
+        "plan": "regular",
+        "patterns": [
+          "regular",
+          "regular",
+          "regular",
+          "regular"
+        ],
+        "local_cost": 1.171875,
+        "transition_from_previous": 0.4166666666666667
+      }
+    ]
+  },
+  "validation": {
+    "symbolic_metrics": {
+      "melody_preserved": true,
+      "melody_notes": 121,
+      "melody_pitch_errors": 0,
+      "max_melody_timing_error_beats": 0.0,
+      "duration_seconds": 30.967679999999998,
+      "duration_preserved": true,
+      "phrase_markers_preserved": true,
+      "tempo_preserved": true,
+      "time_signature_preserved": true,
+      "harmony_pitch_class_violations": 0,
+      "register_violations": 0,
+      "event_bounds_violations": 0,
+      "note_density_per_beat": {
+        "melody": 1.890625,
+        "bass": 1.0,
+        "chords": 1.9375,
+        "drums": 3.0
+      }
+    },
+    "raw_midi_audit": {
+      "case_id": "jazz_028",
+      "method": "adaptive",
+      "source_sha256": "a4788c1f3a9b30772b899d17d9ea563f83bb813cc4d6a7b6397f7d2ca43606a7",
+      "output_sha256": "f35d24c50768cc69185ece28b9d7a937dea60c078f4fdfc27452ef1ca2cc2d8b",
+      "melody_notes": 121,
+      "melody_event_differences": 0,
+      "duration_seconds": 30.967679999999998,
+      "duration_preserved": true,
+      "annotation_duration_agreement_within_one_tick": true,
+      "tempo_preserved": true,
+      "metre_preserved": true,
+      "markers_preserved": true,
+      "unmatched_note_events": 0,
+      "chord_membership_violations": 0,
+      "register_violations": 0,
+      "bounds_violations": 0,
+      "accompaniment_notes_per_bar_by_phrase": [
+        23.5,
+        23.5,
+        24.0,
+        24.0
+      ],
+      "mean_phrase_texture_change_notes_per_bar": 0.16666666666666666,
+      "generated_harmony_register_constraints_applicable": true,
+      "technical_pass": true
+    }
+  },
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "mido": "1.3.3",
+      "numpy": "2.3.5",
+      "pretty_midi": "0.2.11",
+      "matplotlib": "3.10.8",
+      "streamlit": null
+    },
+    "fluidsynth": {
+      "executable": "/workspace/scratch/2801fbd64370/fluidsynth-runtime/usr/bin/fluidsynth",
+      "version_output": "FluidSynth runtime version 2.4.4\nCopyright (C) 2000-2025 Peter Hanappe and others.\nDistributed under the LGPL license.\nSoundFont(R) is a registered trademark of Creative Technology Ltd.\n\nFluidSynth executable version 2.4.4\nSample type=double\nsocket(): Operation not permitted\nsocket(): Operation not permitted\n"
+    },
+    "ffmpeg": {
+      "executable": "ffmpeg",
+      "version_output": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n"
+    }
+  },
+  "rendering": {
+    "source": {
+      "output_path": "source.wav",
+      "midi_duration_seconds": 30.967679999999998,
+      "synthesized_duration_seconds": 35.99092970521542,
+      "synthesis_seconds": 0.6165659809998942,
+      "elapsed_seconds": 2.915737861000025,
+      "audio": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "frames": 1387725,
+        "duration_seconds": 31.467687074829932,
+        "peak_dbfs": -5.905790508702445,
+        "finite_samples": true,
+        "clipped_samples": 0
+      },
+      "input_lufs": -27.38,
+      "input_true_peak_dbtp": -10.24,
+      "gain_db": 4.379999999999999,
+      "output_lufs": -23.0,
+      "output_true_peak_dbtp": -5.86,
+      "peak_limited": false,
+      "loudness_matched": true,
+      "normalization_passes": 1,
+      "sha256": "c1646acda2fc4ca1895be534a823e90a481fd2a027df40315b25f8f72d3a1589"
+    },
+    "transformed": {
+      "output_path": "transformed.wav",
+      "midi_duration_seconds": 30.967679999999998,
+      "synthesized_duration_seconds": 33.35981859410431,
+      "synthesis_seconds": 0.21850026900006014,
+      "elapsed_seconds": 2.5740955189999113,
+      "audio": {
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "frames": 1387725,
+        "duration_seconds": 31.467687074829932,
+        "peak_dbfs": -9.748152797379367,
+        "finite_samples": true,
+        "clipped_samples": 0
+      },
+      "input_lufs": -33.13,
+      "input_true_peak_dbtp": -19.86,
+      "gain_db": 10.130000000000003,
+      "output_lufs": -23.0,
+      "output_true_peak_dbtp": -9.73,
+      "peak_limited": false,
+      "loudness_matched": true,
+      "normalization_passes": 1,
+      "sha256": "ebdb20f8a8359e2cda2e44f87b4eb5603f2ef34bd18951960916c7eed9897b64"
+    }
+  },
+  "artifacts_sha256": {
+    "transformed.mid": "f35d24c50768cc69185ece28b9d7a937dea60c078f4fdfc27452ef1ca2cc2d8b",
+    "comparison.png": "2f706d49465b8678a1ceb32d2e25287f2596c5b2d80f47a4c3116eac5f5a35c5",
+    "comparison.json": "bb6d395567a56e0ff169401b553ba48de16a47ef71dc255e0b0ca4ea02ed0d8c",
+    "source.wav": "c1646acda2fc4ca1895be534a823e90a481fd2a027df40315b25f8f72d3a1589",
+    "transformed.wav": "ebdb20f8a8359e2cda2e44f87b4eb5603f2ef34bd18951960916c7eed9897b64"
+  }
+}

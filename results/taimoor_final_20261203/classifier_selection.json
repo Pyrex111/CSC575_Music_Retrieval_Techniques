@@ -1,0 +1,160 @@
+{
+  "models": {
+    "logistic_regression": {
+      "macro_f1": 0.6703296703296704,
+      "validation_predictions": [
+        {
+          "case_id": "rock_016",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "rock_017",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "rock_018",
+          "genre": "rock",
+          "prediction": "rock"
+        },
+        {
+          "case_id": "rock_019",
+          "genre": "rock",
+          "prediction": "rock"
+        },
+        {
+          "case_id": "rock_020",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_016",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_017",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_018",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_019",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_020",
+          "genre": "jazz",
+          "prediction": "jazz"
+        }
+      ]
+    },
+    "random_forest": {
+      "macro_f1": 0.6703296703296704,
+      "validation_predictions": [
+        {
+          "case_id": "rock_016",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "rock_017",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "rock_018",
+          "genre": "rock",
+          "prediction": "rock"
+        },
+        {
+          "case_id": "rock_019",
+          "genre": "rock",
+          "prediction": "rock"
+        },
+        {
+          "case_id": "rock_020",
+          "genre": "rock",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_016",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_017",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_018",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_019",
+          "genre": "jazz",
+          "prediction": "jazz"
+        },
+        {
+          "case_id": "jazz_020",
+          "genre": "jazz",
+          "prediction": "jazz"
+        }
+      ]
+    }
+  },
+  "selected_model": "logistic_regression",
+  "fitting_cases": [
+    "rock_001",
+    "rock_002",
+    "rock_003",
+    "rock_004",
+    "rock_005",
+    "rock_006",
+    "rock_007",
+    "rock_008",
+    "rock_009",
+    "rock_010",
+    "rock_011",
+    "rock_012",
+    "rock_013",
+    "rock_014",
+    "rock_015",
+    "jazz_001",
+    "jazz_002",
+    "jazz_003",
+    "jazz_004",
+    "jazz_005",
+    "jazz_006",
+    "jazz_007",
+    "jazz_008",
+    "jazz_009",
+    "jazz_010",
+    "jazz_011",
+    "jazz_012",
+    "jazz_013",
+    "jazz_014",
+    "jazz_015"
+  ],
+  "selection_cases": [
+    "rock_016",
+    "rock_017",
+    "rock_018",
+    "rock_019",
+    "rock_020",
+    "jazz_016",
+    "jazz_017",
+    "jazz_018",
+    "jazz_019",
+    "jazz_020"
+  ],
+  "test_data_used": false
+}

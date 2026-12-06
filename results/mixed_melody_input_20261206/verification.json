@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "base_release": "59db7a872975c2a4c2f6533e7cdbd295f285d2b1",
+  "integrated_tests_passed": 152,
+  "subtests_passed": 34,
+  "skipped": 0,
+  "exact_uploaded_input_reproduced": true,
+  "external_case_raw_audits_passed": 2,
+  "original_selected_instrument_notes": 1315,
+  "candidate_selected_instrument_notes": 491,
+  "candidate_maximum_simultaneous_notes": 1,
+  "candidate_aurally_verified": false,
+  "original_chord_phrase_annotations_verified": false,
+  "frozen_120_source_files_unchanged": true,
+  "frozen_120_final_outputs_unchanged": true,
+  "core_backend_unchanged": true,
+  "actual_walkthrough_machine_verified": false
+}

@@ -1,0 +1,2 @@
+case_id,split,source_style,target_style,template,bars,status,problems,seconds,output_file
+jazz_020,val,jazz,rock,rock_regular,24,OK,,0.06,b1/jazz_020_B1_to_rock.mid

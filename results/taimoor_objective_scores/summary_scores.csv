@@ -1,0 +1,13 @@
+subset,condition,compositions,melody_fidelity_score,structural_validity_score,target_descriptor_agreement_score,harmony_map_agreement_score,rendering_validity_score
+primary_unexposed_15,instrument_only,15,5,5,3.733,4.12,5
+primary_unexposed_15,fixed,15,5,5,3,5.0,5
+primary_unexposed_15,adaptive,15,5,5,2.8,5.0,5
+primary_unexposed_15,no_continuity,15,5,5,2.8,5.0,
+primary_unexposed_15,learned,15,5,5,2.933,5.0,
+primary_unexposed_15,development_selected,15,5,5,2.933,5.0,
+supplementary_original_20,instrument_only,20,5,5,3.65,4.136,5
+supplementary_original_20,fixed,20,5,5,3,5.0,5
+supplementary_original_20,adaptive,20,5,5,2.85,5.0,5
+supplementary_original_20,no_continuity,20,5,5,2.85,5.0,
+supplementary_original_20,learned,20,5,5,2.95,5.0,
+supplementary_original_20,development_selected,20,5,5,2.95,5.0,

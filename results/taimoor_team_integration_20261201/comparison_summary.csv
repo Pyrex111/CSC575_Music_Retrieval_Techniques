@@ -1,0 +1,7 @@
+condition,planned,completed,raw_audit_passes,mean_target_reference_distance
+instrument_only,10,10,10,0.9432001551416166
+fixed,10,10,10,1.3642007547922892
+adaptive,10,10,10,1.4308657743445679
+no_continuity,10,10,10,1.4079517926713798
+learned,10,10,10,1.4379777542121288
+development_selected,10,10,10,1.359627855188194

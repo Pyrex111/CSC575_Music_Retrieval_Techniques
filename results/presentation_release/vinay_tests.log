@@ -1,0 +1,90 @@
+
+--- PI1: Feature Extraction ---
+Basic feature test passed
+Offbeat activity test passed
+Overlapping notes test passed
+Empty accompaniment test passed
+Melody exclusion test passed
+
+--- PI2/PI3: Classification ---
+Dataset loading test passed
+Composition leakage test passed
+MIDI feature table integration test passed
+logistic_regression: validation macro-F1 = 1.0000
+random_forest: validation macro-F1 = 1.0000
+
+Selected model: logistic_regression
+
+Held-out test macro-F1: 1.0000
+
+Classification report:
+              precision    recall  f1-score   support
+
+        jazz       1.00      1.00      1.00         4
+        rock       1.00      1.00      1.00         4
+
+    accuracy                           1.00         8
+   macro avg       1.00      1.00      1.00         8
+weighted avg       1.00      1.00      1.00         8
+
+Confusion matrix (Jazz, Rock):
+[[4 0]
+ [0 4]]
+Classifier training test passed
+Confusion matrix saved to: /workspace/scratch/2801fbd64370/csc575-release/workstreams/vinay/results/synthetic/confusion_matrix.png
+
+Results saved to: /workspace/scratch/2801fbd64370/csc575-release/workstreams/vinay/results/synthetic
+Result saving test passed
+Permanent confusion matrix: /workspace/scratch/2801fbd64370/csc575-release/workstreams/vinay/results/synthetic/confusion_matrix.png
+
+--- PI4: Analysis ---
+Feature validation test passed
+Test examples: 8
+Misclassified examples: 0
+Error analysis test passed
+Feature importance test passed
+Feature group ablation test passed
+Analysis saved to: /tmp/tmpal8wwcqi
+Analysis saving test passed
+
+--- PI5: Candidate Ranking ---
+Style score test passed
+Invalid target genre test passed
+Candidate ranking test passed
+Ranking saved to: /tmp/tmpek8jkmvg/ranking.json
+Ranking saving test passed
+
+--- Objective 2: Preservation Evaluation ---
+Identical MIDI preservation test passed
+Changed melody pitch test passed
+Changed melody onset test passed
+Changed melody duration test passed
+Changed tempo test passed
+Changed bar count test passed
+Phrase boundary test passed
+Preservation results saved to: /tmp/tmp36m5zhgc/preservation.json
+Preservation saving test passed
+
+--- Preservation Validation Figure ---
+Preservation validation figure test passed
+Validation scenarios passed: 7/7
+Preservation figure saved: /workspace/scratch/2801fbd64370/csc575-release/workstreams/vinay/results/synthetic/preservation_validation.png
+Validation data saved: /workspace/scratch/2801fbd64370/csc575-release/workstreams/vinay/results/synthetic/preservation_validation.csv
+
+--- Objective 2: Listening, Statistics and Reporting ---
+Listening protocol, anonymity, balance and reproducibility tests passed
+Listening manifest validation test passed
+Listening response validation test passed
+Listening analysis completed.
+Participants with responses: 12
+Complete trial ratings: 71
+Methods: B0, B1, M
+Pairwise comparisons: 9
+Results saved to: /tmp/tmpbeuu5r1k/analysis
+Evaluation report saved to: /tmp/tmpbeuu5r1k/report
+Listening statistics and final report integration test passed
+Chord evaluation test passed
+Batch evaluation saved to: /tmp/tmpiuk3k47y/batch_results
+Batch comparison and missing-data handling test passed
+
+All 33 synthetic tests passed!

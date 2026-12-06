@@ -1,0 +1,9 @@
+{
+  "method": "adaptive",
+  "style_weight": 1,
+  "continuity": 0.1,
+  "max_states": 100000,
+  "candidate_scorer": null,
+  "source": "Validation-only frozen final configuration",
+  "frozen_configuration_sha256": "ddb61dd02b79102de957442054614ecbbd93cd864a701c40cc5f926826b12934"
+}

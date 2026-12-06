@@ -1,0 +1,6719 @@
+{
+  "schema_version": 1,
+  "case_id": "jazz_028",
+  "time_unit": "beats",
+  "duration_beats": 64,
+  "phrase_boundaries": [
+    {
+      "label": "A",
+      "start_beat": 0,
+      "end_beat": 16
+    },
+    {
+      "label": "B",
+      "start_beat": 16,
+      "end_beat": 32
+    },
+    {
+      "label": "C",
+      "start_beat": 32,
+      "end_beat": 48
+    },
+    {
+      "label": "C",
+      "start_beat": 48,
+      "end_beat": 64
+    }
+  ],
+  "pitch_limits": [
+    28,
+    90
+  ],
+  "drums_shown": false,
+  "panels": [
+    {
+      "title": "Source",
+      "melody_index": 4,
+      "notes": [
+        {
+          "pitch": 41,
+          "start_beat": 0.0,
+          "end_beat": 0.34375000000000006,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 1.0,
+          "end_beat": 1.3645833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.10416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 30.5,
+          "end_beat": 30.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 31.0,
+          "end_beat": 31.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 31.5,
+          "end_beat": 31.59375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 32.0,
+          "end_beat": 32.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 32.5,
+          "end_beat": 32.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 33.0,
+          "end_beat": 33.135416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 33.5,
+          "end_beat": 33.729166666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 34.5,
+          "end_beat": 34.97916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 35.5,
+          "end_beat": 35.635416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 36.5,
+          "end_beat": 36.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 37.0,
+          "end_beat": 37.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 37.5,
+          "end_beat": 38.270833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.84375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 39.0,
+          "end_beat": 39.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 40.0,
+          "end_beat": 40.35416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 40.5,
+          "end_beat": 40.71875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 41.0,
+          "end_beat": 41.19791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 41.5,
+          "end_beat": 42.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 42.5,
+          "end_beat": 42.84375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 43.5,
+          "end_beat": 43.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.41666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 44.5,
+          "end_beat": 44.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 45.0,
+          "end_beat": 45.13541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 45.50000000000001,
+          "end_beat": 46.270833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.854166666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 47.0,
+          "end_beat": 47.16666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 48.0,
+          "end_beat": 48.38541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 48.5,
+          "end_beat": 48.70833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 49.5,
+          "end_beat": 49.989583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 50.5,
+          "end_beat": 50.97916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 51.5,
+          "end_beat": 51.635416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 52.5,
+          "end_beat": 52.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 53.0,
+          "end_beat": 53.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 53.50000000000001,
+          "end_beat": 54.270833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.84375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 55.0,
+          "end_beat": 55.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 56.0,
+          "end_beat": 56.35416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 56.5,
+          "end_beat": 56.71875000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.19791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 57.5,
+          "end_beat": 58.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 58.5,
+          "end_beat": 58.84375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.17708333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 59.5,
+          "end_beat": 59.62500000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.41666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 60.50000000000001,
+          "end_beat": 60.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 61.0,
+          "end_beat": 61.13541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 61.50000000000001,
+          "end_beat": 62.270833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 62.53125000000001,
+          "end_beat": 62.84375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 63.020833333333336,
+          "end_beat": 63.21875000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 63.520833333333336,
+          "end_beat": 63.70833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 0.0,
+          "end_beat": 0.46875000000000006,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 1.0,
+          "end_beat": 1.4479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 2.0,
+          "end_beat": 2.885416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 3.0,
+          "end_beat": 3.7395833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 4.0,
+          "end_beat": 4.947916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 5.0,
+          "end_beat": 5.708333333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 6.0,
+          "end_beat": 6.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 7.0,
+          "end_beat": 7.885416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 8.0,
+          "end_beat": 8.979166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 9.000000000000002,
+          "end_beat": 9.697916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 10.0,
+          "end_beat": 10.979166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 11.000000000000002,
+          "end_beat": 11.947916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 12.0,
+          "end_beat": 12.979166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 13.000000000000002,
+          "end_beat": 13.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 34,
+          "start_beat": 14.0,
+          "end_beat": 14.979166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.90625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 34,
+          "start_beat": 16.0,
+          "end_beat": 16.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 17.000000000000004,
+          "end_beat": 17.885416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 33,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.947916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 40,
+          "start_beat": 19.0,
+          "end_beat": 19.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 33,
+          "start_beat": 20.0,
+          "end_beat": 21.979166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 38,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.770833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 33,
+          "start_beat": 23.0,
+          "end_beat": 23.729166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 38,
+          "start_beat": 24.0,
+          "end_beat": 24.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 33,
+          "start_beat": 25.000000000000004,
+          "end_beat": 25.677083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.833333333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 38,
+          "start_beat": 27.0,
+          "end_beat": 27.708333333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 36,
+          "start_beat": 28.0,
+          "end_beat": 28.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 31,
+          "start_beat": 29.000000000000004,
+          "end_beat": 29.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.885416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 35.00000000000001,
+          "end_beat": 35.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 37.0,
+          "end_beat": 37.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 38.0,
+          "end_beat": 38.95833333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 39.0,
+          "end_beat": 39.979166666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 40.0,
+          "end_beat": 40.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 34,
+          "start_beat": 41.0,
+          "end_beat": 41.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.864583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 45.0,
+          "end_beat": 45.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 46.0,
+          "end_beat": 46.90625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 47.0,
+          "end_beat": 47.895833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 48.0,
+          "end_beat": 48.97916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.739583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 51.00000000000001,
+          "end_beat": 51.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.92708333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 53.0,
+          "end_beat": 53.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 54.0,
+          "end_beat": 54.95833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 55.0,
+          "end_beat": 55.97916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 56.0,
+          "end_beat": 56.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 34,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.864583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.93750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 61.0,
+          "end_beat": 61.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 62.0,
+          "end_beat": 62.96875000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 63.0,
+          "end_beat": 63.97916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 0.5,
+          "end_beat": 0.6458333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 0.515625,
+          "end_beat": 0.6510416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 0.5208333333333334,
+          "end_beat": 0.6614583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 0.5052083333333334,
+          "end_beat": 0.6718750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 1.5208333333333335,
+          "end_beat": 1.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 1.515625,
+          "end_beat": 1.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 1.5052083333333333,
+          "end_beat": 1.6614583333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 1.5,
+          "end_beat": 1.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 2.5052083333333335,
+          "end_beat": 2.9635416666666665,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 2.5,
+          "end_beat": 2.979166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 2.5156250000000004,
+          "end_beat": 2.989583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.5052083333333335,
+          "end_beat": 3.5833333333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 3.5156250000000004,
+          "end_beat": 3.6250000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 3.5,
+          "end_beat": 3.635416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 4.505208333333333,
+          "end_beat": 5.031250000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 4.500000000000001,
+          "end_beat": 5.041666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 4.515625,
+          "end_beat": 5.0625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 5.505208333333334,
+          "end_beat": 5.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 5.515625,
+          "end_beat": 5.645833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 5.500000000000001,
+          "end_beat": 5.645833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 6.505208333333334,
+          "end_beat": 6.958333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 6.500000000000001,
+          "end_beat": 6.979166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 6.515625,
+          "end_beat": 6.994791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 7.505208333333334,
+          "end_beat": 7.609375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 7.515625,
+          "end_beat": 7.651041666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 7.500000000000001,
+          "end_beat": 7.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 8.505208333333334,
+          "end_beat": 8.979166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 8.515625,
+          "end_beat": 9.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 8.500000000000002,
+          "end_beat": 9.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 9.505208333333334,
+          "end_beat": 9.588541666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 9.515625000000002,
+          "end_beat": 9.635416666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 9.5,
+          "end_beat": 9.645833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 10.505208333333334,
+          "end_beat": 11.000000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 10.515625,
+          "end_beat": 11.046875000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 10.500000000000002,
+          "end_beat": 11.052083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 10.520833333333334,
+          "end_beat": 11.088541666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 11.505208333333334,
+          "end_beat": 11.572916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 11.515625000000002,
+          "end_beat": 11.583333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 11.5,
+          "end_beat": 11.614583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 11.520833333333336,
+          "end_beat": 11.625000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 12.505208333333334,
+          "end_beat": 12.989583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 12.500000000000002,
+          "end_beat": 13.010416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 12.515625,
+          "end_beat": 13.020833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 12.520833333333334,
+          "end_beat": 13.041666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 13.505208333333334,
+          "end_beat": 13.593750000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 13.515625000000002,
+          "end_beat": 13.604166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 13.5,
+          "end_beat": 13.625000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 13.520833333333336,
+          "end_beat": 13.656250000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 14.505208333333336,
+          "end_beat": 14.968750000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 14.500000000000002,
+          "end_beat": 15.010416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 14.515625,
+          "end_beat": 15.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 15.505208333333334,
+          "end_beat": 15.635416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 15.515625000000002,
+          "end_beat": 15.671875000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 15.5,
+          "end_beat": 15.677083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 16.505208333333336,
+          "end_beat": 16.984375000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 16.515625,
+          "end_beat": 17.020833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 16.5,
+          "end_beat": 17.020833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 17.505208333333336,
+          "end_beat": 17.609375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 17.515625,
+          "end_beat": 17.671875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 17.500000000000004,
+          "end_beat": 17.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 18.505208333333336,
+          "end_beat": 18.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 18.515625000000004,
+          "end_beat": 19.010416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 18.5,
+          "end_beat": 19.010416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 19.505208333333336,
+          "end_beat": 19.609375000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 19.515625,
+          "end_beat": 19.645833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 19.5,
+          "end_beat": 19.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 20.505208333333332,
+          "end_beat": 20.869791666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 20.5,
+          "end_beat": 20.90625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 20.515625,
+          "end_beat": 20.911458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 21.505208333333336,
+          "end_beat": 21.723958333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 21.500000000000004,
+          "end_beat": 21.729166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 21.515625,
+          "end_beat": 21.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 22.515625000000004,
+          "end_beat": 23.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 22.5,
+          "end_beat": 23.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 22.505208333333336,
+          "end_beat": 23.182291666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 23.505208333333336,
+          "end_beat": 23.598958333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 23.5,
+          "end_beat": 23.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 23.515625,
+          "end_beat": 23.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 24.515625,
+          "end_beat": 25.208333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 24.505208333333332,
+          "end_beat": 25.416666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 25.500000000000004,
+          "end_beat": 25.541666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.500000000000004,
+          "end_beat": 25.541666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 25.505208333333336,
+          "end_beat": 25.703125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.072916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 26.505208333333336,
+          "end_beat": 27.130208333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 26.5,
+          "end_beat": 27.135416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 26.515625000000004,
+          "end_beat": 27.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 27.505208333333336,
+          "end_beat": 27.59375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 27.5,
+          "end_beat": 27.635416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 27.515625,
+          "end_beat": 27.640625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 28.505208333333332,
+          "end_beat": 29.088541666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 28.515625,
+          "end_beat": 29.104166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 28.500000000000004,
+          "end_beat": 29.104166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 29.505208333333336,
+          "end_beat": 29.593750000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 29.500000000000004,
+          "end_beat": 29.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 29.515625000000004,
+          "end_beat": 29.651041666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 30.005208333333336,
+          "end_beat": 30.458333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.468750000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 34.515625,
+          "end_beat": 35.01041666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 34.505208333333336,
+          "end_beat": 35.036458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 34.5,
+          "end_beat": 35.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 34.520833333333336,
+          "end_beat": 35.067708333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 35.515625,
+          "end_beat": 35.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 35.505208333333336,
+          "end_beat": 35.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 35.520833333333336,
+          "end_beat": 35.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.5,
+          "end_beat": 35.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 36.505208333333336,
+          "end_beat": 37.005208333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 36.515625,
+          "end_beat": 37.015625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 36.5,
+          "end_beat": 37.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 36.520833333333336,
+          "end_beat": 37.067708333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 37.505208333333336,
+          "end_beat": 37.60937500000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 37.515625,
+          "end_beat": 37.61979166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 37.5,
+          "end_beat": 37.64583333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 37.520833333333336,
+          "end_beat": 37.671875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 38.505208333333336,
+          "end_beat": 38.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 38.50000000000001,
+          "end_beat": 39.0,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 38.51562500000001,
+          "end_beat": 39.015625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 39.505208333333336,
+          "end_beat": 39.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 39.51562500000001,
+          "end_beat": 39.661458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 40.5,
+          "end_beat": 41.0,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 40.505208333333336,
+          "end_beat": 41.05729166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 40.51562500000001,
+          "end_beat": 41.0625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 41.5,
+          "end_beat": 41.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 41.505208333333336,
+          "end_beat": 41.68750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 41.515625,
+          "end_beat": 41.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 42.505208333333336,
+          "end_beat": 42.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 42.515625,
+          "end_beat": 42.953125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 42.5,
+          "end_beat": 42.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 42.520833333333336,
+          "end_beat": 42.99479166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 43.505208333333336,
+          "end_beat": 43.661458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 43.515625,
+          "end_beat": 43.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 43.5,
+          "end_beat": 43.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 43.520833333333336,
+          "end_beat": 43.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 44.515625,
+          "end_beat": 44.911458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 44.5,
+          "end_beat": 44.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 44.505208333333336,
+          "end_beat": 44.947916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 44.520833333333336,
+          "end_beat": 44.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 45.515625,
+          "end_beat": 45.64062500000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 45.50520833333334,
+          "end_beat": 45.666666666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 45.520833333333336,
+          "end_beat": 45.682291666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 45.50000000000001,
+          "end_beat": 45.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 46.50000000000001,
+          "end_beat": 47.01041666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 46.505208333333336,
+          "end_beat": 47.015625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 46.51562500000001,
+          "end_beat": 47.046875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 47.505208333333336,
+          "end_beat": 47.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 47.51562500000001,
+          "end_beat": 47.65625000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 48.505208333333336,
+          "end_beat": 48.942708333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 48.5,
+          "end_beat": 48.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 48.51562500000001,
+          "end_beat": 48.96354166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 49.505208333333336,
+          "end_beat": 49.630208333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 49.515625,
+          "end_beat": 49.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 49.5,
+          "end_beat": 49.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 50.515625,
+          "end_beat": 51.01041666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 50.505208333333336,
+          "end_beat": 51.03645833333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 50.5,
+          "end_beat": 51.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 50.520833333333336,
+          "end_beat": 51.067708333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 51.515625,
+          "end_beat": 51.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 51.505208333333336,
+          "end_beat": 51.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 51.520833333333336,
+          "end_beat": 51.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.5,
+          "end_beat": 51.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 52.505208333333336,
+          "end_beat": 53.005208333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 52.515625,
+          "end_beat": 53.015625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 52.5,
+          "end_beat": 53.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 52.520833333333336,
+          "end_beat": 53.06770833333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 53.50520833333334,
+          "end_beat": 53.60937500000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 53.515625,
+          "end_beat": 53.61979166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 53.50000000000001,
+          "end_beat": 53.64583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 53.520833333333336,
+          "end_beat": 53.671875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 54.505208333333336,
+          "end_beat": 54.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 54.50000000000001,
+          "end_beat": 55.0,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 54.51562500000001,
+          "end_beat": 55.015625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 55.505208333333336,
+          "end_beat": 55.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 55.51562500000001,
+          "end_beat": 55.661458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 56.5,
+          "end_beat": 57.00000000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 56.505208333333336,
+          "end_beat": 57.05729166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 56.51562500000001,
+          "end_beat": 57.0625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 57.5,
+          "end_beat": 57.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 57.505208333333336,
+          "end_beat": 57.68750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 57.515625,
+          "end_beat": 57.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 58.505208333333336,
+          "end_beat": 58.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 58.515625,
+          "end_beat": 58.953125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 58.5,
+          "end_beat": 58.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 58.520833333333336,
+          "end_beat": 58.99479166666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 59.505208333333336,
+          "end_beat": 59.661458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 59.515625,
+          "end_beat": 59.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 59.5,
+          "end_beat": 59.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 59.520833333333336,
+          "end_beat": 59.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 60.515625,
+          "end_beat": 60.911458333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 60.50000000000001,
+          "end_beat": 60.93750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 60.505208333333336,
+          "end_beat": 60.947916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 60.520833333333336,
+          "end_beat": 60.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 61.51562500000001,
+          "end_beat": 61.64062500000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 61.50520833333334,
+          "end_beat": 61.66666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 61.52083333333334,
+          "end_beat": 61.682291666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 61.50000000000001,
+          "end_beat": 61.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 62.51562500000001,
+          "end_beat": 63.302083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 62.505208333333336,
+          "end_beat": 63.317708333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 62.50000000000001,
+          "end_beat": 63.32291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.68750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 63.505208333333336,
+          "end_beat": 63.69270833333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 63.51562500000001,
+          "end_beat": 63.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 62.0,
+          "end_beat": 63.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 0.5,
+          "end_beat": 0.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 1.0,
+          "end_beat": 1.1250000000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 1.5,
+          "end_beat": 1.6354166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.0520833333333335,
+          "end_beat": 2.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.5208333333333335,
+          "end_beat": 2.6875000000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.0625000000000004,
+          "end_beat": 3.1770833333333335,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.53125,
+          "end_beat": 3.6458333333333335,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 4.0625,
+          "end_beat": 4.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 4.541666666666666,
+          "end_beat": 4.812500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 5.041666666666667,
+          "end_beat": 5.197916666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.53125,
+          "end_beat": 6.458333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.572916666666667,
+          "end_beat": 6.885416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 7.041666666666667,
+          "end_beat": 7.333333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 7.510416666666667,
+          "end_beat": 8.40625,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.500000000000002,
+          "end_beat": 8.968750000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 9.010416666666666,
+          "end_beat": 9.229166666666666,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 9.479166666666668,
+          "end_beat": 9.656250000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.020833333333334,
+          "end_beat": 10.312500000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.500000000000002,
+          "end_beat": 10.666666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.010416666666668,
+          "end_beat": 11.177083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.5,
+          "end_beat": 11.656250000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 12.020833333333334,
+          "end_beat": 12.479166666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 12.510416666666666,
+          "end_beat": 12.968750000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 13.020833333333334,
+          "end_beat": 13.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 13.479166666666668,
+          "end_beat": 14.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 14.489583333333334,
+          "end_beat": 14.916666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.052083333333336,
+          "end_beat": 15.333333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.489583333333336,
+          "end_beat": 16.489583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 16.614583333333336,
+          "end_beat": 17.041666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 17.104166666666668,
+          "end_beat": 17.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 17.552083333333336,
+          "end_beat": 17.75,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.260416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 18.489583333333336,
+          "end_beat": 18.666666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 19.010416666666668,
+          "end_beat": 19.250000000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 19.510416666666668,
+          "end_beat": 19.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 20.052083333333336,
+          "end_beat": 21.010416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 21.072916666666668,
+          "end_beat": 21.364583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 21.59375,
+          "end_beat": 22.489583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 22.593750000000004,
+          "end_beat": 22.864583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 23.0625,
+          "end_beat": 23.26041666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 23.552083333333336,
+          "end_beat": 23.708333333333332,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.03125,
+          "end_beat": 24.479166666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 24.541666666666668,
+          "end_beat": 24.760416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 25.020833333333332,
+          "end_beat": 25.260416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 25.562500000000004,
+          "end_beat": 26.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 26.593750000000004,
+          "end_beat": 26.802083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 27.052083333333332,
+          "end_beat": 27.239583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 27.520833333333336,
+          "end_beat": 27.69791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 28.072916666666668,
+          "end_beat": 28.406250000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 28.520833333333336,
+          "end_beat": 28.739583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 29.03125,
+          "end_beat": 29.22916666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 29.541666666666668,
+          "end_beat": 30.0625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.5,
+          "end_beat": 30.536458333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.5625,
+          "end_beat": 30.593750000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.645833333333336,
+          "end_beat": 30.677083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.729166666666668,
+          "end_beat": 30.770833333333332,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.802083333333336,
+          "end_beat": 30.84375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.885416666666668,
+          "end_beat": 30.9375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 31.0,
+          "end_beat": 31.0625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 31.5,
+          "end_beat": 31.63541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 32.0,
+          "end_beat": 32.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 32.5,
+          "end_beat": 32.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 33.0,
+          "end_beat": 33.166666666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 33.5,
+          "end_beat": 34.3125,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 34.5,
+          "end_beat": 34.84375000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.00000000000001,
+          "end_beat": 35.12500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.5,
+          "end_beat": 35.614583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.32291666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 36.5,
+          "end_beat": 36.791666666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 37.0,
+          "end_beat": 37.13541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 37.5,
+          "end_beat": 38.385416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.8125,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 39.0,
+          "end_beat": 39.1875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.63541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 40.0,
+          "end_beat": 40.4375,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 40.5,
+          "end_beat": 40.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 41.0,
+          "end_beat": 41.15625,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 41.5,
+          "end_beat": 42.28125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 42.5,
+          "end_beat": 42.760416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.197916666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 43.5,
+          "end_beat": 43.66666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.40625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 44.5,
+          "end_beat": 44.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 45.0,
+          "end_beat": 45.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 45.50000000000001,
+          "end_beat": 46.32291666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.81250000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.0,
+          "end_beat": 47.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 48.0,
+          "end_beat": 48.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 48.5,
+          "end_beat": 48.729166666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.19791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 49.5,
+          "end_beat": 50.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 50.5,
+          "end_beat": 50.802083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.00000000000001,
+          "end_beat": 51.15625000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.5,
+          "end_beat": 51.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.385416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 52.5,
+          "end_beat": 52.78125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 53.0,
+          "end_beat": 53.15625,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 53.50000000000001,
+          "end_beat": 54.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.833333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 55.0,
+          "end_beat": 55.19791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.645833333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 56.0,
+          "end_beat": 56.40625000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 56.5,
+          "end_beat": 56.71875000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.1875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 57.5,
+          "end_beat": 58.29166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 58.5,
+          "end_beat": 58.78125,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.208333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 59.5,
+          "end_beat": 59.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 60.50000000000001,
+          "end_beat": 60.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 61.0,
+          "end_beat": 61.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 61.50000000000001,
+          "end_beat": 62.364583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.50000000000001,
+          "end_beat": 62.546875,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.57291666666667,
+          "end_beat": 62.62500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.65625000000001,
+          "end_beat": 62.703125,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.72916666666667,
+          "end_beat": 62.78125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.81250000000001,
+          "end_beat": 62.864583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.895833333333336,
+          "end_beat": 62.942708333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 63.0,
+          "end_beat": 63.04166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.68750000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 2.0,
+          "end_beat": 2.2500000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 2.5,
+          "end_beat": 2.6354166666666665,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 3.0,
+          "end_beat": 3.104166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 3.5,
+          "end_beat": 3.5833333333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 4.0,
+          "end_beat": 4.364583333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 4.500000000000001,
+          "end_beat": 4.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 5.0,
+          "end_beat": 5.166666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 5.500000000000001,
+          "end_beat": 6.40625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 6.500000000000001,
+          "end_beat": 6.791666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 7.0,
+          "end_beat": 7.322916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 7.500000000000001,
+          "end_beat": 8.312500000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 8.500000000000002,
+          "end_beat": 8.875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 9.000000000000002,
+          "end_beat": 9.208333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 9.5,
+          "end_beat": 9.656250000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 10.0,
+          "end_beat": 10.354166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 10.500000000000002,
+          "end_beat": 10.718750000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 11.000000000000002,
+          "end_beat": 11.156250000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 11.5,
+          "end_beat": 11.635416666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 12.0,
+          "end_beat": 12.479166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 12.500000000000002,
+          "end_beat": 12.895833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 13.000000000000002,
+          "end_beat": 13.427083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 13.5,
+          "end_beat": 14.40625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 14.500000000000002,
+          "end_beat": 14.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.322916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 15.5,
+          "end_beat": 16.322916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 16.5,
+          "end_beat": 16.864583333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 17.000000000000004,
+          "end_beat": 17.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 17.500000000000004,
+          "end_beat": 17.854166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.270833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 18.5,
+          "end_beat": 18.677083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 19.0,
+          "end_beat": 19.208333333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 19.5,
+          "end_beat": 19.729166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 20.0,
+          "end_beat": 20.916666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 21.000000000000004,
+          "end_beat": 21.479166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 21.500000000000004,
+          "end_beat": 22.46875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 22.5,
+          "end_beat": 22.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 23.0,
+          "end_beat": 23.250000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 23.5,
+          "end_beat": 23.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 24.0,
+          "end_beat": 24.406250000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 24.500000000000004,
+          "end_beat": 24.79166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 25.000000000000004,
+          "end_beat": 25.229166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 25.500000000000004,
+          "end_beat": 26.34375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 26.5,
+          "end_beat": 26.84375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 27.0,
+          "end_beat": 27.187500000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 27.5,
+          "end_beat": 27.645833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 52,
+          "start_beat": 28.0,
+          "end_beat": 28.395833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 28.500000000000004,
+          "end_beat": 28.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 29.000000000000004,
+          "end_beat": 29.156250000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 29.500000000000004,
+          "end_beat": 29.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 30.5,
+          "end_beat": 30.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 31.0,
+          "end_beat": 31.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 31.5,
+          "end_beat": 31.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 32.0,
+          "end_beat": 32.41666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 32.5,
+          "end_beat": 32.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 51,
+          "start_beat": 33.0,
+          "end_beat": 33.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 33.5,
+          "end_beat": 34.364583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 34.5,
+          "end_beat": 34.885416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 35.00000000000001,
+          "end_beat": 35.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 35.5,
+          "end_beat": 35.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 51,
+          "start_beat": 36.5,
+          "end_beat": 36.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 37.0,
+          "end_beat": 37.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 37.5,
+          "end_beat": 38.416666666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 39.0,
+          "end_beat": 39.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 40.0,
+          "end_beat": 40.427083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 40.5,
+          "end_beat": 40.739583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 41.0,
+          "end_beat": 41.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 41.5,
+          "end_beat": 41.71875000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 42.5,
+          "end_beat": 42.84375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.197916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 43.5,
+          "end_beat": 43.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.40625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 44.5,
+          "end_beat": 44.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 45.0,
+          "end_beat": 45.13541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 45.50000000000001,
+          "end_beat": 46.28125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 47.0,
+          "end_beat": 47.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 48.0,
+          "end_beat": 48.395833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 48.5,
+          "end_beat": 48.69791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 51,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 49.5,
+          "end_beat": 49.989583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 50.5,
+          "end_beat": 50.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 51.00000000000001,
+          "end_beat": 51.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 51.5,
+          "end_beat": 51.61458333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 51,
+          "start_beat": 52.5,
+          "end_beat": 52.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 49,
+          "start_beat": 53.0,
+          "end_beat": 53.145833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 53.50000000000001,
+          "end_beat": 54.416666666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 55.0,
+          "end_beat": 55.177083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 56.0,
+          "end_beat": 56.42708333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 56.5,
+          "end_beat": 56.739583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 57.5,
+          "end_beat": 57.71875000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 58.5,
+          "end_beat": 58.84375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.197916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 59.5,
+          "end_beat": 59.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.40625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 60.50000000000001,
+          "end_beat": 60.677083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 61.0,
+          "end_beat": 61.13541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 61.50000000000001,
+          "end_beat": 62.28125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 62.54166666666667,
+          "end_beat": 62.864583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 63.020833333333336,
+          "end_beat": 63.25000000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 63.55208333333334,
+          "end_beat": 63.71875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.1250000000000004,
+          "end_beat": 2.260416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 2.3125,
+          "end_beat": 2.4583333333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.4895833333333335,
+          "end_beat": 2.6145833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 2.697916666666667,
+          "end_beat": 2.7916666666666665,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.822916666666667,
+          "end_beat": 2.947916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.0208333333333335,
+          "end_beat": 3.104166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.1354166666666665,
+          "end_beat": 3.2500000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.3125,
+          "end_beat": 3.3958333333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.4375,
+          "end_beat": 3.5729166666666665,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.6145833333333335,
+          "end_beat": 3.7395833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.760416666666667,
+          "end_beat": 3.885416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 3.927083333333334,
+          "end_beat": 4.072916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 4.083333333333333,
+          "end_beat": 4.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 4.260416666666667,
+          "end_beat": 4.375000000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 4.40625,
+          "end_beat": 4.541666666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 4.583333333333333,
+          "end_beat": 4.697916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 4.729166666666667,
+          "end_beat": 4.84375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 4.895833333333334,
+          "end_beat": 5.010416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.031250000000001,
+          "end_beat": 5.156250000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 5.1875,
+          "end_beat": 5.3125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.333333333333334,
+          "end_beat": 5.468750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 5.489583333333333,
+          "end_beat": 5.604166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.625,
+          "end_beat": 5.739583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.083333333333334,
+          "end_beat": 6.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 6.166666666666667,
+          "end_beat": 6.28125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.333333333333334,
+          "end_beat": 6.4375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 6.416666666666667,
+          "end_beat": 6.739583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.666666666666667,
+          "end_beat": 6.906250000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 7.083333333333334,
+          "end_beat": 7.625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 7.083333333333334,
+          "end_beat": 7.635416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 8.083333333333334,
+          "end_beat": 8.333333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.083333333333334,
+          "end_beat": 8.500000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 8.416666666666668,
+          "end_beat": 8.572916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.583333333333334,
+          "end_beat": 8.697916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 8.750000000000002,
+          "end_beat": 8.864583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.833333333333334,
+          "end_beat": 8.916666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 9.083333333333332,
+          "end_beat": 9.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 8.916666666666668,
+          "end_beat": 9.218750000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 9.25,
+          "end_beat": 9.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 9.416666666666666,
+          "end_beat": 9.447916666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 9.5,
+          "end_beat": 9.625000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 9.5,
+          "end_beat": 9.625000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.083333333333334,
+          "end_beat": 10.239583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 10.25,
+          "end_beat": 10.354166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.333333333333334,
+          "end_beat": 10.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 10.583333333333334,
+          "end_beat": 10.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.666666666666668,
+          "end_beat": 10.791666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 10.833333333333334,
+          "end_beat": 10.916666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.916666666666668,
+          "end_beat": 11.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 11.166666666666666,
+          "end_beat": 11.260416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.25,
+          "end_beat": 11.354166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 11.416666666666666,
+          "end_beat": 11.510416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.5,
+          "end_beat": 11.604166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 11.666666666666668,
+          "end_beat": 11.760416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.75,
+          "end_beat": 11.854166666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 12.0,
+          "end_beat": 12.083333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 12.083333333333334,
+          "end_beat": 12.208333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 12.250000000000002,
+          "end_beat": 12.333333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 12.333333333333334,
+          "end_beat": 12.458333333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 12.583333333333334,
+          "end_beat": 12.677083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 12.666666666666668,
+          "end_beat": 12.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 12.833333333333334,
+          "end_beat": 12.927083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 13.000000000000002,
+          "end_beat": 13.09375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 13.083333333333334,
+          "end_beat": 13.187500000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 13.333333333333334,
+          "end_beat": 13.395833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 14.0,
+          "end_beat": 14.427083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 14.0,
+          "end_beat": 14.468750000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 14.500000000000002,
+          "end_beat": 14.750000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 14.500000000000002,
+          "end_beat": 14.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.291666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.3125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.5,
+          "end_beat": 16.145833333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 15.5,
+          "end_beat": 16.166666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 18.09375,
+          "end_beat": 18.322916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 18.083333333333336,
+          "end_beat": 18.354166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 18.520833333333336,
+          "end_beat": 18.75,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 18.53125,
+          "end_beat": 18.812500000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 19.041666666666664,
+          "end_beat": 19.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 19.031250000000004,
+          "end_beat": 19.197916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 19.552083333333332,
+          "end_beat": 19.750000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 19.5625,
+          "end_beat": 19.895833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 19.906250000000004,
+          "end_beat": 20.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 20.041666666666668,
+          "end_beat": 20.364583333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 20.177083333333336,
+          "end_beat": 20.375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 20.572916666666668,
+          "end_beat": 20.885416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 20.583333333333332,
+          "end_beat": 20.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 21.041666666666668,
+          "end_beat": 21.635416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 21.010416666666668,
+          "end_beat": 21.666666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 22.03125,
+          "end_beat": 22.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 22.03125,
+          "end_beat": 22.656250000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 22.802083333333336,
+          "end_beat": 23.291666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 22.791666666666668,
+          "end_beat": 23.291666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 23.572916666666668,
+          "end_beat": 23.71875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 23.739583333333336,
+          "end_beat": 23.843750000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 23.906250000000004,
+          "end_beat": 24.03125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.062500000000004,
+          "end_beat": 24.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 24.187500000000004,
+          "end_beat": 24.322916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.364583333333332,
+          "end_beat": 24.458333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 24.479166666666668,
+          "end_beat": 24.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.645833333333336,
+          "end_beat": 24.760416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 24.781250000000004,
+          "end_beat": 24.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.947916666666668,
+          "end_beat": 25.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 25.072916666666668,
+          "end_beat": 25.208333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 25.229166666666668,
+          "end_beat": 25.322916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 25.354166666666668,
+          "end_beat": 25.489583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 25.479166666666668,
+          "end_beat": 25.572916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 25.614583333333336,
+          "end_beat": 25.718750000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 26.093750000000004,
+          "end_beat": 26.375000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 26.104166666666668,
+          "end_beat": 26.552083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 26.531250000000004,
+          "end_beat": 26.708333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 26.697916666666668,
+          "end_beat": 26.82291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 26.833333333333332,
+          "end_beat": 26.989583333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 26.979166666666668,
+          "end_beat": 27.083333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 27.145833333333336,
+          "end_beat": 27.250000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 27.21875,
+          "end_beat": 27.333333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 27.5,
+          "end_beat": 27.625000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 27.489583333333332,
+          "end_beat": 27.635416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 28.020833333333336,
+          "end_beat": 28.239583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 28.020833333333336,
+          "end_beat": 28.291666666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 28.500000000000004,
+          "end_beat": 28.822916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 28.489583333333336,
+          "end_beat": 28.843750000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 29.03125,
+          "end_beat": 29.302083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 29.020833333333332,
+          "end_beat": 29.302083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 29.520833333333336,
+          "end_beat": 29.854166666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 29.53125,
+          "end_beat": 29.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 34.5,
+          "end_beat": 34.885416666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 34.5,
+          "end_beat": 34.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 34.5,
+          "end_beat": 34.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.5,
+          "end_beat": 35.56250000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 35.5,
+          "end_beat": 35.57291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 35.5,
+          "end_beat": 35.59375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 36.5,
+          "end_beat": 37.020833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 36.5,
+          "end_beat": 37.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 36.5,
+          "end_beat": 37.083333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 37.5,
+          "end_beat": 37.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 37.5,
+          "end_beat": 37.583333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.93750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.95833333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.95833333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.5625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.572916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 40.0,
+          "end_beat": 40.572916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 40.0,
+          "end_beat": 40.604166666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 40.0,
+          "end_beat": 40.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 41.0,
+          "end_beat": 41.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 41.0,
+          "end_beat": 41.208333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 41.0,
+          "end_beat": 41.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 42.5,
+          "end_beat": 42.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 42.5,
+          "end_beat": 42.79166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 42.5,
+          "end_beat": 42.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 43.5,
+          "end_beat": 43.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 43.5,
+          "end_beat": 43.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 43.5,
+          "end_beat": 43.59375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 44.5,
+          "end_beat": 45.0,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 44.5,
+          "end_beat": 45.03125000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 44.5,
+          "end_beat": 45.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 45.50000000000001,
+          "end_beat": 45.57291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 45.50000000000001,
+          "end_beat": 45.60416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 45.50000000000001,
+          "end_beat": 45.63541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.96875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.572916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.572916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.583333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 48.5,
+          "end_beat": 48.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 48.5,
+          "end_beat": 48.645833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.14583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.14583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.166666666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 50.5,
+          "end_beat": 50.88541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 50.5,
+          "end_beat": 50.94791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 50.5,
+          "end_beat": 50.958333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.5,
+          "end_beat": 51.56250000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 51.5,
+          "end_beat": 51.57291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 51.5,
+          "end_beat": 51.59375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 52.5,
+          "end_beat": 53.020833333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 52.5,
+          "end_beat": 53.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 52.5,
+          "end_beat": 53.083333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 53.50000000000001,
+          "end_beat": 53.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 53.50000000000001,
+          "end_beat": 53.583333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.93750000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.95833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.95833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.5625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.572916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 56.0,
+          "end_beat": 56.57291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 56.0,
+          "end_beat": 56.604166666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 56.0,
+          "end_beat": 56.614583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.15625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.208333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.21875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 58.5,
+          "end_beat": 58.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 58.5,
+          "end_beat": 58.79166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 58.5,
+          "end_beat": 58.9375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 59.5,
+          "end_beat": 59.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 59.5,
+          "end_beat": 59.552083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 59.5,
+          "end_beat": 59.59375000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 60.50000000000001,
+          "end_beat": 61.0,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 60.50000000000001,
+          "end_beat": 61.03125000000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 60.50000000000001,
+          "end_beat": 61.052083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 61.50000000000001,
+          "end_beat": 61.57291666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 61.50000000000001,
+          "end_beat": 61.60416666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 61.50000000000001,
+          "end_beat": 61.63541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 62.50000000000001,
+          "end_beat": 63.1875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.50000000000001,
+          "end_beat": 63.208333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 62.50000000000001,
+          "end_beat": 63.26041666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.583333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.63541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.63541666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 2.0,
+          "end_beat": 2.28125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 2.5,
+          "end_beat": 2.666666666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 3.0,
+          "end_beat": 3.1250000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 3.5,
+          "end_beat": 3.6250000000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 4.0,
+          "end_beat": 4.479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 4.500000000000001,
+          "end_beat": 4.979166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.0,
+          "end_beat": 5.479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 5.500000000000001,
+          "end_beat": 6.427083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 6.500000000000001,
+          "end_beat": 6.864583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 7.0,
+          "end_beat": 7.3125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 7.500000000000001,
+          "end_beat": 8.750000000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 9.000000000000002,
+          "end_beat": 9.239583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 9.5,
+          "end_beat": 9.697916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 10.0,
+          "end_beat": 10.281250000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 10.500000000000002,
+          "end_beat": 10.739583333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 11.000000000000002,
+          "end_beat": 11.166666666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 11.5,
+          "end_beat": 11.635416666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 12.0,
+          "end_beat": 12.40625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 12.500000000000002,
+          "end_beat": 12.947916666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 13.000000000000002,
+          "end_beat": 13.416666666666666,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 75,
+          "start_beat": 13.5,
+          "end_beat": 14.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 14.500000000000002,
+          "end_beat": 14.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.28125,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 15.5,
+          "end_beat": 16.927083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 26.5,
+          "end_beat": 26.864583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 27.0,
+          "end_beat": 27.135416666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 27.5,
+          "end_beat": 27.583333333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 28.0,
+          "end_beat": 28.239583333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 28.500000000000004,
+          "end_beat": 28.65625,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 29.000000000000004,
+          "end_beat": 29.156250000000004,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 29.500000000000004,
+          "end_beat": 29.6875,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 84,
+          "start_beat": 2.0,
+          "end_beat": 9.984375000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 87,
+          "start_beat": 10.0,
+          "end_beat": 13.984375000000002,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 86,
+          "start_beat": 14.0,
+          "end_beat": 17.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 85,
+          "start_beat": 18.000000000000004,
+          "end_beat": 21.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 86,
+          "start_beat": 22.000000000000004,
+          "end_beat": 25.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 85,
+          "start_beat": 50.00000000000001,
+          "end_beat": 57.98437500000001,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 83,
+          "start_beat": 58.00000000000001,
+          "end_beat": 61.984375,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 82,
+          "start_beat": 62.0,
+          "end_beat": 64.0,
+          "role": "accompaniment"
+        }
+      ]
+    },
+    {
+      "title": "Transformed · Rock",
+      "melody_index": 0,
+      "notes": [
+        {
+          "pitch": 60,
+          "start_beat": 0.5,
+          "end_beat": 0.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 1.0,
+          "end_beat": 1.1250000000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 1.5,
+          "end_beat": 1.6354166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.0520833333333335,
+          "end_beat": 2.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 2.5208333333333335,
+          "end_beat": 2.6875000000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.0625000000000004,
+          "end_beat": 3.1770833333333335,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 3.53125,
+          "end_beat": 3.6458333333333335,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 4.0625,
+          "end_beat": 4.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 4.541666666666666,
+          "end_beat": 4.812500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 5.041666666666667,
+          "end_beat": 5.197916666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 5.53125,
+          "end_beat": 6.458333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.572916666666667,
+          "end_beat": 6.885416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 7.041666666666667,
+          "end_beat": 7.333333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 7.510416666666667,
+          "end_beat": 8.40625,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.500000000000002,
+          "end_beat": 8.968750000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 9.010416666666666,
+          "end_beat": 9.229166666666666,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 9.479166666666668,
+          "end_beat": 9.656250000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.020833333333334,
+          "end_beat": 10.312500000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 10.500000000000002,
+          "end_beat": 10.666666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.010416666666668,
+          "end_beat": 11.177083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 11.5,
+          "end_beat": 11.656250000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 12.020833333333334,
+          "end_beat": 12.479166666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 12.510416666666666,
+          "end_beat": 12.968750000000002,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 13.020833333333334,
+          "end_beat": 13.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 13.479166666666668,
+          "end_beat": 14.427083333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 14.489583333333334,
+          "end_beat": 14.916666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.052083333333336,
+          "end_beat": 15.333333333333334,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 15.489583333333336,
+          "end_beat": 16.489583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 16.614583333333336,
+          "end_beat": 17.041666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 17.104166666666668,
+          "end_beat": 17.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 17.552083333333336,
+          "end_beat": 17.75,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.260416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 18.489583333333336,
+          "end_beat": 18.666666666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 19.010416666666668,
+          "end_beat": 19.250000000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 19.510416666666668,
+          "end_beat": 19.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 20.052083333333336,
+          "end_beat": 21.010416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 21.072916666666668,
+          "end_beat": 21.364583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 74,
+          "start_beat": 21.59375,
+          "end_beat": 22.489583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 22.593750000000004,
+          "end_beat": 22.864583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 72,
+          "start_beat": 23.0625,
+          "end_beat": 23.26041666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 23.552083333333336,
+          "end_beat": 23.708333333333332,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 24.03125,
+          "end_beat": 24.479166666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 24.541666666666668,
+          "end_beat": 24.760416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 25.020833333333332,
+          "end_beat": 25.260416666666668,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 25.562500000000004,
+          "end_beat": 26.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 26.593750000000004,
+          "end_beat": 26.802083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 27.052083333333332,
+          "end_beat": 27.239583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 27.520833333333336,
+          "end_beat": 27.69791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 28.072916666666668,
+          "end_beat": 28.406250000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 28.520833333333336,
+          "end_beat": 28.739583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 29.03125,
+          "end_beat": 29.22916666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 29.541666666666668,
+          "end_beat": 30.0625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.5,
+          "end_beat": 30.536458333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.5625,
+          "end_beat": 30.593750000000004,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.645833333333336,
+          "end_beat": 30.677083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.729166666666668,
+          "end_beat": 30.770833333333332,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.802083333333336,
+          "end_beat": 30.84375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 30.885416666666668,
+          "end_beat": 30.9375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 31.0,
+          "end_beat": 31.0625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 31.5,
+          "end_beat": 31.63541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 32.0,
+          "end_beat": 32.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 32.5,
+          "end_beat": 32.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 33.0,
+          "end_beat": 33.166666666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 33.5,
+          "end_beat": 34.3125,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 34.5,
+          "end_beat": 34.84375000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.00000000000001,
+          "end_beat": 35.12500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 35.5,
+          "end_beat": 35.614583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.32291666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 36.5,
+          "end_beat": 36.791666666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 37.0,
+          "end_beat": 37.13541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 37.5,
+          "end_beat": 38.385416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 38.50000000000001,
+          "end_beat": 38.8125,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 39.0,
+          "end_beat": 39.1875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 39.50000000000001,
+          "end_beat": 39.63541666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 40.0,
+          "end_beat": 40.4375,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 40.5,
+          "end_beat": 40.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 41.0,
+          "end_beat": 41.15625,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 41.5,
+          "end_beat": 42.28125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 42.5,
+          "end_beat": 42.760416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.197916666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 43.5,
+          "end_beat": 43.66666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.40625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 44.5,
+          "end_beat": 44.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 45.0,
+          "end_beat": 45.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 45.50000000000001,
+          "end_beat": 46.32291666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 46.50000000000001,
+          "end_beat": 46.81250000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.0,
+          "end_beat": 47.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 47.50000000000001,
+          "end_beat": 47.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 48.0,
+          "end_beat": 48.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 48.5,
+          "end_beat": 48.729166666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.19791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 49.5,
+          "end_beat": 50.34375,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 50.5,
+          "end_beat": 50.802083333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.00000000000001,
+          "end_beat": 51.15625000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 51.5,
+          "end_beat": 51.625,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.385416666666664,
+          "role": "melody"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 52.5,
+          "end_beat": 52.78125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 53.0,
+          "end_beat": 53.15625,
+          "role": "melody"
+        },
+        {
+          "pitch": 73,
+          "start_beat": 53.50000000000001,
+          "end_beat": 54.35416666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 54.50000000000001,
+          "end_beat": 54.833333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 55.0,
+          "end_beat": 55.19791666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 55.50000000000001,
+          "end_beat": 55.645833333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 56.0,
+          "end_beat": 56.40625000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 56.5,
+          "end_beat": 56.71875000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.1875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 57.5,
+          "end_beat": 58.29166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 58.5,
+          "end_beat": 58.78125,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.208333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 59.5,
+          "end_beat": 59.708333333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.375,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 60.50000000000001,
+          "end_beat": 60.71875,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 61.0,
+          "end_beat": 61.16666666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 61.50000000000001,
+          "end_beat": 62.364583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.50000000000001,
+          "end_beat": 62.546875,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.57291666666667,
+          "end_beat": 62.62500000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.65625000000001,
+          "end_beat": 62.703125,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.72916666666667,
+          "end_beat": 62.78125000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.81250000000001,
+          "end_beat": 62.864583333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 62.895833333333336,
+          "end_beat": 62.942708333333336,
+          "role": "melody"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 63.0,
+          "end_beat": 63.04166666666667,
+          "role": "melody"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 63.50000000000001,
+          "end_beat": 63.68750000000001,
+          "role": "melody"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 0.0,
+          "end_beat": 0.8020833333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 1.0,
+          "end_beat": 1.8020833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 48,
+          "start_beat": 2.0,
+          "end_beat": 2.8020833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 3.0,
+          "end_beat": 3.8020833333333335,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 4.0,
+          "end_beat": 4.802083333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 5.0,
+          "end_beat": 5.802083333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 40,
+          "start_beat": 6.0,
+          "end_beat": 6.802083333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 7.0,
+          "end_beat": 7.802083333333333,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 48,
+          "start_beat": 8.0,
+          "end_beat": 8.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 48,
+          "start_beat": 9.000000000000002,
+          "end_beat": 9.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 10.0,
+          "end_beat": 10.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 48,
+          "start_beat": 11.000000000000002,
+          "end_beat": 11.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 12.0,
+          "end_beat": 12.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 13.000000000000002,
+          "end_beat": 13.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 14.0,
+          "end_beat": 14.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 15.000000000000002,
+          "end_beat": 15.802083333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 16.0,
+          "end_beat": 16.802083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 17.000000000000004,
+          "end_beat": 17.802083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 41,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 46,
+          "start_beat": 19.0,
+          "end_beat": 19.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 20.0,
+          "end_beat": 20.802083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 21.000000000000004,
+          "end_beat": 21.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 40,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 45,
+          "start_beat": 23.0,
+          "end_beat": 23.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 24.0,
+          "end_beat": 24.802083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 25.000000000000004,
+          "end_beat": 25.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 38,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 27.0,
+          "end_beat": 27.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 28.0,
+          "end_beat": 28.802083333333332,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 29.000000000000004,
+          "end_beat": 29.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 38,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 43,
+          "start_beat": 31.0,
+          "end_beat": 31.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 32.0,
+          "end_beat": 32.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 33.0,
+          "end_beat": 33.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 35.00000000000001,
+          "end_beat": 35.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 37.0,
+          "end_beat": 37.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 38.0,
+          "end_beat": 38.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 39.0,
+          "end_beat": 39.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 40.0,
+          "end_beat": 40.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 41.0,
+          "end_beat": 41.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 43.00000000000001,
+          "end_beat": 43.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 45.0,
+          "end_beat": 45.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 46.0,
+          "end_beat": 46.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 47.0,
+          "end_beat": 47.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 48.0,
+          "end_beat": 48.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 49.00000000000001,
+          "end_beat": 49.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 51.00000000000001,
+          "end_beat": 51.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 53.0,
+          "end_beat": 53.80208333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 54.0,
+          "end_beat": 54.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 55.0,
+          "end_beat": 55.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 56.0,
+          "end_beat": 56.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 57.00000000000001,
+          "end_beat": 57.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 39,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 44,
+          "start_beat": 59.00000000000001,
+          "end_beat": 59.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 61.0,
+          "end_beat": 61.80208333333334,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 37,
+          "start_beat": 62.0,
+          "end_beat": 62.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 42,
+          "start_beat": 63.0,
+          "end_beat": 63.802083333333336,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 0.0,
+          "end_beat": 0.4479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 0.0,
+          "end_beat": 0.4479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 0.0,
+          "end_beat": 0.4479166666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 53,
+          "start_beat": 2.0,
+          "end_beat": 2.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 2.0,
+          "end_beat": 2.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 2.0,
+          "end_beat": 2.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 4.0,
+          "end_beat": 4.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 4.0,
+          "end_beat": 4.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 4.0,
+          "end_beat": 4.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 4.0,
+          "end_beat": 4.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 6.0,
+          "end_beat": 6.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 6.0,
+          "end_beat": 6.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 6.0,
+          "end_beat": 6.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 6.0,
+          "end_beat": 6.447916666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 8.0,
+          "end_beat": 8.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 8.0,
+          "end_beat": 8.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 8.0,
+          "end_beat": 8.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 8.0,
+          "end_beat": 8.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 60,
+          "start_beat": 10.0,
+          "end_beat": 10.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 10.0,
+          "end_beat": 10.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 10.0,
+          "end_beat": 10.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 70,
+          "start_beat": 10.0,
+          "end_beat": 10.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 12.0,
+          "end_beat": 12.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 12.0,
+          "end_beat": 12.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 12.0,
+          "end_beat": 12.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 12.0,
+          "end_beat": 12.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 14.0,
+          "end_beat": 14.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 14.0,
+          "end_beat": 14.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 14.0,
+          "end_beat": 14.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 14.0,
+          "end_beat": 14.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 16.0,
+          "end_beat": 16.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 16.0,
+          "end_beat": 16.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 16.0,
+          "end_beat": 16.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 16.0,
+          "end_beat": 16.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 69,
+          "start_beat": 18.000000000000004,
+          "end_beat": 18.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 20.0,
+          "end_beat": 20.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 20.0,
+          "end_beat": 20.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 20.0,
+          "end_beat": 20.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 20.0,
+          "end_beat": 20.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 57,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 64,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 67,
+          "start_beat": 22.000000000000004,
+          "end_beat": 22.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 24.0,
+          "end_beat": 24.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 24.0,
+          "end_beat": 24.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 24.0,
+          "end_beat": 24.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 26.000000000000004,
+          "end_beat": 26.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 28.0,
+          "end_beat": 28.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 28.0,
+          "end_beat": 28.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 28.0,
+          "end_beat": 28.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 28.0,
+          "end_beat": 28.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 55,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 62,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 30.000000000000004,
+          "end_beat": 30.447916666666668,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 32.0,
+          "end_beat": 32.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 32.0,
+          "end_beat": 32.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 32.0,
+          "end_beat": 32.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 32.0,
+          "end_beat": 32.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 34.00000000000001,
+          "end_beat": 34.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 36.00000000000001,
+          "end_beat": 36.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 38.0,
+          "end_beat": 38.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 38.0,
+          "end_beat": 38.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 38.0,
+          "end_beat": 38.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 38.0,
+          "end_beat": 38.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 40.0,
+          "end_beat": 40.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 40.0,
+          "end_beat": 40.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 40.0,
+          "end_beat": 40.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 40.0,
+          "end_beat": 40.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 42.00000000000001,
+          "end_beat": 42.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 44.00000000000001,
+          "end_beat": 44.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 46.0,
+          "end_beat": 46.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 46.0,
+          "end_beat": 46.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 46.0,
+          "end_beat": 46.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 46.0,
+          "end_beat": 46.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 48.0,
+          "end_beat": 48.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 48.0,
+          "end_beat": 48.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 48.0,
+          "end_beat": 48.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 48.0,
+          "end_beat": 48.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 50.00000000000001,
+          "end_beat": 50.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 52.00000000000001,
+          "end_beat": 52.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 54.0,
+          "end_beat": 54.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 54.0,
+          "end_beat": 54.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 68,
+          "start_beat": 54.0,
+          "end_beat": 54.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 71,
+          "start_beat": 54.0,
+          "end_beat": 54.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 56.0,
+          "end_beat": 56.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 56.0,
+          "end_beat": 56.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 56.0,
+          "end_beat": 56.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 56.0,
+          "end_beat": 56.447916666666664,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 56,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 59,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 63,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 66,
+          "start_beat": 58.00000000000001,
+          "end_beat": 58.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 60.00000000000001,
+          "end_beat": 60.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 54,
+          "start_beat": 62.0,
+          "end_beat": 62.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 58,
+          "start_beat": 62.0,
+          "end_beat": 62.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 61,
+          "start_beat": 62.0,
+          "end_beat": 62.44791666666667,
+          "role": "accompaniment"
+        },
+        {
+          "pitch": 65,
+          "start_beat": 62.0,
+          "end_beat": 62.44791666666667,
+          "role": "accompaniment"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "final_test_conditions": 120,
+  "primary_test_conditions": 90,
+  "supplementary_test_conditions": 120,
+  "raw_audit_passes": 120,
+  "vinay_preservation_passes": 120,
+  "validation_grid_conditions": 270,
+  "core_continuity": 0.1,
+  "model_selection_test_data_used": false,
+  "participant_responses_collected": 0,
+  "timing_limit": "Method-specific integration/verification paths and shared learned-score cache; single-run times are not a fair standalone speed benchmark",
+  "quality_claim": "No perceptual superiority established; listener responses pending",
+  "export_runner_sha256": "092725c86a9daa53c9617099bea446014cc45033345e361d39198d49edb821b0",
+  "automated_tests_passed": 96,
+  "vinay_synthetic_regression_tests": 33,
+  "controlled_onset_tempo_checks": 6,
+  "final_audio_clips": 80,
+  "final_audio_loudness_matches": 80,
+  "final_demo_workflow_cases": 2,
+  "demo_M_matches_frozen_output": true,
+  "participant_csv_export_control": "Passed with blank initial state and synthetic entered values; no actual responses generated"
+}

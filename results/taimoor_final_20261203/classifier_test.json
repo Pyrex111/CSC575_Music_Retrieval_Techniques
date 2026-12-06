@@ -1,0 +1,145 @@
+{
+  "interpretation": "Source folder-label classification; not independent perceptual transfer evidence",
+  "results": [
+    {
+      "subset": "primary_unexposed_15",
+      "compositions": 15,
+      "macro_f1": 0.6666666666666666,
+      "confusion_matrix_labels": [
+        "jazz",
+        "rock"
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "subset": "supplementary_original_20",
+      "compositions": 20,
+      "macro_f1": 0.6491228070175439,
+      "confusion_matrix_labels": [
+        "jazz",
+        "rock"
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "case_id": "rock_021",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "rock_022",
+      "source_label": "rock",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "rock_023",
+      "source_label": "rock",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "rock_024",
+      "source_label": "rock",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "rock_025",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "rock_026",
+      "source_label": "rock",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "rock_027",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "rock_028",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "rock_029",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "rock_030",
+      "source_label": "rock",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "jazz_021",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_022",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_023",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_024",
+      "source_label": "jazz",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "jazz_025",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_026",
+      "source_label": "jazz",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "jazz_027",
+      "source_label": "jazz",
+      "prediction": "rock"
+    },
+    {
+      "case_id": "jazz_028",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_029",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    },
+    {
+      "case_id": "jazz_030",
+      "source_label": "jazz",
+      "prediction": "jazz"
+    }
+  ]
+}

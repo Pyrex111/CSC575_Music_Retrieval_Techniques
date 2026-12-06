@@ -1,0 +1,310 @@
+{
+  "original_mixed": {
+    "input_sha256": "851e27612fd4b7adbeb12f3396af769446c399fc7dbfc4857b805ba340395efc",
+    "diagnostics": {
+      "selected_instrument_index": 0,
+      "note_count": 1315,
+      "pitch_range": [
+        24,
+        100
+      ],
+      "maximum_simultaneous_notes": 7,
+      "sounding_seconds": 154.009375,
+      "overlapping_seconds": 89.74374999999995,
+      "overlap_fraction_of_sounding_time": 0.5827161495850492,
+      "warning": "The selected track has overlapping notes during 58.3% of its sounding time (up to 7 simultaneous notes). The arranger preserves this entire track, including any backing notes inside it. It replaces the other instruments; it does not separate melody from a mixed transcription. Use a separate melody track for accompaniment replacement. Overlap alone does not prove the track is unsuitable.",
+      "melody_identity_verified": false,
+      "preservation_policy": "Copy every note in the selected instrument; replace all other instruments."
+    },
+    "source_tracks": [
+      {
+        "index": 0,
+        "name": "",
+        "program": 4,
+        "is_drum": false,
+        "notes": 1315,
+        "pitch_range": [
+          24,
+          100
+        ]
+      }
+    ],
+    "output_tracks": [
+      {
+        "index": 0,
+        "name": "",
+        "program": 4,
+        "is_drum": false,
+        "notes": 1315,
+        "pitch_range": [
+          24,
+          100
+        ]
+      },
+      {
+        "index": 1,
+        "name": "bass",
+        "program": 33,
+        "is_drum": false,
+        "notes": 312,
+        "pitch_range": [
+          37,
+          48
+        ]
+      },
+      {
+        "index": 2,
+        "name": "chords",
+        "program": 27,
+        "is_drum": false,
+        "notes": 543,
+        "pitch_range": [
+          52,
+          75
+        ]
+      },
+      {
+        "index": 3,
+        "name": "drums",
+        "program": 0,
+        "is_drum": true,
+        "notes": 886,
+        "pitch_range": [
+          36,
+          42
+        ]
+      }
+    ],
+    "technical_audit": {
+      "case_id": "basic_pitch_transcription",
+      "method": "adaptive",
+      "source_sha256": "851e27612fd4b7adbeb12f3396af769446c399fc7dbfc4857b805ba340395efc",
+      "output_sha256": "ebe29f399bd2736998f28f91336f14276999f9da0931cbb7130a87b8f93e8d87",
+      "melody_notes": 1315,
+      "melody_event_differences": 0,
+      "duration_seconds": 222.0,
+      "duration_preserved": true,
+      "annotation_duration_agreement_within_one_tick": true,
+      "tempo_preserved": true,
+      "metre_preserved": true,
+      "markers_preserved": true,
+      "unmatched_note_events": 0,
+      "chord_membership_violations": 0,
+      "register_violations": 0,
+      "bounds_violations": 0,
+      "accompaniment_notes_per_bar_by_phrase": [
+        22.5,
+        12.0,
+        11.25,
+        11.75,
+        23.0,
+        20.75,
+        22.5,
+        11.5,
+        23.0,
+        11.5,
+        11.5,
+        11.75,
+        11.25,
+        11.25,
+        11.5,
+        11.75,
+        11.5,
+        11.25,
+        11.25,
+        23.5,
+        23.0,
+        12.0,
+        20.75,
+        23.0,
+        11.5,
+        11.75,
+        11.5,
+        34.0
+      ],
+      "mean_phrase_texture_change_notes_per_bar": 4.888888888888889,
+      "generated_harmony_register_constraints_applicable": true,
+      "technical_pass": true
+    },
+    "source_note_count": 1315,
+    "original_note_pitches_preserved_in_output_melody": true,
+    "configuration": {
+      "melody_track": 0,
+      "target_style": "rock",
+      "method": "adaptive",
+      "weights": {
+        "style": 1,
+        "continuity": 0.1,
+        "max_states": 100000
+      },
+      "random_seed": null,
+      "sample_rate_hz": 44100,
+      "synth_gain": 0.2,
+      "tail_seconds": 0.5,
+      "fade_seconds": 0.1,
+      "target_lufs": -23.0,
+      "true_peak_ceiling_dbtp": -2.0,
+      "chorus": false,
+      "reverb": false,
+      "soundfont": {
+        "filename": "TimGM6mb.sf2",
+        "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854"
+      }
+    },
+    "aurally_reviewed": false
+  },
+  "melody_candidate": {
+    "input_sha256": "5a32a6b787ff75384cb5122be6061bb7a540005b58a6098f52ea31d8fb299d96",
+    "diagnostics": {
+      "selected_instrument_index": 0,
+      "note_count": 491,
+      "pitch_range": [
+        60,
+        84
+      ],
+      "maximum_simultaneous_notes": 1,
+      "sounding_seconds": 87.896875,
+      "overlapping_seconds": 0.0,
+      "overlap_fraction_of_sounding_time": 0.0,
+      "warning": null,
+      "melody_identity_verified": false,
+      "preservation_policy": "Copy every note in the selected instrument; replace all other instruments."
+    },
+    "source_tracks": [
+      {
+        "index": 0,
+        "name": "PROVISIONAL_upper_voice_candidate",
+        "program": 4,
+        "is_drum": false,
+        "notes": 491,
+        "pitch_range": [
+          60,
+          84
+        ]
+      }
+    ],
+    "output_tracks": [
+      {
+        "index": 0,
+        "name": "PROVISIONAL_upper_voice_candidate",
+        "program": 4,
+        "is_drum": false,
+        "notes": 491,
+        "pitch_range": [
+          60,
+          84
+        ]
+      },
+      {
+        "index": 1,
+        "name": "bass",
+        "program": 33,
+        "is_drum": false,
+        "notes": 580,
+        "pitch_range": [
+          37,
+          48
+        ]
+      },
+      {
+        "index": 2,
+        "name": "chords",
+        "program": 27,
+        "is_drum": false,
+        "notes": 1016,
+        "pitch_range": [
+          52,
+          75
+        ]
+      },
+      {
+        "index": 3,
+        "name": "drums",
+        "program": 0,
+        "is_drum": true,
+        "notes": 1340,
+        "pitch_range": [
+          36,
+          42
+        ]
+      }
+    ],
+    "technical_audit": {
+      "case_id": "external_melody_candidate",
+      "method": "adaptive",
+      "source_sha256": "5a32a6b787ff75384cb5122be6061bb7a540005b58a6098f52ea31d8fb299d96",
+      "output_sha256": "9ba5e17841edcd63d567332c0f12484ebbbdcd00cc86acf138336c136eaa016e",
+      "melody_notes": 491,
+      "melody_event_differences": 0,
+      "duration_seconds": 222.0,
+      "duration_preserved": true,
+      "annotation_duration_agreement_within_one_tick": true,
+      "tempo_preserved": true,
+      "metre_preserved": true,
+      "markers_preserved": true,
+      "unmatched_note_events": 0,
+      "chord_membership_violations": 0,
+      "register_violations": 0,
+      "bounds_violations": 0,
+      "accompaniment_notes_per_bar_by_phrase": [
+        22.5,
+        24.0,
+        22.5,
+        11.75,
+        23.0,
+        23.0,
+        22.5,
+        36.0,
+        36.0,
+        36.0,
+        36.0,
+        23.5,
+        22.5,
+        22.5,
+        23.0,
+        23.5,
+        23.0,
+        22.5,
+        22.5,
+        27.75,
+        36.0,
+        38.0,
+        36.0,
+        36.0,
+        26.75,
+        11.75,
+        20.0,
+        34.0
+      ],
+      "mean_phrase_texture_change_notes_per_bar": 4.388888888888889,
+      "generated_harmony_register_constraints_applicable": true,
+      "technical_pass": true
+    },
+    "source_note_count": 491,
+    "original_note_pitches_preserved_in_output_melody": true,
+    "configuration": {
+      "melody_track": 0,
+      "target_style": "rock",
+      "method": "adaptive",
+      "weights": {
+        "style": 1,
+        "continuity": 0.1,
+        "max_states": 100000
+      },
+      "random_seed": null,
+      "sample_rate_hz": 44100,
+      "synth_gain": 0.2,
+      "tail_seconds": 0.5,
+      "fade_seconds": 0.1,
+      "target_lufs": -23.0,
+      "true_peak_ceiling_dbtp": -2.0,
+      "chorus": false,
+      "reverb": false,
+      "soundfont": {
+        "filename": "TimGM6mb.sf2",
+        "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854"
+      }
+    },
+    "aurally_reviewed": false
+  }
+}

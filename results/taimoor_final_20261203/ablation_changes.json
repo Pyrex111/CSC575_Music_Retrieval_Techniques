@@ -1,0 +1,12 @@
+{
+  "primary_compositions": 15,
+  "changed_from_core": {
+    "instrument_only": 15,
+    "fixed": 8,
+    "adaptive": 0,
+    "no_continuity": 0,
+    "learned": 4,
+    "development_selected": 4
+  },
+  "interpretation": "An unchanged continuity ablation is a result; no retuning was performed after test outcomes"
+}
