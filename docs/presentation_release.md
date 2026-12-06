@@ -18,6 +18,10 @@ creation is deliberately deferred until this project-lock stage is complete.
   available under `results/taimoor_final_20261203` for an uploaded-input walkthrough.
 - The application accepts MIDI and supplied chord/phrase JSON; it does not infer
   reviewed harmony from arbitrary audio. Show the supported flow accurately.
+  The selected melody instrument must isolate the intended tune: any backing
+  inside that instrument is preserved too. See
+  [the external mixed-track diagnosis](mixed_melody_input_diagnosis.md) for the
+  6 December input warning and provisional preparation utility.
 - No new genres, models, feature families or post-test parameter tuning before
   either presentation. Only a reproducible presentation-blocking defect warrants
   a new candidate, with affected checks rerun.

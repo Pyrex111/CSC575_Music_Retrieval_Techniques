@@ -20,7 +20,7 @@
     "max_states": 100000
   },
   "verification": {
-    "integrated_tests_passed": 142,
+    "integrated_tests_passed": 152,
     "subtests_passed": 34,
     "skipped": 0,
     "vinay_standalone_tests_passed": 33,
@@ -28,7 +28,8 @@
     "real_smoke_cases": 2,
     "source_files_verified": 120,
     "final_MIDI_outputs_verified": 120,
-    "actual_walkthrough_machine_verified": false
+    "actual_walkthrough_machine_verified": false,
+    "mixed_input_patch_evidence": "results/mixed_melody_input_20261206/verification.json"
   },
   "protected_file_sha256": {
     "workstreams/taimoor/arranger.py": "46e67d61a5d1e0463cfdb452741b3bdc763a9b7dac66a5c0bd691ec899d4daed",
@@ -38,8 +39,13 @@
     "results/taimoor_final_20261203/frozen_configuration.json": "ddb61dd02b79102de957442054614ecbbd93cd864a701c40cc5f926826b12934",
     "results/taimoor_final_20261203/comparison_results.json": "b734329026b2611cfd2145c1dd09cfc6e1c251d6943615afeb83c31c9a3e5195",
     "requirements.txt": "8202d82111f503c99cdcf072e03123e7b251e503fdb486d2e03d70a3eef65ac7",
-    "workstreams/abdullah/app.py": "4fb9a08010d77c05ea33a50218757b6cf53811a2fd04fd59579a1c3b8d09e987",
+    "workstreams/abdullah/app.py": "f3ede7cd3a80119249c89f5ea69465206d4108a1e15c46d8f0b926b946e9bb17",
     "workstreams/abdullah/presentation.py": "d8047c0a8e23bbe7862ded19224ff06ec8aae6925ad8957e42f7eb7dc6b3da62",
-    "scripts/project_preflight.py": "c1e18e028784e9b29cf5ff85ff804c6d30c7f7a482eb816a2d7484ba2a2e8ee4"
-  }
+    "scripts/project_preflight.py": "c1e18e028784e9b29cf5ff85ff804c6d30c7f7a482eb816a2d7484ba2a2e8ee4",
+    "workstreams/abdullah/workflow.py": "2ad66d215cdc4e2f9ccb0a8485d0cbf16bb1b27a1b6686d1d27113bc56e176b0",
+    "workstreams/abdullah/melody_input.py": "929428669102bec312c4abbaf3f3c3a3b15c887e591b4e2fb97223e6d5f54970",
+    "scripts/prepare_melody_candidate.py": "047b36eec856a46ae7480139e4b602cc56f0a33de6cdf295463393966545cdbb"
+  },
+  "last_patch_date": "2026-12-06",
+  "last_patch": "Selected-instrument overlap warning, reproducible external input diagnosis, offline provisional upper-voice utility; core and evaluation unchanged"
 }

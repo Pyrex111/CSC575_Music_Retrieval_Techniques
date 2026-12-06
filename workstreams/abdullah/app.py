@@ -10,6 +10,7 @@ from workstreams.abdullah.demo_backend import (
 )
 from workstreams.abdullah.render import RenderError
 from workstreams.abdullah.presentation import presentation_weights
+from workstreams.abdullah.melody_input import melody_diagnostics
 from workstreams.abdullah.workflow import (
     EXAMPLE_CASES, EXAMPLES, WorkflowError, bundle_bytes, json_bytes,
     load_annotation, load_example, run_workflow,
@@ -223,6 +224,11 @@ def main() -> None:
         st.dataframe([{"Index": track.index, "Name": track.name or "Unnamed", "Program": track.program,
                        "Drums": track.is_drum, "Notes": track.note_count} for track in source.tracks],
                      hide_index=True, width="stretch")
+    diagnostics = melody_diagnostics(source.data, melody_track)
+    if diagnostics["warning"]:
+        st.warning(diagnostics["warning"])
+    st.caption("The selected track is preserved in full. Chords and phrases follow the supplied annotations; "
+               "the app does not verify that they match the original song.")
     if mode == "Play prepared MIDI":
         prepared_playback(source, melody_track, target_style, settings, identity, ready, input_mode, example)
     else:

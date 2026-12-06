@@ -60,6 +60,13 @@ class WorkflowWidgetTests(unittest.TestCase):
         self.assertTrue(app.button[0].disabled)
         self.assertEqual(len(app.get("audio")), 0)
 
+    def test_mixed_melody_warning_is_visible_before_generation(self):
+        stats = {"warning": "The arranger preserves this entire track, including any backing notes inside it."}
+        with patch("workstreams.abdullah.melody_input.melody_diagnostics", return_value=stats):
+            app = self.bundled()
+        self.assertFalse(app.exception)
+        self.assertTrue(any("backing notes inside it" in widget.value for widget in app.warning))
+
     def test_unsupported_annotation_content_produces_a_downloadable_failed_run(self):
         _, annotation = load_example("jazz_008")
         content = {**annotation.metadata, "chords": []}

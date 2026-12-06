@@ -23,6 +23,7 @@ from workstreams.taimoor.independent_audit import audit_case, parse, selected_tr
 from workstreams.taimoor.model import load_song, write_midi
 from .demo_backend import MidiDocument, MidiInputError, PlaybackAssets, RendererSettings, load_midi, validate_pair, validate_selection
 from .piano_roll import comparison_plot
+from .melody_input import melody_diagnostics
 from .render import (FADE_SECONDS, SAMPLE_RATE, SYNTH_GAIN, TAIL_SECONDS, TARGET_LUFS,
                      TRUE_PEAK_CEILING_DBTP, RenderError, render_midi, run_command)
 
@@ -172,7 +173,8 @@ def run_workflow(source: MidiDocument, annotation: AnnotationDocument, *, melody
                                   "tracks": [asdict(track) for track in source.tracks],
                                   "annotation_provenance": annotation.metadata.get("provenance", ""),
                                   "annotation_review_verified_by_interface": False,
-                                  "source_binding": "Uploaded source bytes; annotation midi_path rebound inside an isolated directory."}
+                                  "source_binding": "Uploaded source bytes; annotation midi_path rebound inside an isolated directory.",
+                                  "melody_input": melody_diagnostics(source.data, melody_track)}
             report["timings_seconds"]["input_analysis"] = perf_counter() - started
             report["stage"] = "arrangement"
             tick = perf_counter()
